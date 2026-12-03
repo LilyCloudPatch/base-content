@@ -207,7 +207,7 @@ def build(args):
     images = build_images(upstream_snapshot=upstream_snapshot)
     delivery_images = select_images(images, upstream_files, sparse_images)
     info_images = build_info(upstream_lock=upstream_lock)
-    lock = load_json(ROOT / "game-adapters/legacy/th08/research/input-lock.json")
+    lock = load_json(ROOT / "game-adapters/th08/research/input-lock.json")
     recipe = load_json(args.recipe)
     if (recipe.get("schema") != "lilypatch.th08.msg-replacements.v1" or
             recipe.get("research_only") is not True or recipe.get("resource") != "msg1a.dat"):

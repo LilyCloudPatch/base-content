@@ -10,7 +10,7 @@ from cpp_profile import sha256_initializer
 
 
 def build_pairs(original, recipe):
-    lock=load_json(ROOT/'game-adapters/legacy/th08/research/hardcoded-spell-lock.json')
+    lock=load_json(ROOT/'game-adapters/th08/research/hardcoded-spell-lock.json')
     if (not isinstance(recipe,dict) or set(recipe)!={'schema','research_only','resource','replacements'} or
             recipe['schema']!='lilypatch.th08.spell-name-pairs.v1' or recipe['research_only'] is not True or
             not isinstance(recipe['replacements'],list) or not recipe['replacements']):

@@ -332,7 +332,7 @@ def locked_documents(source=COMPLETE):
     return manifest, documents
 
 
-CONTRACT = ROOT / 'game-adapters/legacy/th08/content-contract-v1.json'
+CONTRACT = ROOT / 'game-adapters/th08/content-contract-v1.json'
 CONTRACT_LENGTH = 44675
 CONTRACT_SHA256 = 'de2d6c0c5e9f5ad988f64445011fa97c7727109a100bf27614fbfdd328aa28d1'
 

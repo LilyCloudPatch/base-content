@@ -16,7 +16,7 @@ NO_CARD=0xFFFFFFFF
 
 
 def build_tables(exe,original,recipe):
-    lock=load_json(ROOT/'game-adapters/legacy/th08/research/hardcoded-spell-lock.json')
+    lock=load_json(ROOT/'game-adapters/th08/research/hardcoded-spell-lock.json')
     if (len(exe)!=lock['executable']['byte_length'] or
             hashlib.sha256(exe).hexdigest().upper()!=lock['executable']['sha256']):
         raise ValueError('menu original executable identity mismatch')

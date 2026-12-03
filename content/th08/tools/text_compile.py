@@ -11,7 +11,7 @@ from translation_source import SOURCE,verify_source
 from cpp_profile import sha256_initializer
 
 CONTENT=Path(__file__).resolve().parents[1]
-INPUT_LOCK=CONTENT.parents[1]/'game-adapters/legacy/th08/research/input-lock.json'
+INPUT_LOCK=CONTENT.parents[1]/'game-adapters/th08/research/input-lock.json'
 sha=lambda data:hashlib.sha256(data).hexdigest().upper()
 
 

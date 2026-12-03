@@ -127,7 +127,7 @@ def main():
     if (not isinstance(recipe, dict) or set(recipe) != {'schema', 'research_only', 'resource', 'replacements'} or
             recipe['schema'] != 'lilypatch.th08.spell-replacements.v1' or recipe['research_only'] is not True):
         raise ValueError('unsupported TH08 spell recipe')
-    lock = load_json(ROOT / 'game-adapters/legacy/th08/research/hardcoded-spell-lock.json')
+    lock = load_json(ROOT / 'game-adapters/th08/research/hardcoded-spell-lock.json')
     guard = next((r for r in lock['ecl_resources'] if r['file_name'] == recipe['resource']), None)
     if not guard:
         raise ValueError('TH08 spell resource is not locked')

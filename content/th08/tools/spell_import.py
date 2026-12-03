@@ -16,7 +16,7 @@ def reference_spells(manifest, documents, *, upstream_lock=None, inherited_snaps
             provenance['card_count'] != 222 or provenance['original_instances'] != 431 or len(manifest['spell_entries']) != 890):
         raise ValueError('unsupported spell provenance')
     if executable is None:
-        executable = load_json(ROOT/'game-adapters/legacy/th08/research/hardcoded-spell-lock.json')['executable']
+        executable = load_json(ROOT/'game-adapters/th08/research/hardcoded-spell-lock.json')['executable']
     if provenance['executable'] != executable:
         raise ValueError('spell executable provenance changed')
     if upstream_lock is None:

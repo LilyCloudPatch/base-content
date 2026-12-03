@@ -24,7 +24,7 @@ def build_tables(exe, recipe):
 
 def build_table_groups(exe, recipes, *, inherited_snapshot=None):
     """Build recipe groups from one verified executable and inherited source."""
-    lock = load_json(ROOT / 'game-adapters/legacy/th08/research/hardcoded-text-lock.json')
+    lock = load_json(ROOT / 'game-adapters/th08/research/hardcoded-text-lock.json')
     if (len(exe) != lock['executable']['byte_length'] or
             hashlib.sha256(exe).hexdigest().upper() != lock['executable']['sha256']):
         raise ValueError('TH08 hardcoded original executable identity mismatch')

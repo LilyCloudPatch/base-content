@@ -19,7 +19,7 @@ from image_formats import rgb_png_size,rgba_png_size
 SOURCE = ROOT / 'content/th09/source'
 
 
-NATIVE_LOCK = ROOT / 'game-adapters/legacy/th09/research/input-lock.json'
+NATIVE_LOCK = ROOT / 'game-adapters/th09/research/input-lock.json'
 CONTRACT_SHA256 = 'e46efb75650abc7885aab71dae2a62a031cfe5673433793de3690a81c67639b2'
 
 

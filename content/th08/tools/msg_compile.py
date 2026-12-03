@@ -162,7 +162,7 @@ def main():
     recipe = load_json(args.recipe)
     if recipe.get("schema") != "lilypatch.th08.msg-replacements.v1" or recipe.get("research_only") is not True:
         raise ValueError("unsupported TH08 research recipe")
-    lock = load_json(ROOT/"game-adapters/legacy/th08/research/input-lock.json")
+    lock = load_json(ROOT/"game-adapters/th08/research/input-lock.json")
     guard = next((row for row in lock["resources"] if row["file_name"] == recipe.get("resource") and
                   row["file_name"].startswith("msg") and row["file_name"].endswith(".dat")), None)
     if not guard:

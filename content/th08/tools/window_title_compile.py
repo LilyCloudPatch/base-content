@@ -37,7 +37,7 @@ def minimum_launcher_version(row):
 
 
 def profile(exe):
-    lock = load_json(ROOT/'game-adapters/legacy/th08/research/hardcoded-text-lock.json')['executable']
+    lock = load_json(ROOT/'game-adapters/th08/research/hardcoded-text-lock.json')['executable']
     if len(exe) != lock['byte_length'] or hashlib.sha256(exe).hexdigest().upper() != lock['sha256']:
         raise ValueError('window title executable identity mismatch')
     _, raw = identity()

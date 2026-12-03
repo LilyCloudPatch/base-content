@@ -20,7 +20,7 @@ ASSET = RESOURCE + '.json'
 
 
 def guard():
-    lock = json.loads((ROOT / 'game-adapters/legacy/th08/research/input-lock.json').read_bytes())
+    lock = json.loads((ROOT / 'game-adapters/th08/research/input-lock.json').read_bytes())
     return next(r for r in lock['resources'] if r['file_name'] == 'musiccmt.txt')
 
 

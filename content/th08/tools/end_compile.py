@@ -129,7 +129,7 @@ def profile_source(candidate, replacements, resource="end00b.end"):
     if not offsets or len(offsets) != len(replacements):
         raise ValueError("END profile requires unique selected text fields")
     digest = sha256_byte_list(hashlib.sha256(candidate).hexdigest().upper())
-    guard = next((row for row in load_json(ROOT / "game-adapters/legacy/th08/research/input-lock.json")["resources"]
+    guard = next((row for row in load_json(ROOT / "game-adapters/th08/research/input-lock.json")["resources"]
                   if row["file_name"] == resource and resource.endswith(".end")), None)
     if not guard:
         raise ValueError("END profile requires a locked original resource")
@@ -161,7 +161,7 @@ def main():
     if (set(recipe) != {"schema", "research_only", "resource", "replacements"} or
             recipe["schema"] != "lilypatch.th08.end-replacements.v1" or recipe["research_only"] is not True):
         raise ValueError("unsupported TH08 END recipe")
-    lock = load_json(ROOT / "game-adapters/legacy/th08/research/input-lock.json")
+    lock = load_json(ROOT / "game-adapters/th08/research/input-lock.json")
     guard = next((row for row in lock["resources"]
                   if row["file_name"] == recipe["resource"] and row["file_name"].endswith(".end")), None)
     if not guard:

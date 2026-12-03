@@ -23,7 +23,7 @@ from json_objects import (encode_utf8_json, fixed_text_line_pair, is_unicode_lit
                           parse_utf8_json, text_v1_entries)
 from import_upstream import verify_owned  # noqa: E402
 
-CONTRACT = ROOT / "game-adapters/legacy/th095/content-contract-v1.json"
+CONTRACT = ROOT / "game-adapters/th095/content-contract-v1.json"
 CONTRACT_SHA256 = "8445846DC30C12A0535D29470CEC51FF40888F45C31C7C572A56ADCAA1083D55"
 SPELL_ASSET = "lilypatch/th095/spells.json"
 SOURCE_LOCK = ROOT / "content" / "th095" / "source" / "source-lock.json"

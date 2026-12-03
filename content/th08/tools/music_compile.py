@@ -141,7 +141,7 @@ def profile_source(candidate, replacements):
     offsets = [row[0] for row in fields]
     if not offsets:
         raise ValueError("TH08 music profile requires selected fields")
-    guard = next(row for row in load_json(ROOT/"game-adapters/legacy/th08/research/input-lock.json")["resources"]
+    guard = next(row for row in load_json(ROOT/"game-adapters/th08/research/input-lock.json")["resources"]
                  if row["file_name"] == "musiccmt.txt")
     original_digest = sha256_byte_list(guard["sha256"].upper())
     candidate_digest = sha256_byte_list(hashlib.sha256(candidate).hexdigest().upper())
@@ -176,7 +176,7 @@ def main():
     if (recipe.get("schema") != "lilypatch.th08.music-replacements.v1" or
             recipe.get("research_only") is not True or recipe.get("resource") != "musiccmt.txt"):
         raise ValueError("unsupported TH08 music research recipe")
-    lock = load_json(ROOT/"game-adapters/legacy/th08/research/input-lock.json")
+    lock = load_json(ROOT/"game-adapters/th08/research/input-lock.json")
     guard = next(row for row in lock["resources"] if row["file_name"] == "musiccmt.txt")
     original = read_locked_asset(args.original, guard)
     candidate = compile_music(original, recipe["replacements"])
