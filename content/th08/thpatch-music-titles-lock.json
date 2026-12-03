@@ -1,0 +1,44 @@
+{
+  "schema": "lilypatch.th08.music-titles.v1",
+  "game_id": "th08",
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "attribution": "thpatch lang_zh-hans contributors",
+  "upstream": {
+    "path": "lang_zh-hans/themes.js",
+    "url": "https://srv.thpatch.net/lang_zh-hans/themes.js",
+    "byte_length": 36440,
+    "sha256": "3077808DDA4763A905B23399A5D7BC1E72A794DE0D47C889A3AE1523324492A6"
+  },
+  "selection": {
+    "path": "source/thpatch-music-titles.json",
+    "byte_length": 947,
+    "sha256": "9EDA06638A10A0DB8DACC1FFAAD58D60BFA000540259F9844956923E0CC980FF",
+    "ids": [
+      "th08_01",
+      "th08_02",
+      "th08_03",
+      "th08_04",
+      "th08_05",
+      "th08_06",
+      "th08_07",
+      "th08_08",
+      "th08_09",
+      "th08_10",
+      "th08_11",
+      "th08_12",
+      "th08_13",
+      "th08_14",
+      "th08_15",
+      "th08_16",
+      "th08_17",
+      "th08_18",
+      "th08_19",
+      "th08_20",
+      "th08_21"
+    ]
+  },
+  "changes": "Selected all 21 TH08 title JSON values without editing characters, spaces, capitalization or English. No script execution or address table."
+}

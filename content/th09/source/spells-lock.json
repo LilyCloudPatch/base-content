@@ -1,0 +1,468 @@
+{
+  "schema": "lilypatch.th09.spell-source.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "Touhou Patch Center lang_zh-hans contributors",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed by user 2026-10-31.",
+  "file": {
+    "path": "spells.json",
+    "byte_length": 8693,
+    "sha256": "29DA480017CAFBACF214C5E4DB2DADE7E56D9326E4A9C2E682C1F93F9AAFF8E5"
+  },
+  "upstream": {
+    "path": "thpatch-spells/spells.js",
+    "byte_length": 1426,
+    "sha256": "0B4FDE4A082E1E6A625CF0529C2EF9E3FC8FE51D2C06F40D781A15D81574DA86"
+  },
+  "resources": [
+    {
+      "resource": "pl00.sht",
+      "asset": "pl00.sht.json",
+      "original": {
+        "byte_length": 1652,
+        "sha256": "A68662977B93BCD6BE813197456AA8083168984746E028554A1C1795E7B21FA9"
+      },
+      "fields": [
+        {
+          "key": "spell-0",
+          "source_id": "0",
+          "byte_length": 14,
+          "sha256": "24C5F69C3BDB4DFD515B1FD67993ABE7C3587AEFC98EC6472E5F6B7B4687FAC1"
+        },
+        {
+          "key": "spell-1",
+          "source_id": "1",
+          "byte_length": 16,
+          "sha256": "890CAA4845734E1DD525F02D44578164CF77A6C7C312C94BB3F3677BF5883263"
+        },
+        {
+          "key": "spell-2",
+          "source_id": "2",
+          "byte_length": 16,
+          "sha256": "C13C08131453EAEB7B8793AA6450037D3B4A5B52C56DBF6ECE28BCD20B0985F4"
+        }
+      ]
+    },
+    {
+      "resource": "pl01.sht",
+      "asset": "pl01.sht.json",
+      "original": {
+        "byte_length": 1484,
+        "sha256": "ADAFB79BB7517A795CDA9ECE0D7F1EC2653BE5772EFBD910ABA31CD54B37A912"
+      },
+      "fields": [
+        {
+          "key": "spell-10",
+          "source_id": "10",
+          "byte_length": 20,
+          "sha256": "70198DC6F69416C15874527B33B810229CEFDD751D21E7BA940B3AFBB7C056B4"
+        },
+        {
+          "key": "spell-11",
+          "source_id": "11",
+          "byte_length": 30,
+          "sha256": "2B525350047CB727068F8A2FC1706C9B9A49A91C5B45A175269E80B6E6A18E7E"
+        },
+        {
+          "key": "spell-12",
+          "source_id": "12",
+          "byte_length": 28,
+          "sha256": "7A39AE475C28225036FD89D41F2A6F24262C8FAD85C922EB4170D0A9C0B017EB"
+        }
+      ]
+    },
+    {
+      "resource": "pl02.sht",
+      "asset": "pl02.sht.json",
+      "original": {
+        "byte_length": 1876,
+        "sha256": "0BA890751F207FF7646B46A40E6713E447A64DD1DA54A9D62747F39518526EDF"
+      },
+      "fields": [
+        {
+          "key": "spell-20",
+          "source_id": "20",
+          "byte_length": 30,
+          "sha256": "3373E94363A56133F93FEC65974A1A366C7C2183EBFD7902D82ABBA262CA355E"
+        },
+        {
+          "key": "spell-21",
+          "source_id": "20",
+          "byte_length": 30,
+          "sha256": "3373E94363A56133F93FEC65974A1A366C7C2183EBFD7902D82ABBA262CA355E"
+        },
+        {
+          "key": "spell-22",
+          "source_id": "22",
+          "byte_length": 28,
+          "sha256": "E73AB414002D2E08AFFB38EC1034441518C58125129895CA9FFCABA24810FABE"
+        }
+      ]
+    },
+    {
+      "resource": "pl03.sht",
+      "asset": "pl03.sht.json",
+      "original": {
+        "byte_length": 1484,
+        "sha256": "8412448474E8CC183F5B15C0343AC1E0312157ED4751B58C626AF13F66B95F52"
+      },
+      "fields": [
+        {
+          "key": "spell-30",
+          "source_id": "30",
+          "byte_length": 14,
+          "sha256": "AB06D1A2FCBC5742AEA50CF8010BEE07A7C8CA759358CBB8D3BA0FE1815122EF"
+        },
+        {
+          "key": "spell-31",
+          "source_id": "30",
+          "byte_length": 14,
+          "sha256": "AB06D1A2FCBC5742AEA50CF8010BEE07A7C8CA759358CBB8D3BA0FE1815122EF"
+        },
+        {
+          "key": "spell-32",
+          "source_id": "32",
+          "byte_length": 16,
+          "sha256": "D51C749003AA4C78749BA1FFFAB6CC3A724E6ADFE8F36E391D5973055C2F1F11"
+        }
+      ]
+    },
+    {
+      "resource": "pl04.sht",
+      "asset": "pl04.sht.json",
+      "original": {
+        "byte_length": 1484,
+        "sha256": "A706F120B2D198C82AEE599B5E426689CA12C72A2A5B31BA4B462EED0F50798F"
+      },
+      "fields": [
+        {
+          "key": "spell-40",
+          "source_id": "40",
+          "byte_length": 30,
+          "sha256": "8A1ECCD5B9E297936204BDFD1633028DA46843B3FF0D66AB03AA527D0FCABD03"
+        },
+        {
+          "key": "spell-41",
+          "source_id": "40",
+          "byte_length": 30,
+          "sha256": "8A1ECCD5B9E297936204BDFD1633028DA46843B3FF0D66AB03AA527D0FCABD03"
+        },
+        {
+          "key": "spell-42",
+          "source_id": "42",
+          "byte_length": 34,
+          "sha256": "EFFD4238B2F7EA912880FC0B96C6B23C3D611F852DEEB5101523AD1CF6A08E57"
+        }
+      ]
+    },
+    {
+      "resource": "pl05.sht",
+      "asset": "pl05.sht.json",
+      "original": {
+        "byte_length": 2772,
+        "sha256": "AC3843E4F2C25B923AAF091FC1D3A501C2F765286E444FD084F00F3060498F3C"
+      },
+      "fields": [
+        {
+          "key": "spell-50",
+          "source_id": "50",
+          "byte_length": 28,
+          "sha256": "B324FBD07BB85DFCD7C2CA4CD7FCBD665DC01C92CD9509631CC902A01276BFEA"
+        },
+        {
+          "key": "spell-51",
+          "source_id": "50",
+          "byte_length": 28,
+          "sha256": "B324FBD07BB85DFCD7C2CA4CD7FCBD665DC01C92CD9509631CC902A01276BFEA"
+        },
+        {
+          "key": "spell-52",
+          "source_id": "52",
+          "byte_length": 32,
+          "sha256": "6A074F215DC3085691E73563718F5180542ABD6FB78554DB459ABCD913FC712B"
+        }
+      ]
+    },
+    {
+      "resource": "pl06.sht",
+      "asset": "pl06.sht.json",
+      "original": {
+        "byte_length": 3064,
+        "sha256": "774957E04F22FE03958A0EA4509C3313D3553CE674C4DA388A02A9076DE8523B"
+      },
+      "fields": [
+        {
+          "key": "spell-60",
+          "source_id": "60",
+          "byte_length": 26,
+          "sha256": "71C476D6C075869BC9EE24B74160CBB89AABAD4647C4A08058D5544977C0E4EB"
+        },
+        {
+          "key": "spell-61",
+          "source_id": "60",
+          "byte_length": 26,
+          "sha256": "71C476D6C075869BC9EE24B74160CBB89AABAD4647C4A08058D5544977C0E4EB"
+        },
+        {
+          "key": "spell-62",
+          "source_id": "62",
+          "byte_length": 26,
+          "sha256": "1B6713D8A92843A6CC70EDF619CFD77E352C77AA85EF0E9EB49389B4E77EBE0A"
+        }
+      ]
+    },
+    {
+      "resource": "pl07.sht",
+      "asset": "pl07.sht.json",
+      "original": {
+        "byte_length": 2156,
+        "sha256": "0E9729BF16FB77CF35B044B6FD9B84DFC6B424D0448D824861D3846E3BF99853"
+      },
+      "fields": [
+        {
+          "key": "spell-70",
+          "source_id": "70",
+          "byte_length": 24,
+          "sha256": "A2AC4EDC866FD08838855368298CA88A8A57505C4DC783050985C79869C6F092"
+        },
+        {
+          "key": "spell-71",
+          "source_id": "71",
+          "byte_length": 30,
+          "sha256": "39D5D64DC6420A849EBAD8F4CD50D5F48C79C9B5B3363A783B4068238174180F"
+        },
+        {
+          "key": "spell-72",
+          "source_id": "72",
+          "byte_length": 26,
+          "sha256": "5CECA1C9A9E64AF84D707866E304118002F1413AD8A2C36D7795165E39418779"
+        }
+      ]
+    },
+    {
+      "resource": "pl08.sht",
+      "asset": "pl08.sht.json",
+      "original": {
+        "byte_length": 5124,
+        "sha256": "FFFDE3BCC30A7B651A7AF9EE24DEAA72545E56FC73F328D8A27B334FAABE107E"
+      },
+      "fields": [
+        {
+          "key": "spell-80",
+          "source_id": "80",
+          "byte_length": 16,
+          "sha256": "09E86EE0B7096F8EDBF7CAAA6450BFEA9406F8770CBBD318BE685F5B53BBBA45"
+        },
+        {
+          "key": "spell-81",
+          "source_id": "80",
+          "byte_length": 16,
+          "sha256": "09E86EE0B7096F8EDBF7CAAA6450BFEA9406F8770CBBD318BE685F5B53BBBA45"
+        },
+        {
+          "key": "spell-82",
+          "source_id": "82",
+          "byte_length": 18,
+          "sha256": "53B8BE38A92787FB8440134A5EF0E6B733A30D4E0058E75D089B74E13CC88176"
+        }
+      ]
+    },
+    {
+      "resource": "pl09.sht",
+      "asset": "pl09.sht.json",
+      "original": {
+        "byte_length": 3276,
+        "sha256": "57114B68814343DF2F258E9939EC67583F0AD4CBFA7CE568465A2609A4D2FF7D"
+      },
+      "fields": [
+        {
+          "key": "spell-90",
+          "source_id": "90",
+          "byte_length": 20,
+          "sha256": "B3EE7591FB9AF48BC051602772DEC056BCF7FB2D5332F436FF12A3F09BAF04FD"
+        },
+        {
+          "key": "spell-91",
+          "source_id": "90",
+          "byte_length": 20,
+          "sha256": "B3EE7591FB9AF48BC051602772DEC056BCF7FB2D5332F436FF12A3F09BAF04FD"
+        },
+        {
+          "key": "spell-92",
+          "source_id": "92",
+          "byte_length": 26,
+          "sha256": "81AE5568678184C88609A792136BB1100F5C16839ACF0FD88C94EE1A945C488A"
+        }
+      ]
+    },
+    {
+      "resource": "pl10.sht",
+      "asset": "pl10.sht.json",
+      "original": {
+        "byte_length": 2548,
+        "sha256": "C094C7BB3E0228D2F0A8C78B3B6E5FCA70EC490CABA9ED55018648ABC1A78FBA"
+      },
+      "fields": [
+        {
+          "key": "spell-100",
+          "source_id": "100",
+          "byte_length": 16,
+          "sha256": "7ECCAC8B0224AE0C1D17D72B6C3F90577CEC17425C5DA73C8E5D5E4F8F84DF54"
+        },
+        {
+          "key": "spell-101",
+          "source_id": "100",
+          "byte_length": 16,
+          "sha256": "7ECCAC8B0224AE0C1D17D72B6C3F90577CEC17425C5DA73C8E5D5E4F8F84DF54"
+        },
+        {
+          "key": "spell-102",
+          "source_id": "102",
+          "byte_length": 16,
+          "sha256": "5D9B635781CB7B73BC9351BF1789F942C711A9678B10CF7CB20832E3E89F4B9C"
+        }
+      ]
+    },
+    {
+      "resource": "pl11.sht",
+      "asset": "pl11.sht.json",
+      "original": {
+        "byte_length": 2548,
+        "sha256": "5FFBABEB7D5AC2FF774C42AA93A2AB9134171838A9590EBB21291AF7321D9A72"
+      },
+      "fields": [
+        {
+          "key": "spell-110",
+          "source_id": "110",
+          "byte_length": 16,
+          "sha256": "3AB1CF6D0B8BBC9574296C48D8076CBA2907A10FF1EF752A4DBE5F22C21AF8F8"
+        },
+        {
+          "key": "spell-111",
+          "source_id": "110",
+          "byte_length": 16,
+          "sha256": "3AB1CF6D0B8BBC9574296C48D8076CBA2907A10FF1EF752A4DBE5F22C21AF8F8"
+        },
+        {
+          "key": "spell-112",
+          "source_id": "112",
+          "byte_length": 16,
+          "sha256": "D2A3F427569B3718E47B8C35D6A00AB25DCC0813EE9B22F5AA531286F402C3BE"
+        }
+      ]
+    },
+    {
+      "resource": "pl12.sht",
+      "asset": "pl12.sht.json",
+      "original": {
+        "byte_length": 2324,
+        "sha256": "A17592C067B22BFD138F8300DC3B72642283B587971D4C1BE8E1925C09CD4963"
+      },
+      "fields": [
+        {
+          "key": "spell-120",
+          "source_id": "120",
+          "byte_length": 18,
+          "sha256": "3AC609AE6E3664D95C311D9B8943E5336144AAFF4CD937300405569BA1264226"
+        },
+        {
+          "key": "spell-121",
+          "source_id": "120",
+          "byte_length": 18,
+          "sha256": "3AC609AE6E3664D95C311D9B8943E5336144AAFF4CD937300405569BA1264226"
+        },
+        {
+          "key": "spell-122",
+          "source_id": "122",
+          "byte_length": 24,
+          "sha256": "557E3A15A5548D0F8F753F8DF78789A0C31007A954C09F2E6B76F37C5B90D875"
+        }
+      ]
+    },
+    {
+      "resource": "pl13.sht",
+      "asset": "pl13.sht.json",
+      "original": {
+        "byte_length": 3668,
+        "sha256": "46CA4BCD2B336D110034B63ECB2A6E7BA3E8F029A40EBB9C1725D712011362A7"
+      },
+      "fields": [
+        {
+          "key": "spell-130",
+          "source_id": "130",
+          "byte_length": 20,
+          "sha256": "DAF1F48E497E76E5516DD56593D04382C8F83C65C99AE0C3C2DC6B0D51748A07"
+        },
+        {
+          "key": "spell-131",
+          "source_id": "130",
+          "byte_length": 20,
+          "sha256": "DAF1F48E497E76E5516DD56593D04382C8F83C65C99AE0C3C2DC6B0D51748A07"
+        },
+        {
+          "key": "spell-132",
+          "source_id": "132",
+          "byte_length": 28,
+          "sha256": "5DB513C11EB0AF9B07780CFABFE897172305A32687DE42E600112872D23760CB"
+        }
+      ]
+    },
+    {
+      "resource": "pl14.sht",
+      "asset": "pl14.sht.json",
+      "original": {
+        "byte_length": 3456,
+        "sha256": "93C43FD2FF6957A2070104C3A803E1F0974144CB434CB089ECE66EF3DE07F541"
+      },
+      "fields": [
+        {
+          "key": "spell-140",
+          "source_id": "140",
+          "byte_length": 26,
+          "sha256": "81F2D466908439C0DFDA405AFE6FE4147F4D07587E4143C1EC9A059B7728B071"
+        },
+        {
+          "key": "spell-141",
+          "source_id": "140",
+          "byte_length": 26,
+          "sha256": "81F2D466908439C0DFDA405AFE6FE4147F4D07587E4143C1EC9A059B7728B071"
+        },
+        {
+          "key": "spell-142",
+          "source_id": "142",
+          "byte_length": 32,
+          "sha256": "279ACBA47C67040EFBA46717D2186843D12BE62EB9300E4B12C2BA20D51FC633"
+        }
+      ]
+    },
+    {
+      "resource": "pl15.sht",
+      "asset": "pl15.sht.json",
+      "original": {
+        "byte_length": 4688,
+        "sha256": "A85C771F7398725739D89B76AE6CDA0BA3E69CE968DD365FEDA228D6EFF04E35"
+      },
+      "fields": [
+        {
+          "key": "spell-150",
+          "source_id": "150",
+          "byte_length": 26,
+          "sha256": "6BE0D385282C5DAA9D5953A956EBBF5FFD94BA03615468F15AB415CA205007AB"
+        },
+        {
+          "key": "spell-151",
+          "source_id": "150",
+          "byte_length": 26,
+          "sha256": "6BE0D385282C5DAA9D5953A956EBBF5FFD94BA03615468F15AB415CA205007AB"
+        },
+        {
+          "key": "spell-152",
+          "source_id": "152",
+          "byte_length": 26,
+          "sha256": "D1358F0CE10179B2F85B0F9D74D2C881BB9B6A955CA9B0BEBFA4BBE60F6006EB"
+        }
+      ]
+    }
+  ]
+}

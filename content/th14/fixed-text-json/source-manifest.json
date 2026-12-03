@@ -1,0 +1,700 @@
+{
+  "schema": "lilypatch.fixed-text-source.v1",
+  "game_id": "th14",
+  "target_id": "th14_100b",
+  "source_snapshots": {
+    "spellCard.txt": {
+      "byte_length": 4180,
+      "sha256": "EC515AE28FAEBB19409AF1438C36FD0C71361B18563F7A41F1788ACFEF103E66"
+    },
+    "nonstd.txt": {
+      "byte_length": 5162,
+      "sha256": "E626B720707AC9080C40AAF0130CD045197227D5B9D2F55BAE026C9E3F3A8D53"
+    }
+  },
+  "documents": {
+    "spells": {
+      "sha256": "f07b4141ad830ef844cb60d77ddcdf0623028e07016c9325910e8ee9becaf85c",
+      "byte_length": 10975,
+      "profiles": [
+        {
+          "id": "name-000",
+          "original": "氷符「アルティメットブリザード」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-001",
+          "original": "水符「テイルフィンスラップ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-002",
+          "original": "鱗符「スケールウェイブ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-003",
+          "original": "鱗符「逆鱗の荒波」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-004",
+          "original": "鱗符「逆鱗の大荒波」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-005",
+          "original": "飛符「フライングヘッド」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-006",
+          "original": "首符「クローズアイショット」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-007",
+          "original": "首符「ろくろ首飛来」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-008",
+          "original": "飛頭「マルチプリケイティブヘッド」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-009",
+          "original": "飛頭「セブンズヘッド」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-010",
+          "original": "飛頭「ナインズヘッド」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-011",
+          "original": "飛頭「デュラハンナイト」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-012",
+          "original": "牙符「月下の犬歯」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-013",
+          "original": "変身「トライアングルファング」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-014",
+          "original": "変身「スターファング」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-015",
+          "original": "咆哮「ストレンジロア」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-016",
+          "original": "咆哮「満月の遠吠え」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-017",
+          "original": "狼符「スターリングパウンス」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-018",
+          "original": "天狼「ハイスピードパウンス」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-019",
+          "original": "平曲「祇園精舎の鐘の音」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-020",
+          "original": "怨霊「耳無し芳一」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-021",
+          "original": "怨霊「平家の大怨霊」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-022",
+          "original": "楽符「邪悪な五線譜」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-023",
+          "original": "楽符「凶悪な五線譜」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-024",
+          "original": "楽符「ダブルスコア」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-025",
+          "original": "琴符「諸行無常の琴の音」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-026",
+          "original": "響符「平安の残響」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-027",
+          "original": "響符「エコーチェンバー」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-028",
+          "original": "箏曲「下克上送箏曲」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-029",
+          "original": "箏曲「下克上レクイエム」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-030",
+          "original": "欺符「逆針撃」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-031",
+          "original": "逆符「鏡の国の弾幕」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-032",
+          "original": "逆符「イビルインザミラー」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-033",
+          "original": "逆符「天地有用」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-034",
+          "original": "逆符「天下転覆」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-035",
+          "original": "逆弓「天壌夢弓」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-036",
+          "original": "逆弓「天壌夢弓の詔勅」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-037",
+          "original": "逆転「リバースヒエラルキー」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-038",
+          "original": "逆転「チェンジエアブレイブ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-039",
+          "original": "小弾「小人の道」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-040",
+          "original": "小弾「小人の茨道」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-041",
+          "original": "小槌「大きくなあれ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-042",
+          "original": "小槌「もっと大きくなあれ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-043",
+          "original": "妖剣「輝針剣」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-044",
+          "original": "小槌「お前が大きくなあれ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-045",
+          "original": "「進撃の小人」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-046",
+          "original": "「ウォールオブイッスン」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-047",
+          "original": "「ホップオマイサムセブン」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-048",
+          "original": "「七人の一寸法師」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-049",
+          "original": "弦楽「嵐のアンサンブル」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-050",
+          "original": "弦楽「浄瑠璃世界」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-051",
+          "original": "一鼓「暴れ宮太鼓」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-052",
+          "original": "二鼓「怨霊アヤノツヅミ」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-053",
+          "original": "三鼓「午前零時のスリーストライク」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-054",
+          "original": "死鼓「ランドパーカス」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-055",
+          "original": "五鼓「デンデン太鼓」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-056",
+          "original": "六鼓「オルタネイトスティッキング」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-057",
+          "original": "七鼓「高速和太鼓ロケット」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-058",
+          "original": "八鼓「雷神の怒り」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-059",
+          "original": "「ブルーレディショー」",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "name-060",
+          "original": "「プリスティンビート」",
+          "maximum_bytes": 512
+        }
+      ]
+    },
+    "hardcoded": {
+      "sha256": "5b5c1f5d493c9f67b53aa30ae02135569adda6daec301bce50b7ebaa32fb4700",
+      "byte_length": 15208,
+      "profiles": [
+        {
+          "id": "message-000",
+          "original": "使えるパッドが存在しないようです、残念",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-001",
+          "original": "データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-002",
+          "original": "ステージデータが読み込めません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-003",
+          "original": "ステージデータが見つかりません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-004",
+          "original": "敵弾データが見つかりません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-005",
+          "original": "エフェクトデータが見つかりません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-006",
+          "original": "画面構成データが見つかりません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-007",
+          "original": "error : 文字の初期化に失敗しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-008",
+          "original": "error : BGM の初期化に失敗しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-009",
+          "original": "error : データのバージョンが違います",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-010",
+          "original": "error : データファイルが存在しません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-011",
+          "original": "16bit は取り込めない",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-012",
+          "original": "snapShotScreen : 確保しくり",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-013",
+          "original": "コンフィグデータが見つからないので初期化しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-014",
+          "original": "コンフィグデータが異常でしたので再初期化しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-015",
+          "original": "フォグの使用を抑制します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-016",
+          "original": "16Bit のテクスチャの使用を強制します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-017",
+          "original": "ウィンドウモードで起動します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-018",
+          "original": "リファレンスラスタライザを強制します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-019",
+          "original": "パッド、キーボードの入力に DirectInput を使用しません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-020",
+          "original": "ＢＧＭをメモリに読み込みます",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-021",
+          "original": "垂直同期を取りません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-022",
+          "original": "文字描画の環境を自動検出しません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-023",
+          "original": "ファイルが書き出せません %s",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-024",
+          "original": "フォルダが書込み禁止属性になっているか、ディスクがいっぱいいっぱいになってませんか？",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-025",
+          "original": "自機データが見つかりません。データが壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-026",
+          "original": "東方輝針城",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-027",
+          "original": "%s リプレイファイル情報",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-028",
+          "original": "error : スコアファイルが書き込めない",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-029",
+          "original": "ＭＳ ゴシック",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-030",
+          "original": "ＭＳ 明朝",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-031",
+          "original": "東方動作記録 --------------------------------------------- ",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-032",
+          "original": "再起動を要するオプションが変更されたので再起動します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-033",
+          "original": "Direct3D オブジェクトは何故か作成出来なかった",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-034",
+          "original": "Direct3D の初期化に失敗、この解像度には対応してません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-035",
+          "original": "リフレッシュレートが60Hzではありません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-036",
+          "original": "解像度 %d %dで起動します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-037",
+          "original": "初回起動、画面を 32Bits で初期化しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-038",
+          "original": "D3DTEXOPCAPS_ADD をサポートしていません、色加算エミュレートモードで動作します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-039",
+          "original": "512 以上のテクスチャをサポートしていません。殆どの絵がボケて表示されます。",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-040",
+          "original": "D3DFMT_A8R8G8B8 をサポートしていません、減色モードで動作します",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-041",
+          "original": "二つは起動できません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-042",
+          "original": "DirectInput が使用できません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-043",
+          "original": "DirectInput SetDataFormat が使用できません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-044",
+          "original": "DirectInput SetCooperativeLevel が使用できません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-045",
+          "original": "DirectInput は正常に初期化されました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-046",
+          "original": "有効なパッドを発見しました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-047",
+          "original": "DirectSound オブジェクトの初期化が失敗したよ",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-048",
+          "original": "error : Sound ファイルが読み込めない データを確認 %s",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-049",
+          "original": "DirectSound は正常に初期化されました",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-050",
+          "original": "Wav ファイルじゃない %s",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-051",
+          "original": "Wav ファイルじゃない? %s",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-052",
+          "original": "テクスチャ格納先が足りません",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-053",
+          "original": "アニメが読み込めません。データが失われてるか壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-054",
+          "original": "アニメのバージョンが違います",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-055",
+          "original": "テクスチャ %s が読み込めません。データが失われてるか壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-056",
+          "original": "テクスチャ %s が作成できません。データが失われてるか壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "message-057",
+          "original": "テクスチャが作成できません。データが失われてるか壊れています",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "window-title-prefix",
+          "original": "東方輝針城　～",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "music-locked-1",
+          "original": "　　＊＊選択した曲はまだゲーム中で再生されていません＊＊",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "music-locked-2",
+          "original": "　　　　曲のコメントがネタバレになる恐れがあります。",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "music-locked-3",
+          "original": "　　　　　　　　　それでも再生しますか？",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "music-locked-4",
+          "original": "　　　再生したい方は、もう一度決定ボタンを押してください。",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "music-locked-5",
+          "original": "　　　再生したくない方は、カーソルを移動してください。",
+          "maximum_bytes": 1024
+        },
+        {
+          "id": "startup-dialog-title",
+          "original": "東方輝針城",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-label",
+          "original": "解像度を選択してください",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-640",
+          "original": "640×480",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-960",
+          "original": "960×720",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-1280",
+          "original": "1280×960 （推奨）",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-fullscreen",
+          "original": "フルスクリーンで起動する",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-ask",
+          "original": "起動時に毎回訊ねる",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-start",
+          "original": "ゲーム起動",
+          "maximum_bytes": 255
+        }
+      ]
+    }
+  },
+  "excluded": [
+    {
+      "original": "？？？？？？？？？？？",
+      "reason": "blank-placeholder"
+    }
+  ]
+}

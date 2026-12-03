@@ -1,0 +1,616 @@
+{
+  "schema": "lilypatch.th09.diagnostic-reuse.v1",
+  "source": "LilyPatch TH07 diagnostic translations",
+  "source_sha256": "3A68908788818B1010F456FE8B0CB4F41101BAE778A3F7FFD866A08661A3015B",
+  "license": "CC-BY-SA-4.0",
+  "entries": {
+    "diagnostic-005": {
+      "original_lines": [
+        "テクスチャが読み込めません。データが失われてるか壊れています\r\n"
+      ],
+      "translated_lines": [
+        "无法读取纹理，数据已丢失或损坏\r\n"
+      ]
+    },
+    "diagnostic-007": {
+      "original_lines": [
+        "アニメのバージョンが違います\r\n"
+      ],
+      "translated_lines": [
+        "动画版本不匹配\r\n"
+      ]
+    },
+    "diagnostic-008": {
+      "original_lines": [
+        "テクスチャ格納先が足りません\r\n"
+      ],
+      "translated_lines": [
+        "纹理存储空间不足\r\n"
+      ]
+    },
+    "diagnostic-009": {
+      "original_lines": [
+        "アニメが読み込めません。データが失われてるか壊れています\r\n"
+      ],
+      "translated_lines": [
+        "无法读取动画，数据已丢失或损坏\r\n"
+      ]
+    },
+    "diagnostic-014": {
+      "original_lines": [
+        "Wav ファイルじゃない? %s\r\n"
+      ],
+      "translated_lines": [
+        "不是 Wav 文件？ %s\r\n"
+      ]
+    },
+    "diagnostic-015": {
+      "original_lines": [
+        "Wav ファイルじゃない %s\r\n"
+      ],
+      "translated_lines": [
+        "不是 Wav 文件 %s\r\n"
+      ]
+    },
+    "diagnostic-017": {
+      "original_lines": [
+        "DirectSound オブジェクトの初期化が失敗したよ\r\n"
+      ],
+      "translated_lines": [
+        "DirectSound 对象初始化失败\r\n"
+      ]
+    },
+    "diagnostic-024": {
+      "original_lines": [
+        "リファレンスラスタライザを強制します\r\n"
+      ],
+      "translated_lines": [
+        "强制使用参考光栅化器\r\n"
+      ]
+    },
+    "diagnostic-036": {
+      "original_lines": [
+        "BGM データのバージョンが違います\r\n"
+      ],
+      "translated_lines": [
+        "BGM 数据版本不匹配\r\n"
+      ]
+    },
+    "diagnostic-038": {
+      "original_lines": [
+        "snapShotScreen : 確保しくり\r\n"
+      ],
+      "translated_lines": [
+        "snapShotScreen : 分配失败\r\n"
+      ]
+    },
+    "diagnostic-039": {
+      "original_lines": [
+        "16bit は取り込めない\r\n"
+      ],
+      "translated_lines": [
+        "无法捕获 16bit 画面\r\n"
+      ]
+    },
+    "diagnostic-040": {
+      "original_lines": [
+        "error : BGM の初期化に失敗しました\r\n"
+      ],
+      "translated_lines": [
+        "error : BGM 初始化失败\r\n"
+      ]
+    },
+    "diagnostic-042": {
+      "original_lines": [
+        "垂直同期が取れてないか、リフレッシュレートが高すぎます。\r\n"
+      ],
+      "translated_lines": [
+        "未能进行垂直同步，或刷新率过高。\r\n"
+      ]
+    },
+    "diagnostic-043": {
+      "original_lines": [
+        "強制６０フレームモードで動作します\r\n"
+      ],
+      "translated_lines": [
+        "以强制６０帧模式运行\r\n"
+      ]
+    },
+    "diagnostic-044": {
+      "original_lines": [
+        "垂直同期が取れてないか、リフレッシュレートが高すぎます\r\n"
+      ],
+      "translated_lines": [
+        "未能进行垂直同步，或刷新率过高\r\n"
+      ]
+    },
+    "diagnostic-045": {
+      "original_lines": [
+        "error : データファイルが存在しません\r\n"
+      ],
+      "translated_lines": [
+        "error : 数据文件不存在\r\n"
+      ]
+    },
+    "diagnostic-046": {
+      "original_lines": [
+        "error : データのバージョンが違います\r\n"
+      ],
+      "translated_lines": [
+        "error : 数据版本不匹配\r\n"
+      ]
+    },
+    "diagnostic-049": {
+      "original_lines": [
+        "DirectInput SetCooperativeLevel が使用できません\r\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput SetCooperativeLevel\r\n"
+      ]
+    },
+    "diagnostic-050": {
+      "original_lines": [
+        "DirectInput SetDataFormat が使用できません\r\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput SetDataFormat\r\n"
+      ]
+    },
+    "diagnostic-051": {
+      "original_lines": [
+        "DirectInput が使用できません\r\n"
+      ],
+      "translated_lines": [
+        "无法使用 DirectInput\r\n"
+      ]
+    },
+    "diagnostic-054": {
+      "original_lines": [
+        "error : MIDI File が読み込めない %s \rv\r\n"
+      ],
+      "translated_lines": [
+        "error : 无法读取 MIDI File %s \rv\r\n"
+      ]
+    },
+    "diagnostic-056": {
+      "original_lines": [
+        "　バイリニア補間（縮小） : "
+      ],
+      "translated_lines": [
+        "　双线性插值（缩小） : "
+      ]
+    },
+    "diagnostic-057": {
+      "original_lines": [
+        "　バイリニア補間（拡大） : "
+      ],
+      "translated_lines": [
+        "　双线性插值（放大） : "
+      ]
+    },
+    "diagnostic-058": {
+      "original_lines": [
+        "　テクスチャトランスフォーム : "
+      ],
+      "translated_lines": [
+        "　纹理变换 : "
+      ]
+    },
+    "diagnostic-059": {
+      "original_lines": [
+        "　α付きテクスチャ : "
+      ],
+      "translated_lines": [
+        "　带α通道的纹理 : "
+      ]
+    },
+    "diagnostic-060": {
+      "original_lines": [
+        "　最大テクスチャサイズ : (%d, %d)\r\n"
+      ],
+      "translated_lines": [
+        "　最大纹理尺寸 : (%d, %d)\r\n"
+      ]
+    },
+    "diagnostic-061": {
+      "original_lines": [
+        "　-- テクスチャ能力 ---------------------------\r\n"
+      ],
+      "translated_lines": [
+        "　-- 纹理能力 ---------------------------\r\n"
+      ]
+    },
+    "diagnostic-062": {
+      "original_lines": [
+        "　グーローシェーディングでフォグ : "
+      ],
+      "translated_lines": [
+        "　高洛德着色中的雾效果 : "
+      ]
+    },
+    "diagnostic-063": {
+      "original_lines": [
+        "　α成分のグーローシェーディング : "
+      ],
+      "translated_lines": [
+        "　α分量的高洛德着色 : "
+      ]
+    },
+    "diagnostic-064": {
+      "original_lines": [
+        "　グーローシェーディング : "
+      ],
+      "translated_lines": [
+        "　高洛德着色 : "
+      ]
+    },
+    "diagnostic-065": {
+      "original_lines": [
+        "　-- シェーディング能力 -----------------------\r\n"
+      ],
+      "translated_lines": [
+        "　-- 着色能力 -----------------------\r\n"
+      ]
+    },
+    "diagnostic-066": {
+      "original_lines": [
+        "　デプステスト : "
+      ],
+      "translated_lines": [
+        "　深度测试 : "
+      ]
+    },
+    "diagnostic-067": {
+      "original_lines": [
+        "　頂点フォグ : "
+      ],
+      "translated_lines": [
+        "　顶点雾 : "
+      ]
+    },
+    "diagnostic-068": {
+      "original_lines": [
+        "　テーブルフォグ : "
+      ],
+      "translated_lines": [
+        "　表雾 : "
+      ]
+    },
+    "diagnostic-069": {
+      "original_lines": [
+        "　Zベースのフォグ : "
+      ],
+      "translated_lines": [
+        "　基于Z的雾 : "
+      ]
+    },
+    "diagnostic-070": {
+      "original_lines": [
+        "　範囲ベースのフォグ : "
+      ],
+      "translated_lines": [
+        "　基于范围的雾 : "
+      ]
+    },
+    "diagnostic-071": {
+      "original_lines": [
+        "　ディザ処理 : "
+      ],
+      "translated_lines": [
+        "　抖动处理 : "
+      ]
+    },
+    "diagnostic-072": {
+      "original_lines": [
+        "　アンチエイリアシング : "
+      ],
+      "translated_lines": [
+        "　抗锯齿 : "
+      ]
+    },
+    "diagnostic-073": {
+      "original_lines": [
+        "　異方性フィルタリング : "
+      ],
+      "translated_lines": [
+        "　各向异性过滤 : "
+      ]
+    },
+    "diagnostic-074": {
+      "original_lines": [
+        "　-- ラスタ能力 --------------------------------\r\n"
+      ],
+      "translated_lines": [
+        "　-- 光栅能力 --------------------------------\r\n"
+      ]
+    },
+    "diagnostic-075": {
+      "original_lines": [
+        "　デプステストON/OFF切り替え : "
+      ],
+      "translated_lines": [
+        "　深度测试ON/OFF切换 : "
+      ]
+    },
+    "diagnostic-076": {
+      "original_lines": [
+        "　法線クリップ無し : "
+      ],
+      "translated_lines": [
+        "　不进行法线剔除 : "
+      ]
+    },
+    "diagnostic-077": {
+      "original_lines": [
+        "　法線クリップ（時計周り） : "
+      ],
+      "translated_lines": [
+        "　法线剔除（顺时针） : "
+      ]
+    },
+    "diagnostic-078": {
+      "original_lines": [
+        "　法線クリップ（反時計周り） : "
+      ],
+      "translated_lines": [
+        "　法线剔除（逆时针） : "
+      ]
+    },
+    "diagnostic-079": {
+      "original_lines": [
+        "　プリミティブのクリッピング処理 : "
+      ],
+      "translated_lines": [
+        "　图元裁剪处理 : "
+      ]
+    },
+    "diagnostic-080": {
+      "original_lines": [
+        "　ポイントのクリッピング処理 : "
+      ],
+      "translated_lines": [
+        "　点裁剪处理 : "
+      ]
+    },
+    "diagnostic-081": {
+      "original_lines": [
+        "　-- プリミティブ能力 ---------------------------\r\n"
+      ],
+      "translated_lines": [
+        "　-- 图元能力 ---------------------------\r\n"
+      ]
+    },
+    "diagnostic-082": {
+      "original_lines": [
+        "　頂点バッファにビデオメモリを使用 : "
+      ],
+      "translated_lines": [
+        "　顶点缓冲区使用显存 : "
+      ]
+    },
+    "diagnostic-083": {
+      "original_lines": [
+        "　頂点バッファにシステムメモリを使用 : "
+      ],
+      "translated_lines": [
+        "　顶点缓冲区使用系统内存 : "
+      ]
+    },
+    "diagnostic-084": {
+      "original_lines": [
+        "　VRAM からテクスチャ取得 : "
+      ],
+      "translated_lines": [
+        "　从 VRAM 获取纹理 : "
+      ]
+    },
+    "diagnostic-085": {
+      "original_lines": [
+        "　システムメモリからテクスチャ取得 : "
+      ],
+      "translated_lines": [
+        "　从系统内存获取纹理 : "
+      ]
+    },
+    "diagnostic-086": {
+      "original_lines": [
+        "　非ローカルVRAMからテクスチャ取得 : "
+      ],
+      "translated_lines": [
+        "　从非本地VRAM获取纹理 : "
+      ]
+    },
+    "diagnostic-087": {
+      "original_lines": [
+        "　ハードウェア T&L : "
+      ],
+      "translated_lines": [
+        "　硬件 T&L : "
+      ]
+    },
+    "diagnostic-088": {
+      "original_lines": [
+        "　System -> 非ローカルVRAMブリット : "
+      ],
+      "translated_lines": [
+        "　System -> 非本地VRAM块传送 : "
+      ]
+    },
+    "diagnostic-089": {
+      "original_lines": [
+        "　-- デバイス能力 ------------------------------\r\n"
+      ],
+      "translated_lines": [
+        "　-- 设备能力 ------------------------------\r\n"
+      ]
+    },
+    "diagnostic-090": {
+      "original_lines": [
+        "　プレゼンテーション間隔（垂直同期）: "
+      ],
+      "translated_lines": [
+        "　呈现间隔（垂直同步）: "
+      ]
+    },
+    "diagnostic-091": {
+      "original_lines": [
+        "　プレゼンテーション間隔（直接）: "
+      ],
+      "translated_lines": [
+        "　呈现间隔（直接）: "
+      ]
+    },
+    "diagnostic-092": {
+      "original_lines": [
+        "　ウィンドウモードのレンダリング : "
+      ],
+      "translated_lines": [
+        "　窗口模式渲染 : "
+      ]
+    },
+    "diagnostic-093": {
+      "original_lines": [
+        "現在のビデオカード、及びドライバの能力詳細\r\n"
+      ],
+      "translated_lines": [
+        "当前显卡及驱动程序的详细能力\r\n"
+      ]
+    },
+    "diagnostic-094": {
+      "original_lines": [
+        "D3DFMT_A8R8G8B8 をサポートしていません、減色モードで動作します\r\n"
+      ],
+      "translated_lines": [
+        "不支持 D3DFMT_A8R8G8B8，以减色模式运行\r\n"
+      ]
+    },
+    "diagnostic-095": {
+      "original_lines": [
+        "512 以上のテクスチャをサポートしていません。殆どの絵がボケて表示されます。\r\n"
+      ],
+      "translated_lines": [
+        "不支持512及以上尺寸的纹理，大部分图像会显示模糊。\r\n"
+      ]
+    },
+    "diagnostic-098": {
+      "original_lines": [
+        "HAL で動作します\r\n"
+      ],
+      "translated_lines": [
+        "以 HAL 运行\r\n"
+      ]
+    },
+    "diagnostic-099": {
+      "original_lines": [
+        "REF で動作しますが、重すぎて恐らくゲームになりません...\r\n"
+      ],
+      "translated_lines": [
+        "以 REF 运行，但速度过慢，恐怕无法正常游戏...\r\n"
+      ]
+    },
+    "diagnostic-103": {
+      "original_lines": [
+        "リフレッシュレートが変更できません\r\n"
+      ],
+      "translated_lines": [
+        "无法更改刷新率\r\n"
+      ]
+    },
+    "diagnostic-107": {
+      "original_lines": [
+        "リフレッシュレートを60Hzに変更を試みます\r\n"
+      ],
+      "translated_lines": [
+        "尝试将刷新率更改为60Hz\r\n"
+      ]
+    },
+    "diagnostic-109": {
+      "original_lines": [
+        "Direct3D オブジェクトは何故か作成出来なかった\r\n"
+      ],
+      "translated_lines": [
+        "无法创建 Direct3D 对象\r\n"
+      ]
+    },
+    "diagnostic-110": {
+      "original_lines": [
+        "再起動を要するオプションが変更されたので再起動します\r\n"
+      ],
+      "translated_lines": [
+        "需重启的选项已更改，现在重新启动\r\n"
+      ]
+    },
+    "diagnostic-116": {
+      "original_lines": [
+        "error : 敵弾の初期化に失敗しました\r\n"
+      ],
+      "translated_lines": [
+        "error : 敌弹初始化失败\r\n"
+      ]
+    },
+    "diagnostic-120": {
+      "original_lines": [
+        "error : メッセージファイル %s が読み込めませんでした\r\n"
+      ],
+      "translated_lines": [
+        "error : 无法读取消息文件 %s\r\n"
+      ]
+    },
+    "diagnostic-121": {
+      "original_lines": [
+        "error : エンディングファイルが読み込めない、ファイルが破壊されています\r\n"
+      ],
+      "translated_lines": [
+        "error : 无法读取结局文件，文件已损坏\r\n"
+      ]
+    },
+    "diagnostic-122": {
+      "original_lines": [
+        "敵データの読み込みに失敗しました、データが壊れてるか失われています\r\n"
+      ],
+      "translated_lines": [
+        "敌方数据读取失败，数据已损坏或丢失\r\n"
+      ]
+    },
+    "diagnostic-123": {
+      "original_lines": [
+        "ステージデータが見つかりません。データが壊れています\r\n"
+      ],
+      "translated_lines": [
+        "找不到关卡数据，数据已损坏\r\n"
+      ]
+    },
+    "diagnostic-124": {
+      "original_lines": [
+        "　半透明処理 : "
+      ],
+      "translated_lines": [
+        "　半透明处理 : "
+      ]
+    },
+    "diagnostic-125": {
+      "original_lines": [
+        "　走査線取得能力 : "
+      ],
+      "translated_lines": [
+        "　扫描线获取能力 : "
+      ]
+    },
+    "diagnostic-126": {
+      "original_lines": [
+        "可\r\n"
+      ],
+      "translated_lines": [
+        "可\r\n"
+      ]
+    },
+    "diagnostic-127": {
+      "original_lines": [
+        "不可\r\n"
+      ],
+      "translated_lines": [
+        "不可\r\n"
+      ]
+    }
+  }
+}

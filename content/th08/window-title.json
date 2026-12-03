@@ -1,0 +1,13 @@
+{
+  "schema": "lilypatch.th08.window-title-identity.v1",
+  "target_id": "th08_100d",
+  "reference_id": "th08",
+  "original": "東方永夜抄　～ Imperishable Night. ver 1.00d",
+  "upstream": {
+    "url": "https://srv.thpatch.net/lang_zh-hans/stringdefs.js",
+    "byte_length": 36533,
+    "sha256": "C4D43A5270306F7BC2B0AC1AFC4C02D7F2FD894D62F1443131E106262E7CD68F",
+    "license": "CC-BY-SA-4.0",
+    "attribution": "thpatch lang_zh-hans contributors"
+  }
+}

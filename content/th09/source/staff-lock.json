@@ -1,0 +1,306 @@
+{
+  "schema": "lilypatch.th09.staff-images.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "Touhou Patch Center lang_zh-hans contributors",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed by user 2026-10-31.",
+  "composition": "TH09 v3 format1 sprite overwrite on nonopaque original; empty source sprite preserves original.",
+  "preserved_entries": [
+    "data/end/staff00a04.png"
+  ],
+  "images": [
+    {
+      "resource": "data/end/staff00a00.png",
+      "path": "complete-images/staff00a00.png",
+      "byte_length": 45979,
+      "sha256": "A0CF4A126CD98AFBBA9D56055B1F4EF96E9EEE44CA8AAD8EDC7CF3DE1D931898",
+      "upstream": {
+        "path": "thpatch-staff/staff00a00.png",
+        "byte_length": 49015,
+        "sha256": "13FF5E6E0E1AED25A1F6F3EB1A41151E5E6AC09173F88D5B49DC303B284CFFFE"
+      },
+      "archive": {
+        "resource": "staff01.anm",
+        "byte_length": 1120444,
+        "sha256": "88AE08420501B42ABAD5B0EEEE668A7EFB7826380B2D82A45B56E7B5593D2714"
+      },
+      "entry_offset": 0,
+      "pixel_offset": 5172,
+      "pixel_length": 262144,
+      "pixel_sha256": "2384B188C1A585E72E380A600692C787361499A60405937B71DAE5E212F119C3",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          1,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          2,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          3,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "operations": [
+        {
+          "sprite": 0,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 1,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 2,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 3,
+          "mode": "overwrite-nonopaque"
+        }
+      ],
+      "complete_pixel_sha256": "6051DC74FF5090DF9795E3040A6903475E11E47B7B3A40EB64EFB73AB6837520"
+    },
+    {
+      "resource": "data/end/staff00a01.png",
+      "path": "complete-images/staff00a01.png",
+      "byte_length": 29657,
+      "sha256": "C2617709439B90DA68F76473DE7D85D0FA6572AE77BED428EFB623B974FCEF5E",
+      "upstream": {
+        "path": "thpatch-staff/staff00a01.png",
+        "byte_length": 31573,
+        "sha256": "5CFB7CBC29BB35D8D7621EE692CE17CBE30C4A5E272FF946F278369A50E9E404"
+      },
+      "archive": {
+        "resource": "staff01.anm",
+        "byte_length": 1120444,
+        "sha256": "88AE08420501B42ABAD5B0EEEE668A7EFB7826380B2D82A45B56E7B5593D2714"
+      },
+      "entry_offset": 267316,
+      "pixel_offset": 267524,
+      "pixel_length": 262144,
+      "pixel_sha256": "49A6A43395D8792CD2638B92F636FAEB37D1E354C1A5185FC6DC2F107ADF6654",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "sprites": [
+        [
+          4,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          5,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          6,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          7,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "operations": [
+        {
+          "sprite": 4,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 5,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 6,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 7,
+          "mode": "overwrite-nonopaque"
+        }
+      ],
+      "complete_pixel_sha256": "0A7046887BE749B195768926C38B378C1907635B90F46E2ECE774984AA78D0E5"
+    },
+    {
+      "resource": "data/end/staff00a02.png",
+      "path": "complete-images/staff00a02.png",
+      "byte_length": 30199,
+      "sha256": "1D5DE07E58D80E26B325F9F890EC3C5945823D145063E68439C9C808B1D15D44",
+      "upstream": {
+        "path": "thpatch-staff/staff00a02.png",
+        "byte_length": 31211,
+        "sha256": "18EC0880B0321598C3302E9AD04DCAADBC14D545987BE3BCB12C9E6146DC4274"
+      },
+      "archive": {
+        "resource": "staff01.anm",
+        "byte_length": 1120444,
+        "sha256": "88AE08420501B42ABAD5B0EEEE668A7EFB7826380B2D82A45B56E7B5593D2714"
+      },
+      "entry_offset": 529668,
+      "pixel_offset": 529876,
+      "pixel_length": 262144,
+      "pixel_sha256": "CFF4C0CD14A3CE56392152F693A228316B82F48F35A22DDE2987E0B840F0803B",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "sprites": [
+        [
+          8,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          9,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          10,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          11,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "operations": [
+        {
+          "sprite": 8,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 9,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 10,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 11,
+          "mode": "overwrite-nonopaque"
+        }
+      ],
+      "complete_pixel_sha256": "CBB3632F562E8DCA9F0FCCB8ADF4B54F200E39F128A5D6159853CEE4BBB1922D"
+    },
+    {
+      "resource": "data/end/staff00a03.png",
+      "path": "complete-images/staff00a03.png",
+      "byte_length": 25410,
+      "sha256": "37D6933C11B86FCF32C07945AFE095FC1DC5A53F2075B5EF99BF507879436C8D",
+      "upstream": {
+        "path": "thpatch-staff/staff00a03.png",
+        "byte_length": 27987,
+        "sha256": "A7AF636E0BED6A607C9002924D80F87FBD337EB6211756DE21D6E3431F93AD30"
+      },
+      "archive": {
+        "resource": "staff01.anm",
+        "byte_length": 1120444,
+        "sha256": "88AE08420501B42ABAD5B0EEEE668A7EFB7826380B2D82A45B56E7B5593D2714"
+      },
+      "entry_offset": 792020,
+      "pixel_offset": 792228,
+      "pixel_length": 262144,
+      "pixel_sha256": "F84DB69F020A7A745972E3F18A4FCAEF0280419B0723414A61583163FC9096E9",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "sprites": [
+        [
+          12,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          13,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          14,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          15,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "operations": [
+        {
+          "sprite": 12,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 13,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 14,
+          "mode": "overwrite-nonopaque"
+        },
+        {
+          "sprite": 15,
+          "mode": "overwrite-nonopaque"
+        }
+      ],
+      "complete_pixel_sha256": "4160F6125911BDD02A072E5EA8F5517C46ABBB4933A271D3E9841A477860991C"
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "schema": "lilypatch.fixed-text-source.v1",
+  "game_id": "th15",
+  "target_id": "th15_100b",
+  "source_snapshots": {
+    "spellCard.txt": {
+      "byte_length": 4369,
+      "sha256": "73D61745C7667E298EE715772D71A9C64EBAEBD0A5B79CE2FB1A88C3D6388753"
+    },
+    "nonstd.txt": {
+      "byte_length": 6814,
+      "sha256": "0142989E6CD4563E84465B16B35A93F442FF8ED6AB2232086F94AE481D2483F4"
+    }
+  },
+  "documents": {
+    "spells": {
+      "sha256": "e0868241d179f69636fcf8c88928c284680be5d4ddf64799d414acfb8ee15cf9",
+      "byte_length": 10916,
+      "profiles": [
+        {
+          "id": "name-000",
+          "original": "「アポロ捏造説」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-001",
+          "original": "「トリニタリアンラプソディ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-002",
+          "original": "「フェイクアポロ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-003",
+          "original": "「人を殺める為の純粋な弾幕」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-004",
+          "original": "「原始の神霊界」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-005",
+          "original": "「地上穢の純化」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-006",
+          "original": "「掌の純光」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-007",
+          "original": "「最初で最後の無名の弾幕」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-008",
+          "original": "「殺意の百合」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-009",
+          "original": "「溢れ出る瑕穢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-010",
+          "original": "「片翼の白鷺」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-011",
+          "original": "「現代の神霊界」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-012",
+          "original": "「純粋なる狂気」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-013",
+          "original": "「袋の鼠を追い詰める為の単純な弾幕」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-014",
+          "original": "「震え凍える星」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-015",
+          "original": "兎符「ストロベリーダンゴ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-016",
+          "original": "兎符「ダンゴインフリューエンス」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-017",
+          "original": "兎符「ベリーベリーダンゴ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-018",
+          "original": "凶弾「スピードストライク」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-019",
+          "original": "地獄「ストライプドアビス」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-020",
+          "original": "地球「地獄に降る雨」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-021",
+          "original": "地球「邪穢在身」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-022",
+          "original": "夢符「ドリームキャッチャー」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-023",
+          "original": "夢符「刈安色の迷夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-024",
+          "original": "夢符「刈安色の錯綜迷夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-025",
+          "original": "夢符「夢我夢中」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-026",
+          "original": "夢符「愁永遠の夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-027",
+          "original": "夢符「緋色の圧迫悪夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-028",
+          "original": "夢符「緋色の悪夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-029",
+          "original": "夢符「蒼色のドリームキャッチャー」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-030",
+          "original": "夢符「藍色の愁三重夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-031",
+          "original": "夢符「藍色の愁夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-032",
+          "original": "弾符「イーグルシューティング」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-033",
+          "original": "弾符「鷹は撃ち抜いた」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-034",
+          "original": "月「アポロ反射鏡」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-035",
+          "original": "月「ルナティックインパクト」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-036",
+          "original": "月符「紺色の狂夢」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-037",
+          "original": "月見「セプテンバーフルムーン」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-038",
+          "original": "月見酒「ルナティックセプテンバー」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-039",
+          "original": "獄炎「かすりの獄意」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-040",
+          "original": "獄炎「グレイズインフェルノ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-041",
+          "original": "獄符「スターアンドストライプ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-042",
+          "original": "獄符「フラッシュアンドストライプ」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-043",
+          "original": "獄符「ヘルエクリプス」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-044",
+          "original": "獄符「地獄の蝕」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-045",
+          "original": "玉符「烏合の二重呪」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-046",
+          "original": "玉符「烏合の呪」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-047",
+          "original": "玉符「烏合の逆呪」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-048",
+          "original": "玉符「神々の光り輝く弾冠」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-049",
+          "original": "玉符「神々の弾冠」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-050",
+          "original": "玉符「穢身探知型機雷　改」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-051",
+          "original": "玉符「穢身探知型機雷」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-052",
+          "original": "異界「地獄のノンイデアル弾幕」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-053",
+          "original": "異界「逢魔ガ刻」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-054",
+          "original": "純符「ピュアリーバレットヘル」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-055",
+          "original": "純符「純粋な弾幕地獄」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-056",
+          "original": "胡蝶「バタフライサプランテーション」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-057",
+          "original": "超特急「ドリームエクスプレス」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-058",
+          "original": "這夢「クリーピングバレット」",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "name-059",
+          "original": "銃符「ルナティックガン」",
+          "maximum_bytes": 127
+        }
+      ]
+    },
+    "hardcoded": {
+      "sha256": "e35cd7b37a6d2744114d7491db7d3e07ce0e6d4d6a44f38d9cd29b60f7409bb6",
+      "byte_length": 3026,
+      "profiles": [
+        {
+          "id": "window-title",
+          "original": "東方紺珠伝　～ Legacy of Lunatic Kingdom. ver 1.00b",
+          "maximum_bytes": 512
+        },
+        {
+          "id": "music-locked-1",
+          "original": "　　＊＊選択した曲はまだゲーム中で再生されていません＊＊",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "music-locked-2",
+          "original": "　　　　曲のコメントがネタバレになる恐れがあります。",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "music-locked-3",
+          "original": "　　　　　　　　　それでも再生しますか？",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "music-locked-4",
+          "original": "　　　再生したい方は、もう一度決定ボタンを押してください。",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "music-locked-5",
+          "original": "　　　再生したくない方は、カーソルを移動してください。",
+          "maximum_bytes": 127
+        },
+        {
+          "id": "startup-dialog-title",
+          "original": "東方紺珠伝",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-label",
+          "original": "解像度を選択してください",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-640",
+          "original": "640×480",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-960",
+          "original": "960×720",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-resolution-1280",
+          "original": "1280×960 （推奨）",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-fullscreen",
+          "original": "フルスクリーンで起動する",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-ask",
+          "original": "起動時に毎回訊ねる",
+          "maximum_bytes": 255
+        },
+        {
+          "id": "startup-dialog-start",
+          "original": "ゲーム起動",
+          "maximum_bytes": 255
+        }
+      ]
+    }
+  },
+  "excluded": [
+    {
+      "original": "東方紺珠伝",
+      "reason": "startup-caption"
+    },
+    {
+      "original": "？？？？？？？？？？？？？？？？？？？？？",
+      "reason": "no-verified-terminal"
+    },
+    {
+      "original": "使えるパッドが存在しないようです、残念",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ステージデータが読み込めません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ステージデータが見つかりません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "セーブファイルが書き込めない",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "敵弾データが見つかりません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "エフェクトデータが見つかりません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "画面構成データが見つかりません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "文字の初期化に失敗しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "BGM の初期化に失敗しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "データのバージョンが違います",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "データファイルが存在しません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "16bit は取り込めない",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "確保しくり",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "コンフィグデータが見つからないので初期化しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "コンフィグデータが異常でしたので再初期化しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "フォグの使用を抑制します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "16Bit のテクスチャの使用を強制します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ウィンドウモードで起動します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "リファレンスラスタライザを強制します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "パッド、キーボードの入力に DirectInput を使用しません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ＢＧＭをメモリに読み込みます",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "垂直同期を取りません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "文字描画の環境を自動検出しません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ファイルが書き出せません %s",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "フォルダが書込み禁止属性になっているか、ディスクがいっぱいいっぱいになってませんか？",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "自機データが見つかりません。データが壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "東方紺珠伝",
+      "reason": "startup-caption"
+    },
+    {
+      "original": "リプレイファイル情報",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "コメントを書けます",
+      "reason": "replay-comment-file"
+    },
+    {
+      "original": "スコアファイルが書き込めない",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "？？？？？？？？？？？",
+      "reason": "identity"
+    },
+    {
+      "original": "ＭＳ ゴシック",
+      "reason": "font-request"
+    },
+    {
+      "original": "ＭＳ 明朝",
+      "reason": "font-request"
+    },
+    {
+      "original": "東方動作記録",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "再起動を要するオプションが変更されたので再起動します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "Direct3D オブジェクトは何故か作成出来なかった",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "Direct3D の初期化に失敗、この解像度には対応してません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "リフレッシュレートが60Hzではありません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "解像度 %d %dで起動します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "初回起動、画面を 32Bits で初期化しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "D3DTEXOPCAPS_ADD をサポートしていません、色加算エミュレートモードで動作します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "512 以上のテクスチャをサポートしていません。殆どの絵がボケて表示されます。",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "D3DFMT_A8R8G8B8 をサポートしていません、減色モードで動作します",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "二つは起動できません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectInput が使用できません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectInput SetDataFormat が使用できません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectInput SetCooperativeLevel が使用できません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectInput は正常に初期化されました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "有効なパッドを発見しました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectSound オブジェクトの初期化が失敗したよ",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "Sound ファイルが読み込めない データを確認 %s",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "DirectSound は正常に初期化されました",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ストリーミング用サウンドバッファを作成出来ませんでした",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "Wav ファイルじゃない %s",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "Wav ファイルじゃない? %s",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "ストリーミング用スレッドは終了しました。",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "テクスチャ格納先が足りません",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "アニメが読み込めません。データが失われてるか壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "アニメのバージョンが違います",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "テクスチャ %s が読み込めません。データが失われてるか壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "テクスチャ %s が作成できません。データが失われてるか壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "テクスチャが作成できません。データが失われてるか壊れています",
+      "reason": "not-in-target-exe"
+    },
+    {
+      "original": "未定義の関数名 %s",
+      "reason": "not-in-target-exe"
+    }
+  ]
+}

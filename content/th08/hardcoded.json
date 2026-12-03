@@ -1,0 +1,22 @@
+{
+  "schema": "lilypatch.th08.hardcoded-replacements.v1",
+  "research_only": true,
+  "replacements": [
+    {
+      "id": "bomb-reimu",
+      "source_id": "th08 Bomb Reimu"
+    },
+    {
+      "id": "spell-list-description",
+      "source_id": "th08 Spell Practice List Description"
+    },
+    {
+      "id": "spell-statistics-description",
+      "source_id": "th08 Spell Practice Description"
+    },
+    {
+      "id": "spell-statistics-percentages",
+      "source_id": "th08 Spell Practice Percentages"
+    }
+  ]
+}

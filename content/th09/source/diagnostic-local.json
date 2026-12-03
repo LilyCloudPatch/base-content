@@ -1,0 +1,151 @@
+{
+  "schema": "lilypatch.th09.diagnostic-local.v1",
+  "source": "LilyPatch",
+  "license": "CC-BY-SA-4.0",
+  "entries": {
+    "directplay-initialized": {
+      "original_lines": [
+        "DirectPlay が正常に初期化されたように見えた\r\n"
+      ],
+      "translated_lines": [
+        "DirectPlay 似乎已正常初始化\r\n"
+      ]
+    },
+    "native-diagnostic-8e3dc": {
+      "original_lines": [
+        "敵データのバージョンが違います\r\n"
+      ],
+      "translated_lines": [
+        "敌方数据版本不匹配\r\n"
+      ]
+    },
+    "native-diagnostic-90554": {
+      "original_lines": [
+        "DirectPlay 初期化失敗\r\n"
+      ],
+      "translated_lines": [
+        "DirectPlay 初始化失败\r\n"
+      ]
+    },
+    "native-diagnostic-905d4": {
+      "original_lines": [
+        "もひとつ有効なパッドを発見しました\r\n"
+      ],
+      "translated_lines": [
+        "又发现一个有效的手柄\r\n"
+      ]
+    },
+    "native-diagnostic-908b8": {
+      "original_lines": [
+        "文字描画の環境を自動検出しません\r\n"
+      ],
+      "translated_lines": [
+        "不自动检测文字绘制环境\r\n"
+      ]
+    },
+    "native-diagnostic-90b70": {
+      "original_lines": [
+        "error : 表示物の初期化に失敗しました\r\n"
+      ],
+      "translated_lines": [
+        "error : 显示资源初始化失败\r\n"
+      ]
+    },
+    "native-diagnostic-90ca0": {
+      "original_lines": [
+        "サービスプロバイダ列挙失敗:\t0x%x\r\n"
+      ],
+      "translated_lines": [
+        "服务提供者枚举失败:\t0x%x\r\n"
+      ]
+    },
+    "native-diagnostic-90cf4": {
+      "original_lines": [
+        "ポート設定失敗:\t0x%X\r\n"
+      ],
+      "translated_lines": [
+        "端口设置失败:\t0x%X\r\n"
+      ]
+    },
+    "native-diagnostic-90d18": {
+      "original_lines": [
+        "サービスプロバイダ設定失敗:\t0x%X\r\n"
+      ],
+      "translated_lines": [
+        "服务提供者设置失败:\t0x%X\r\n"
+      ]
+    },
+    "native-diagnostic-90d3c": {
+      "original_lines": [
+        "Device Address作成失敗\r\n"
+      ],
+      "translated_lines": [
+        "Device Address创建失败\r\n"
+      ]
+    },
+    "native-diagnostic-90d58": {
+      "original_lines": [
+        "ホストアドレスポート設定失敗\r\n"
+      ],
+      "translated_lines": [
+        "主机地址端口设置失败\r\n"
+      ]
+    },
+    "native-diagnostic-90d78": {
+      "original_lines": [
+        "ホストアドレスIP設定失敗\r\n"
+      ],
+      "translated_lines": [
+        "主机地址IP设置失败\r\n"
+      ]
+    },
+    "native-diagnostic-90da8": {
+      "original_lines": [
+        "Host Address作成失敗\r\n"
+      ],
+      "translated_lines": [
+        "Host Address创建失败\r\n"
+      ]
+    },
+    "native-diagnostic-90dc0": {
+      "original_lines": [
+        "新しいセッション作成失敗:\t 0x%X\r\n"
+      ],
+      "translated_lines": [
+        "创建新会话失败:\t 0x%X\r\n"
+      ]
+    },
+    "native-diagnostic-90e24": {
+      "original_lines": [
+        "CLSID_DP8SP_TCPIP 使用不可\r\n"
+      ],
+      "translated_lines": [
+        "CLSID_DP8SP_TCPIP 无法使用\r\n"
+      ]
+    },
+    "native-diagnostic-90e44": {
+      "original_lines": [
+        "IDirectPlay8Peer 初期化失敗:  0x%X\r\n"
+      ],
+      "translated_lines": [
+        "IDirectPlay8Peer 初始化失败:  0x%X\r\n"
+      ]
+    },
+    "native-diagnostic-90e6c": {
+      "original_lines": [
+        "IDirectPlay8Peer 作成失敗:  0x%X\r\n"
+      ],
+      "translated_lines": [
+        "IDirectPlay8Peer 创建失败:  0x%X\r\n"
+      ]
+    },
+    "native-diagnostic-91090": {
+      "original_lines": [
+        "テクスチャ %s が作成できません。データが失われてるか壊れています\r\n"
+      ],
+      "translated_lines": [
+        "无法创建纹理 %s。数据已丢失或损坏\r\n"
+      ]
+    }
+  }
+}

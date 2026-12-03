@@ -1,0 +1,3175 @@
+{
+  "schema": "lilypatch.th08.anm-images.v1",
+  "research_only": true,
+  "game_id": "th08",
+  "target_id": "th08_100d",
+  "archive_sha256": "9D7EDF43B8DDD347CBB641836F6B5050745DD936F688DAEBBF9382CA557043BB",
+  "resources": [
+    {
+      "entry_offset": 7253744,
+      "name": "data/title/sl_text.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 5,
+      "scripts": 6,
+      "pixel_offset": 7255372,
+      "pixel_length": 131072,
+      "pixel_sha256": "6810753C0A8E7247FC19892865501A40C418B8803CA42C9B0C922FF0E72B3E32",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_text.png",
+      "source_sha256": "5C983948B204BC780B4E6FB0E75176C94A64812B2BF33A0161AD2BF33C8104C9",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6726492,
+      "name": "data/title/select01.png",
+      "width": 512,
+      "height": 512,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 18,
+      "scripts": 5,
+      "pixel_offset": 6729456,
+      "pixel_length": 524288,
+      "pixel_sha256": "7F539ACF1B592FFC598E2429A50E7844AB7F95B51FBECC16B1FAA5F48822E3C2",
+      "texture_width": 512,
+      "texture_height": 512,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/select01.png",
+      "source_sha256": "023D5184027BB83155613E99B53A9FF0AC85E90E47CFDCF6CDA224B81EE4817C",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 512,
+      "source_height": 512,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5147628,
+      "name": "data/title/sl_pltxt0.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5148128,
+      "pixel_length": 131072,
+      "pixel_sha256": "95340C8AD4E0FF6ABABFC8DF418BDC6ACE4CB2435BFD47F753784780E8F946D5",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt0.png",
+      "source_sha256": "8684EB0EF66193989BE2D72BCFB8465766E49A1B19D66134BE06A61A5E463986",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5279200,
+      "name": "data/title/sl_pltxt1.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5279700,
+      "pixel_length": 131072,
+      "pixel_sha256": "E4397604FA4788D7E799BB7E81C300D9B96E62227EB9B1D502F7CB6BCE99A0FC",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt1.png",
+      "source_sha256": "ECEA0A84EF39D8ED9CE03DCEEA1E7E9B6EA9AE836AD9431912FBE510B973F2DC",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5410772,
+      "name": "data/title/sl_pltxt2.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5411272,
+      "pixel_length": 131072,
+      "pixel_sha256": "3AD06CC61566799DA0A8F9FC5104B00E195CBDBF6542425365980A8F55776E41",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt2.png",
+      "source_sha256": "A9D85BC90D1A4C69EA3A132276F1C40165FF4C8446EABF24013886E804D6F804",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5542344,
+      "name": "data/title/sl_pltxt3.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5542844,
+      "pixel_length": 131072,
+      "pixel_sha256": "917A454CB786AC63224D22E9B9DE2AC3AD4C07E1FE96886BC22721C16A5580DF",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt3.png",
+      "source_sha256": "C0D4167916E3770754A57AC9DD8DA25DA296691652F39B64AE79C6F8CC24D174",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5673916,
+      "name": "data/title/sl_pltxt4.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5674416,
+      "pixel_length": 131072,
+      "pixel_sha256": "06A98E0AAAA7C3E7CAABC8AA92AC08EFE1BDC7FE8CDF1BCF548E534807BFEF45",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt4.png",
+      "source_sha256": "85FF65EB1B2804DC89A947F58896EF5E0DA6186AF79F4278BDEAE6617D0FC1E3",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5805488,
+      "name": "data/title/sl_pltxt5.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5805988,
+      "pixel_length": 131072,
+      "pixel_sha256": "0DAFD15189415A2A92D1AF24C68152CD3AFD21D4526783EA8A317D94D63C1FDD",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt5.png",
+      "source_sha256": "29B273E0EDF837D569CEA36ED59EEAB9C17E4E3A81607CF428D852551C1882D5",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 5937060,
+      "name": "data/title/sl_pltxt6.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 5937560,
+      "pixel_length": 131072,
+      "pixel_sha256": "2BFDDF97EE9A7201907122A351BD6FDF58890C4E6844DD69C82CC7766C369A9E",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt6.png",
+      "source_sha256": "006F84F7D0368FECF3D35BD6BD3C763DE33DBEA29DA898FDA9A1BF8D60E8A3F3",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6068632,
+      "name": "data/title/sl_pltxt7.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 6069132,
+      "pixel_length": 131072,
+      "pixel_sha256": "D33671391143D048BC211D55D4C2FDBE568C6BFFCB06CADE3983565E31F02A81",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt7.png",
+      "source_sha256": "93C1C9826B22D5CF2E33F9269BF2FB602DC34B52399A4CF9CA3352E4C8031BE7",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6200204,
+      "name": "data/title/sl_pltxt8.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 6200704,
+      "pixel_length": 131072,
+      "pixel_sha256": "3F37DD7A6EDA9BE6AB705ABBC7B54E8831B62848214A2EA4F47D3A60CED550B4",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt8.png",
+      "source_sha256": "B6F98935ECE0D4996890700236A150874C3293C698C61B3D7FF49A974A939CD4",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6331776,
+      "name": "data/title/sl_pltxt9.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 6332276,
+      "pixel_length": 131072,
+      "pixel_sha256": "79D41993B318827D4B1AD870601824F0A01A736C5CDCB6323385B4A2482722F1",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt9.png",
+      "source_sha256": "B17C2EC0189738DB19DB2E6ED9B64C20F67ED54C6EFF3E55AB0069F0BFE8DA71",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6463348,
+      "name": "data/title/sl_pltxt10.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 6463848,
+      "pixel_length": 131072,
+      "pixel_sha256": "3B44754670707766B3604AFE4479E8CB00B4674863008DD0293CEC36CD7FAB03",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt10.png",
+      "source_sha256": "DC6D7E0688FF8ED2B24169F64C528923EEB7E520080781F782C9BDEAE560BE24",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 6594920,
+      "name": "data/title/sl_pltxt11.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 6595420,
+      "pixel_length": 131072,
+      "pixel_sha256": "82139E729E57788C030B17F4EF636022A424EA5C1C12DD157F8FB7F1527039F0",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/sl_pltxt11.png",
+      "source_sha256": "D371EE7CCBD89D62FB343D7081B5E3383FFD9330373F0FD4520123FFA52D6AE7",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 809284,
+      "name": "data/title/replay00.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 13,
+      "scripts": 34,
+      "pixel_offset": 816716,
+      "pixel_length": 131072,
+      "pixel_sha256": "31CBFFC70A43A92ED3A2A3812326A10854966B423DC291C6F9FAE461BFEB3C42",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/title01.anm",
+      "archive_length": 7386444,
+      "archive_sha256": "1D4CBC0F58C2CE1DF294453E6F10E57EBA5120BE92112A45B09C616197534C07",
+      "source": "data/title/replay00.png",
+      "source_sha256": "D56B3DEAFF53C7D0B38EE37AFBD1CFC768518B698C590F91657DB003F6B80947",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/result/music00.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 268,
+      "pixel_length": 131072,
+      "pixel_sha256": "6B309DA8416EC2C8A5740E24A8B5A0501167A7A46C0D2B49313FBB93F45A99FE",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/music00.anm",
+      "archive_length": 138860,
+      "archive_sha256": "275759A5E01728524553F484C8D852758CB05ACD126A9243FEC32FB47EDF9DA2",
+      "source": "data/result/music00.png",
+      "source_sha256": "69C63940011275E41166792F863B3C27FE3B16ABF392C25B82480E6DE88887E6",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/result/result00.png",
+      "width": 512,
+      "height": 512,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 25,
+      "scripts": 41,
+      "pixel_offset": 28984,
+      "pixel_length": 524288,
+      "pixel_sha256": "F8EE882FABE391F5805E9CA50D707B63B9EEA5355E7B68F6B96707ED6667C927",
+      "texture_width": 512,
+      "texture_height": 512,
+      "texture_format": 5,
+      "archive_path": "data/result00.anm",
+      "archive_length": 952980,
+      "archive_sha256": "F91A80DD3221489C9973F0348604E8CFE6378A11EFC388EEE3E93F9E1D935B22",
+      "source": "data/result/result00.png",
+      "source_sha256": "A21508DC109AF47A9600D940EEA2833B1E0722A40F59EC9E3C9D6002733542AC",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 512,
+      "source_height": 512,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 685712,
+      "name": "data/result/result02.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 7,
+      "scripts": 23,
+      "pixel_offset": 690540,
+      "pixel_length": 131072,
+      "pixel_sha256": "DBDABC8D0658EC7E99BE95CCA3DB75E363B0D7540846DF3EBEB46B898ABEF73A",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/result00.anm",
+      "archive_length": 952980,
+      "archive_sha256": "F91A80DD3221489C9973F0348604E8CFE6378A11EFC388EEE3E93F9E1D935B22",
+      "source": "data/result/result02.png",
+      "source_sha256": "310C75E50DF59DE8DAD5CA8159E086052A81350FA0E49893DD90732C095098D8",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 821612,
+      "name": "data/result/result03.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 821908,
+      "pixel_length": 131072,
+      "pixel_sha256": "40E616A3E3E3B94F6045965BAA1DA886DFC310A43B0EC9B90D8A27DC85927513",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/result00.anm",
+      "archive_length": 952980,
+      "archive_sha256": "F91A80DD3221489C9973F0348604E8CFE6378A11EFC388EEE3E93F9E1D935B22",
+      "source": "data/result/result03.png",
+      "source_sha256": "4E899E9AFD7B0AC0ED6789BBB4C259A072855D0FD4E255AC0A55E9364FDA052D",
+      "scope": "Whole final thpatch translation texture as approved by the user; original ANM scripts and unrelated texture entries remain unchanged.",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "whole_texture",
+      "sprite_regions": []
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/ascii/ascii.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 160,
+      "scripts": 12,
+      "pixel_offset": 6132,
+      "pixel_length": 131072,
+      "pixel_sha256": "9CE82AFC530228B761035B067D8F841EAFDC65D73686730996B3076866D3F4D6",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/ascii.anm",
+      "archive_length": 405420,
+      "archive_sha256": "F703D05264E942B31B8B5AF92B4F9C1C6B97649EA933FA893844130C19DB4947",
+      "source": "data/ascii/ascii.png",
+      "source_sha256": "94C1AE0DC25C63E582F4AF462BBC98AE50DE5389B2D7BABE959CFE1A76AEDDEB",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          8,
+          8
+        ],
+        [
+          1,
+          8,
+          0,
+          8,
+          8
+        ],
+        [
+          2,
+          16,
+          0,
+          8,
+          8
+        ],
+        [
+          3,
+          24,
+          0,
+          8,
+          8
+        ],
+        [
+          4,
+          32,
+          0,
+          8,
+          8
+        ],
+        [
+          5,
+          40,
+          0,
+          8,
+          8
+        ],
+        [
+          6,
+          48,
+          0,
+          8,
+          8
+        ],
+        [
+          7,
+          56,
+          0,
+          8,
+          8
+        ],
+        [
+          8,
+          64,
+          0,
+          8,
+          8
+        ],
+        [
+          9,
+          72,
+          0,
+          8,
+          8
+        ],
+        [
+          10,
+          80,
+          0,
+          48,
+          8
+        ],
+        [
+          11,
+          128,
+          0,
+          8,
+          8
+        ],
+        [
+          12,
+          136,
+          0,
+          8,
+          8
+        ],
+        [
+          13,
+          144,
+          0,
+          8,
+          8
+        ],
+        [
+          14,
+          152,
+          0,
+          8,
+          8
+        ],
+        [
+          15,
+          160,
+          0,
+          8,
+          8
+        ],
+        [
+          16,
+          168,
+          0,
+          8,
+          8
+        ],
+        [
+          17,
+          176,
+          0,
+          8,
+          8
+        ],
+        [
+          18,
+          184,
+          0,
+          8,
+          8
+        ],
+        [
+          19,
+          192,
+          0,
+          8,
+          8
+        ],
+        [
+          20,
+          200,
+          0,
+          8,
+          8
+        ],
+        [
+          21,
+          128,
+          8,
+          8,
+          8
+        ],
+        [
+          22,
+          136,
+          8,
+          8,
+          8
+        ],
+        [
+          23,
+          144,
+          8,
+          8,
+          8
+        ],
+        [
+          24,
+          152,
+          8,
+          8,
+          8
+        ],
+        [
+          25,
+          160,
+          8,
+          8,
+          8
+        ],
+        [
+          26,
+          168,
+          8,
+          8,
+          8
+        ],
+        [
+          27,
+          176,
+          8,
+          8,
+          8
+        ],
+        [
+          28,
+          184,
+          8,
+          8,
+          8
+        ],
+        [
+          29,
+          192,
+          8,
+          8,
+          8
+        ],
+        [
+          30,
+          200,
+          8,
+          8,
+          8
+        ],
+        [
+          31,
+          0,
+          32,
+          16,
+          16
+        ],
+        [
+          32,
+          16,
+          32,
+          16,
+          16
+        ],
+        [
+          33,
+          32,
+          32,
+          16,
+          16
+        ],
+        [
+          34,
+          48,
+          32,
+          16,
+          16
+        ],
+        [
+          35,
+          64,
+          32,
+          16,
+          16
+        ],
+        [
+          36,
+          80,
+          32,
+          16,
+          16
+        ],
+        [
+          37,
+          96,
+          32,
+          16,
+          16
+        ],
+        [
+          38,
+          112,
+          32,
+          16,
+          16
+        ],
+        [
+          39,
+          128,
+          32,
+          16,
+          16
+        ],
+        [
+          40,
+          144,
+          32,
+          16,
+          16
+        ],
+        [
+          41,
+          160,
+          32,
+          16,
+          16
+        ],
+        [
+          42,
+          176,
+          32,
+          16,
+          16
+        ],
+        [
+          43,
+          192,
+          32,
+          16,
+          16
+        ],
+        [
+          44,
+          208,
+          32,
+          16,
+          16
+        ],
+        [
+          45,
+          224,
+          32,
+          16,
+          16
+        ],
+        [
+          46,
+          240,
+          32,
+          16,
+          16
+        ],
+        [
+          47,
+          0,
+          48,
+          16,
+          16
+        ],
+        [
+          48,
+          16,
+          48,
+          16,
+          16
+        ],
+        [
+          49,
+          32,
+          48,
+          16,
+          16
+        ],
+        [
+          50,
+          48,
+          48,
+          16,
+          16
+        ],
+        [
+          51,
+          64,
+          48,
+          16,
+          16
+        ],
+        [
+          52,
+          80,
+          48,
+          16,
+          16
+        ],
+        [
+          53,
+          96,
+          48,
+          16,
+          16
+        ],
+        [
+          54,
+          112,
+          48,
+          16,
+          16
+        ],
+        [
+          55,
+          128,
+          48,
+          16,
+          16
+        ],
+        [
+          56,
+          144,
+          48,
+          16,
+          16
+        ],
+        [
+          57,
+          160,
+          48,
+          16,
+          16
+        ],
+        [
+          58,
+          176,
+          48,
+          16,
+          16
+        ],
+        [
+          59,
+          192,
+          48,
+          16,
+          16
+        ],
+        [
+          60,
+          208,
+          48,
+          16,
+          16
+        ],
+        [
+          61,
+          224,
+          48,
+          16,
+          16
+        ],
+        [
+          62,
+          240,
+          48,
+          16,
+          16
+        ],
+        [
+          63,
+          0,
+          64,
+          16,
+          16
+        ],
+        [
+          64,
+          16,
+          64,
+          16,
+          16
+        ],
+        [
+          65,
+          32,
+          64,
+          16,
+          16
+        ],
+        [
+          66,
+          48,
+          64,
+          16,
+          16
+        ],
+        [
+          67,
+          64,
+          64,
+          16,
+          16
+        ],
+        [
+          68,
+          80,
+          64,
+          16,
+          16
+        ],
+        [
+          69,
+          96,
+          64,
+          16,
+          16
+        ],
+        [
+          70,
+          112,
+          64,
+          16,
+          16
+        ],
+        [
+          71,
+          128,
+          64,
+          16,
+          16
+        ],
+        [
+          72,
+          144,
+          64,
+          16,
+          16
+        ],
+        [
+          73,
+          160,
+          64,
+          16,
+          16
+        ],
+        [
+          74,
+          176,
+          64,
+          16,
+          16
+        ],
+        [
+          75,
+          192,
+          64,
+          16,
+          16
+        ],
+        [
+          76,
+          208,
+          64,
+          16,
+          16
+        ],
+        [
+          77,
+          224,
+          64,
+          16,
+          16
+        ],
+        [
+          78,
+          240,
+          64,
+          16,
+          16
+        ],
+        [
+          79,
+          0,
+          80,
+          16,
+          16
+        ],
+        [
+          80,
+          16,
+          80,
+          16,
+          16
+        ],
+        [
+          81,
+          32,
+          80,
+          16,
+          16
+        ],
+        [
+          82,
+          48,
+          80,
+          16,
+          16
+        ],
+        [
+          83,
+          64,
+          80,
+          16,
+          16
+        ],
+        [
+          84,
+          80,
+          80,
+          16,
+          16
+        ],
+        [
+          85,
+          96,
+          80,
+          16,
+          16
+        ],
+        [
+          86,
+          112,
+          80,
+          16,
+          16
+        ],
+        [
+          87,
+          128,
+          80,
+          16,
+          16
+        ],
+        [
+          88,
+          144,
+          80,
+          16,
+          16
+        ],
+        [
+          89,
+          160,
+          80,
+          16,
+          16
+        ],
+        [
+          90,
+          176,
+          80,
+          16,
+          16
+        ],
+        [
+          91,
+          192,
+          80,
+          16,
+          16
+        ],
+        [
+          92,
+          208,
+          80,
+          16,
+          16
+        ],
+        [
+          93,
+          224,
+          80,
+          16,
+          16
+        ],
+        [
+          94,
+          240,
+          80,
+          16,
+          16
+        ],
+        [
+          95,
+          0,
+          96,
+          16,
+          16
+        ],
+        [
+          96,
+          16,
+          96,
+          16,
+          16
+        ],
+        [
+          97,
+          32,
+          96,
+          16,
+          16
+        ],
+        [
+          98,
+          48,
+          96,
+          16,
+          16
+        ],
+        [
+          99,
+          64,
+          96,
+          16,
+          16
+        ],
+        [
+          100,
+          80,
+          96,
+          16,
+          16
+        ],
+        [
+          101,
+          96,
+          96,
+          16,
+          16
+        ],
+        [
+          102,
+          112,
+          96,
+          16,
+          16
+        ],
+        [
+          103,
+          128,
+          96,
+          16,
+          16
+        ],
+        [
+          104,
+          144,
+          96,
+          16,
+          16
+        ],
+        [
+          105,
+          160,
+          96,
+          16,
+          16
+        ],
+        [
+          106,
+          176,
+          96,
+          16,
+          16
+        ],
+        [
+          107,
+          192,
+          96,
+          16,
+          16
+        ],
+        [
+          108,
+          208,
+          96,
+          16,
+          16
+        ],
+        [
+          109,
+          224,
+          96,
+          16,
+          16
+        ],
+        [
+          110,
+          240,
+          96,
+          16,
+          16
+        ],
+        [
+          111,
+          0,
+          112,
+          16,
+          16
+        ],
+        [
+          112,
+          16,
+          112,
+          16,
+          16
+        ],
+        [
+          113,
+          32,
+          112,
+          16,
+          16
+        ],
+        [
+          114,
+          48,
+          112,
+          16,
+          16
+        ],
+        [
+          115,
+          64,
+          112,
+          16,
+          16
+        ],
+        [
+          116,
+          80,
+          112,
+          16,
+          16
+        ],
+        [
+          117,
+          96,
+          112,
+          16,
+          16
+        ],
+        [
+          118,
+          112,
+          112,
+          16,
+          16
+        ],
+        [
+          119,
+          128,
+          112,
+          16,
+          16
+        ],
+        [
+          120,
+          144,
+          112,
+          16,
+          16
+        ],
+        [
+          121,
+          160,
+          112,
+          16,
+          16
+        ],
+        [
+          122,
+          176,
+          112,
+          16,
+          16
+        ],
+        [
+          123,
+          192,
+          112,
+          16,
+          16
+        ],
+        [
+          124,
+          208,
+          112,
+          16,
+          16
+        ],
+        [
+          125,
+          224,
+          112,
+          16,
+          16
+        ],
+        [
+          126,
+          240,
+          112,
+          16,
+          16
+        ],
+        [
+          127,
+          224,
+          16,
+          16,
+          16
+        ],
+        [
+          128,
+          240,
+          16,
+          16,
+          16
+        ],
+        [
+          129,
+          0,
+          16,
+          48,
+          16
+        ],
+        [
+          130,
+          48,
+          16,
+          48,
+          16
+        ],
+        [
+          131,
+          96,
+          16,
+          48,
+          16
+        ],
+        [
+          132,
+          144,
+          16,
+          48,
+          16
+        ],
+        [
+          133,
+          0,
+          128,
+          256,
+          32
+        ],
+        [
+          134,
+          0,
+          160,
+          256,
+          32
+        ],
+        [
+          135,
+          0,
+          192,
+          144,
+          16
+        ],
+        [
+          136,
+          0,
+          208,
+          8,
+          12
+        ],
+        [
+          137,
+          8,
+          208,
+          8,
+          12
+        ],
+        [
+          138,
+          16,
+          208,
+          8,
+          12
+        ],
+        [
+          139,
+          24,
+          208,
+          8,
+          12
+        ],
+        [
+          140,
+          32,
+          208,
+          8,
+          12
+        ],
+        [
+          141,
+          40,
+          208,
+          8,
+          12
+        ],
+        [
+          142,
+          48,
+          208,
+          8,
+          12
+        ],
+        [
+          143,
+          56,
+          208,
+          8,
+          12
+        ],
+        [
+          144,
+          64,
+          208,
+          8,
+          12
+        ],
+        [
+          145,
+          72,
+          208,
+          8,
+          12
+        ],
+        [
+          146,
+          80,
+          208,
+          8,
+          12
+        ],
+        [
+          147,
+          88,
+          208,
+          8,
+          12
+        ],
+        [
+          148,
+          96,
+          208,
+          8,
+          12
+        ],
+        [
+          149,
+          104,
+          208,
+          8,
+          12
+        ],
+        [
+          150,
+          112,
+          208,
+          8,
+          12
+        ],
+        [
+          151,
+          120,
+          208,
+          8,
+          12
+        ],
+        [
+          152,
+          128,
+          208,
+          8,
+          12
+        ],
+        [
+          153,
+          160,
+          208,
+          16,
+          16
+        ],
+        [
+          154,
+          176,
+          208,
+          16,
+          16
+        ],
+        [
+          155,
+          0,
+          224,
+          128,
+          16
+        ],
+        [
+          156,
+          128,
+          224,
+          48,
+          16
+        ],
+        [
+          157,
+          0,
+          240,
+          48,
+          16
+        ],
+        [
+          158,
+          48,
+          240,
+          48,
+          16
+        ],
+        [
+          159,
+          144,
+          224,
+          112,
+          32
+        ]
+      ],
+      "scope": "Sparse source artwork: skip an alpha-empty source sprite, overwrite nonempty sprites in original table order. Exact original nonopaque sprite geometry only; no language-based selection or script changes."
+    },
+    {
+      "entry_offset": 270980,
+      "name": "data/ascii/pause.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 23,
+      "scripts": 15,
+      "pixel_offset": 274348,
+      "pixel_length": 131072,
+      "pixel_sha256": "B6A2C5B9431ABF787BBD52FA66FBFB89CC945865B6F352D94524185D7DB404BD",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/ascii.anm",
+      "archive_length": 405420,
+      "archive_sha256": "F703D05264E942B31B8B5AF92B4F9C1C6B97649EA933FA893844130C19DB4947",
+      "source": "data/ascii/pause.png",
+      "source_sha256": "1011BDC31154C2C0BEB5422BBF31780C1E9AE6804E164CA012D979808A143EB4",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          268,
+          0,
+          0,
+          112,
+          32
+        ],
+        [
+          269,
+          0,
+          32,
+          160,
+          32
+        ],
+        [
+          270,
+          0,
+          64,
+          224,
+          32
+        ],
+        [
+          271,
+          0,
+          96,
+          192,
+          32
+        ],
+        [
+          272,
+          160,
+          32,
+          96,
+          32
+        ],
+        [
+          273,
+          0,
+          128,
+          224,
+          32
+        ],
+        [
+          274,
+          0,
+          160,
+          112,
+          32
+        ],
+        [
+          275,
+          112,
+          160,
+          64,
+          32
+        ],
+        [
+          276,
+          176,
+          160,
+          80,
+          32
+        ],
+        [
+          277,
+          0,
+          192,
+          32,
+          32
+        ],
+        [
+          278,
+          32,
+          192,
+          32,
+          32
+        ],
+        [
+          279,
+          64,
+          192,
+          32,
+          32
+        ],
+        [
+          280,
+          96,
+          192,
+          32,
+          32
+        ],
+        [
+          281,
+          128,
+          192,
+          32,
+          32
+        ],
+        [
+          282,
+          0,
+          224,
+          160,
+          32
+        ],
+        [
+          283,
+          192,
+          0,
+          64,
+          16
+        ],
+        [
+          284,
+          192,
+          16,
+          64,
+          16
+        ],
+        [
+          285,
+          128,
+          0,
+          64,
+          16
+        ],
+        [
+          286,
+          128,
+          16,
+          64,
+          16
+        ],
+        [
+          287,
+          192,
+          192,
+          64,
+          16
+        ],
+        [
+          288,
+          192,
+          208,
+          64,
+          16
+        ],
+        [
+          289,
+          192,
+          224,
+          64,
+          16
+        ],
+        [
+          290,
+          192,
+          240,
+          64,
+          16
+        ]
+      ],
+      "scope": "Sparse source artwork: skip an alpha-empty source sprite, overwrite nonempty sprites in original table order. Exact original nonopaque sprite geometry only; no language-based selection or script changes."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st01/face_st01_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "A7D4A63494B1BD5D74817E4BE8505557353EAE271A1ECF28FD6803CB463A89BB",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st01.anm",
+      "archive_length": 952872,
+      "archive_sha256": "603B9C5C2C172B35BB355D30B4122DC4DA33E2BE46D869D07D44E52F3D678A7C",
+      "source": "data/face/st01/face_st01_name.png",
+      "source_sha256": "D9C3B05043AC743155B047F2F34404623CECBBD6B38243724D40410432C6AA9E",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st02/face_st02_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "5A2F6479BF5B44169B1187308F18DC315F399AF16DA768084B937F40100FD473",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st02.anm",
+      "archive_length": 1084556,
+      "archive_sha256": "F1E7107A6F039F7B4A9C212E98927FD68CD13AB944C74E44A99D80F679CB5A27",
+      "source": "data/face/st02/face_st02_name.png",
+      "source_sha256": "8C0C6139E64166303CC426C3CC8786B3F15033F16AA8C51D5B65368F78942366",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st03/face_st03_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "46CD60EF39DE379A5299E42AFA82FAFBEEC180E833DDE80E8CC90A4C555D4EDB",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st03.anm",
+      "archive_length": 1347924,
+      "archive_sha256": "B3A53C7F82BBAB334E0076BB50DFAF2D71B15DB4AFACBA7E807B184DF24B237F",
+      "source": "data/face/st03/face_st03_name.png",
+      "source_sha256": "0F19E512FAE0E715510CDE499ABB97D4CC7D88E20F6C70516219FF16467CD682",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st04a/face_st04a_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "1ABEB26C7BF8186FD07BF90AABB955D0B82CF67DAE535FBDA16B7DACB52B01E1",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st04a.anm",
+      "archive_length": 1348020,
+      "archive_sha256": "6C5F8A754C5616033045DE9DC74D743E60A651B2AFA30B08DD2A0042C447A838",
+      "source": "data/face/st04a/face_st04a_name.png",
+      "source_sha256": "22A6BB147691434E194864CDFEBBED67E2D364460C8DCADBF5999C4AA05A871F",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st04b/face_st04b_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "0C126FA81F633A8CC735444430C365FB1DD84D2150A3CCA7090CC84C24D7A23A",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st04b.anm",
+      "archive_length": 1479720,
+      "archive_sha256": "CDC66E116566698730756D3DDC0DF7562EDC43AF3EA0F9309D4B1FD03BA38F73",
+      "source": "data/face/st04b/face_st04b_name.png",
+      "source_sha256": "BA1EE5F0D65DA990684AD882B8B642D12F04799EDB0D88361D4DE061ADEA053E",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st05/face_st05_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "AD42974D55A7D7E8C3BE25074A09067A23E2DE4D3C3AA42D17C5667620B93C4C",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st05.anm",
+      "archive_length": 1871672,
+      "archive_sha256": "09445197921580B6F676BBAFFD804224F83901F08B7C0AD23830FABBFCA4A9A4",
+      "source": "data/face/st05/face_st05_name.png",
+      "source_sha256": "42E20A0BD5FAE8C0DA7480AF0EFD2DD8085F9AE31E8526900AADB18FB6600DAA",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 1048856,
+      "name": "data/face/st06/face_st06_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 1049124,
+      "pixel_length": 32768,
+      "pixel_sha256": "5127F37E27C8D5851C557DAB823F439BBB20E7EA23CEDD43F79088D2FD413753",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st06.anm",
+      "archive_length": 2395984,
+      "archive_sha256": "D7ABD05FCA89B5D2A4AB76D4A77F5DF7660C755EDDB761046B1D8B721437FFD7",
+      "source": "data/face/st06/face_st06_name.png",
+      "source_sha256": "A78C29870B25E69781054E91982547D73D5C853D3F5EDFF1DFFB27550ED274D3",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 1048856,
+      "name": "data/face/st07/face_st07_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 1049124,
+      "pixel_length": 32768,
+      "pixel_sha256": "A3BCCB5334B1724ED743DE2E63C626BF45A0CD97345CB7E79A4B36C48F43694A",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st07.anm",
+      "archive_length": 2133228,
+      "archive_sha256": "3BE6157311E39A8794B5D8F66810EB35599950E7899A0F4E4C523A1C89BF45F4",
+      "source": "data/face/st07/face_st07_name.png",
+      "source_sha256": "BC844F14BD041B8A82091AA959DFF9A8A3D3BB21B7B27C908DD1FC97D2858187",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 1048856,
+      "name": "data/face/st08/face_st08_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 1049124,
+      "pixel_length": 32768,
+      "pixel_sha256": "5FCAEF6D9DAAFC8D25FC9BD6C0A8AE2F597219A7C1D79900498184231269C187",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st08.anm",
+      "archive_length": 2658740,
+      "archive_sha256": "76359BE7286145765D2A57E62CB48231C35EE9ACE6CC44E9AFCC923BDC102DD3",
+      "source": "data/face/st08/face_st08_name.png",
+      "source_sha256": "74241B8396E5B2B89429709F5767A6139A1F68F5DD85B119C46596A1769C78DE",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 524568,
+      "name": "data/face/st06/face_st06_name.png",
+      "width": 256,
+      "height": 64,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 1,
+      "scripts": 1,
+      "pixel_offset": 524836,
+      "pixel_length": 32768,
+      "pixel_sha256": "5127F37E27C8D5851C557DAB823F439BBB20E7EA23CEDD43F79088D2FD413753",
+      "texture_width": 256,
+      "texture_height": 64,
+      "texture_format": 5,
+      "archive_path": "data/face_st08m.anm",
+      "archive_length": 689616,
+      "archive_sha256": "941CD4AC58D03C24A8F6A7230DBD4BF4DDD0C81F3DCD48952BFB466079029CAB",
+      "source": "data/face/st06/face_st06_name.png",
+      "source_sha256": "A78C29870B25E69781054E91982547D73D5C853D3F5EDFF1DFFB27550ED274D3",
+      "source_width": 256,
+      "source_height": 64,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          1,
+          0,
+          0,
+          256,
+          48
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg1txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 836,
+      "pixel_length": 262144,
+      "pixel_sha256": "416863D7384D036E664555F29305369A1E5251643274B106CB4A3ED0A0751B05",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg1txt.anm",
+      "archive_length": 262980,
+      "archive_sha256": "91D28E98663103522A17868C1C0F8A6F5D46D06B266295D3DF5B44439F139A9F",
+      "source": "data/text/stg1txt.png",
+      "source_sha256": "E1982045B5A352562EDB0B1992EFAF3FB029D485784F6931A14B4EC2AACFB1E8",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg2txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 836,
+      "pixel_length": 262144,
+      "pixel_sha256": "62AA9B4CF8727B630F9C5F97EE049D4156DED4D0463862160B8832798E37A631",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg2txt.anm",
+      "archive_length": 262980,
+      "archive_sha256": "20CBE0610B86D9057574D5813F0137F2B56A15C7A9945FAAADC4AC18648DA650",
+      "source": "data/text/stg2txt.png",
+      "source_sha256": "17245D528E5F053099AEDF76E62CF075593E493C0573F72FA4DA934F53A342C6",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg3txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 836,
+      "pixel_length": 262144,
+      "pixel_sha256": "A50A63520E45A63BC3381B67CBAC7A48973C07B3CFB274FC99EA162B6D7B64CE",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg3txt.anm",
+      "archive_length": 262980,
+      "archive_sha256": "348CBD80161076B57AD41CF360CFFAAE2411D84B0DAC26692787AD0286B7F28F",
+      "source": "data/text/stg3txt.png",
+      "source_sha256": "655423CFD0D2951AE963D652B9C9389A70F0A224AABB54791E3F65CD67C64C4F",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg4atxt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 836,
+      "pixel_length": 262144,
+      "pixel_sha256": "AAF9278B89F4510C1A2F73B8500D455E7C682B1D1C1569DB99A9758F76A62F89",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg4atxt.anm",
+      "archive_length": 262980,
+      "archive_sha256": "AE2BB0AE8A23B10AF7E843E3B3ADCDD0ADBA96BBF21BD68E8E5D60446F596F41",
+      "source": "data/text/stg4atxt.png",
+      "source_sha256": "EB665E27705C67D1BF89343CE3C417621CC0105EFF1BD7D26EAF9B717EC1E2B6",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg4btxt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 836,
+      "pixel_length": 262144,
+      "pixel_sha256": "0B7D5BB2A166E55734F7DA53116B03E7AB6966CD7386793CFFCFD7B240E363D6",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg4btxt.anm",
+      "archive_length": 262980,
+      "archive_sha256": "92F121144A6ACEA5C91AED0E21A0867C5B7E543B7EDDE6A502DA4C58A7D698E8",
+      "source": "data/text/stg4btxt.png",
+      "source_sha256": "3853AF22E4D0A508ED66DB455F6833EEB5E7D1BF7860EAE607665AA6D5A8E306",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg5txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 6,
+      "scripts": 4,
+      "pixel_offset": 872,
+      "pixel_length": 262144,
+      "pixel_sha256": "B2713051C3F08F5499BD332CD5364D28FD2C5A51695F8E8182D588D1BCBA6AFB",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg5txt.anm",
+      "archive_length": 263016,
+      "archive_sha256": "0054F33B0FBBF476AEB8DED608B50CB7DD53BD6527C87B0A953338B363C9C0E7",
+      "source": "data/text/stg5txt.png",
+      "source_sha256": "5AED13E0FFF02370CC87CB06073D5C68472B79318479F53742E7D328B433BFDA",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg6txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 7,
+      "scripts": 4,
+      "pixel_offset": 896,
+      "pixel_length": 262144,
+      "pixel_sha256": "01570F8864D93E09499EE950D1568A0162D4C44750C30EB784AE6479999E7AE4",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg6txt.anm",
+      "archive_length": 263040,
+      "archive_sha256": "34ADAE2AFC42244F44B4C75096AE99B966E9571BF9A466B5079C4769D80C13E1",
+      "source": "data/text/stg6txt.png",
+      "source_sha256": "522E27D471F45A28DE1FADE6B3A6DD07BCD9B3D224B17FE008809FEA5B0F9D12",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          48
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          256,
+          80,
+          256,
+          24
+        ],
+        [
+          6,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg7txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 7,
+      "scripts": 4,
+      "pixel_offset": 896,
+      "pixel_length": 262144,
+      "pixel_sha256": "73650A8B5F9415AE629F9893C2783FD3EE0DF1F3766B1C25D64401CFD3D6B77F",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg7txt.anm",
+      "archive_length": 263040,
+      "archive_sha256": "CB6ACDC4C973F76B56FDA9AC8EA2CCFE53947DB5641AD1E13A69F44D39F41EA9",
+      "source": "data/text/stg7txt.png",
+      "source_sha256": "649DCFDD5F0CDC77CC47288EC67ADC06E39D7F6E5EED0132794EE7B4CEF27F23",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          64
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          256,
+          80,
+          256,
+          24
+        ],
+        [
+          6,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/stg8txt.png",
+      "width": 512,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 7,
+      "scripts": 4,
+      "pixel_offset": 860,
+      "pixel_length": 262144,
+      "pixel_sha256": "2241C25C9D68EB2347EB572292BA84BF17668E611A675D2DC04F4173607AABB1",
+      "texture_width": 512,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/stg8txt.anm",
+      "archive_length": 263004,
+      "archive_sha256": "19D77222DA8078A1741BEA1A7E7DDD8927851D660B23D7A69E5CE98840235300",
+      "source": "data/text/stg8txt.png",
+      "source_sha256": "C1FB78813D2FD225C743208E6BD29BD5BD8EFAE69A5E89D815D2DB667EC5557B",
+      "source_width": 512,
+      "source_height": 128,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          48
+        ],
+        [
+          1,
+          0,
+          48,
+          96,
+          32
+        ],
+        [
+          2,
+          256,
+          0,
+          256,
+          64
+        ],
+        [
+          3,
+          0,
+          80,
+          256,
+          24
+        ],
+        [
+          4,
+          0,
+          104,
+          256,
+          24
+        ],
+        [
+          5,
+          256,
+          80,
+          256,
+          24
+        ],
+        [
+          6,
+          0,
+          128,
+          128,
+          128
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/text/times.png",
+      "width": 256,
+      "height": 256,
+      "format": 5,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 16,
+      "scripts": 3,
+      "pixel_offset": 1352,
+      "pixel_length": 131072,
+      "pixel_sha256": "EE637BDCE68D81C4B4997AA58BDFD1C05983A885A256D17F5C22CCA36F4F06AB",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 5,
+      "archive_path": "data/times.anm",
+      "archive_length": 132424,
+      "archive_sha256": "4843AD5F2C2F6AE9CE16E602CCA29D5CA8D0BD96F80FB85654780DC843B96CA2",
+      "source": "data/text/times.png",
+      "source_sha256": "535E36090F14354093C42987670AB4433A825FC08FA884F63B1F9D7CD0D23B66",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          128,
+          32
+        ],
+        [
+          1,
+          0,
+          32,
+          128,
+          32
+        ],
+        [
+          2,
+          0,
+          64,
+          128,
+          32
+        ],
+        [
+          3,
+          0,
+          96,
+          128,
+          32
+        ],
+        [
+          4,
+          0,
+          128,
+          128,
+          32
+        ],
+        [
+          5,
+          0,
+          160,
+          128,
+          32
+        ],
+        [
+          6,
+          0,
+          192,
+          128,
+          32
+        ],
+        [
+          7,
+          0,
+          224,
+          128,
+          32
+        ],
+        [
+          8,
+          128,
+          0,
+          128,
+          32
+        ],
+        [
+          9,
+          128,
+          32,
+          128,
+          32
+        ],
+        [
+          10,
+          128,
+          64,
+          128,
+          32
+        ],
+        [
+          11,
+          128,
+          96,
+          128,
+          32
+        ],
+        [
+          12,
+          128,
+          128,
+          128,
+          32
+        ],
+        [
+          13,
+          128,
+          160,
+          128,
+          32
+        ],
+        [
+          14,
+          128,
+          192,
+          128,
+          32
+        ],
+        [
+          15,
+          128,
+          224,
+          128,
+          32
+        ]
+      ],
+      "scope": "Import complete final artwork using all original sprites in order; omit alpha-empty source sprites. No language selection, source edits or runtime sprite composition."
+    },
+    {
+      "entry_offset": 0,
+      "name": "data/end/staff00a00.png",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 4,
+      "scripts": 8,
+      "pixel_offset": 1152,
+      "pixel_length": 262144,
+      "pixel_sha256": "E5FDCA7BD6E330B44A1E719C48E34150175934E6E80A5B3A8EDAD7A641D6B5AF",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 1,
+      "archive_path": "data/staff01.anm",
+      "archive_length": 788024,
+      "archive_sha256": "5FF9DD3C14913A6E9A08BE935A09507A845180FCD1CEC9AA780364224D25D773",
+      "source": "data/end/staff00a00.png",
+      "source_sha256": "58AE23BDC9CB1BA30B9AA5A77D8EABDC3B0830D3187112F325250B8EC53C48A0",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          0,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          1,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          2,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          3,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "scope": "Import full credits artwork at the original BGRA8888 precision, using all original sprites in order. Preserve alpha-empty source sprites. No language filtering or runtime composition."
+    },
+    {
+      "entry_offset": 263296,
+      "name": "data/end/staff00a01.png",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 4,
+      "scripts": 0,
+      "pixel_offset": 263504,
+      "pixel_length": 262144,
+      "pixel_sha256": "347A7683964E8792B7AB8F524273AA522E2D3279505F72D89F8494094BAA5A85",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 1,
+      "archive_path": "data/staff01.anm",
+      "archive_length": 788024,
+      "archive_sha256": "5FF9DD3C14913A6E9A08BE935A09507A845180FCD1CEC9AA780364224D25D773",
+      "source": "data/end/staff00a01.png",
+      "source_sha256": "1B63C770B7842AD68C212C7F3D85F8DDD37060D037616F32695CA9725F9079E7",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          4,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          5,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          6,
+          0,
+          128,
+          256,
+          64
+        ],
+        [
+          7,
+          0,
+          192,
+          256,
+          64
+        ]
+      ],
+      "scope": "Import full credits artwork at the original BGRA8888 precision, using all original sprites in order. Preserve alpha-empty source sprites. No language filtering or runtime composition."
+    },
+    {
+      "entry_offset": 525648,
+      "name": "data/end/staff00a02.png",
+      "width": 256,
+      "height": 256,
+      "format": 1,
+      "version": 3,
+      "has_data": 1,
+      "sprites": 5,
+      "scripts": 0,
+      "pixel_offset": 525880,
+      "pixel_length": 262144,
+      "pixel_sha256": "A4722A045EC35DD68BC53E4F3DACDC80C2AB8324971385BF093D1738611C666D",
+      "texture_width": 256,
+      "texture_height": 256,
+      "texture_format": 1,
+      "archive_path": "data/staff01.anm",
+      "archive_length": 788024,
+      "archive_sha256": "5FF9DD3C14913A6E9A08BE935A09507A845180FCD1CEC9AA780364224D25D773",
+      "source": "data/end/staff00a02.png",
+      "source_sha256": "1822C92A12184907CD6EBFFAF9FFB049324E0235A39278E467A669B0A8B24466",
+      "source_width": 256,
+      "source_height": 256,
+      "composition": "sparse_sprites",
+      "sprite_regions": [
+        [
+          8,
+          0,
+          0,
+          256,
+          64
+        ],
+        [
+          9,
+          0,
+          64,
+          256,
+          64
+        ],
+        [
+          10,
+          0,
+          128,
+          256,
+          32
+        ],
+        [
+          11,
+          0,
+          160,
+          256,
+          64
+        ],
+        [
+          12,
+          0,
+          224,
+          256,
+          32
+        ]
+      ],
+      "scope": "Import full credits artwork at the original BGRA8888 precision, using all original sprites in order. Preserve alpha-empty source sprites. No language filtering or runtime composition."
+    }
+  ]
+}

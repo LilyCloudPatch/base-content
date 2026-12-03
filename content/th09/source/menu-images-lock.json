@@ -1,0 +1,76 @@
+{
+  "schema": "lilypatch.th09.menu-images.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "Touhou Patch Center lang_zh-hans contributors",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed by user 2026-10-31.",
+  "images": [
+    {
+      "resource": "data/title/music00.png",
+      "path": "complete-images/title/music00.png",
+      "byte_length": 527838,
+      "sha256": "4E9ADEDA189E586630D19B6CDE64833BA5C191E3383EBADFD1116CADABDB8E14",
+      "upstream": {
+        "path": "thpatch-menu/music00.png",
+        "byte_length": 550858,
+        "sha256": "2A62D405EB35F3E0E1A4E4FA9ADBE461AF3A349645813442902E062A9F46DCAA"
+      },
+      "original": {
+        "resource": "music00.png",
+        "byte_length": 473402,
+        "sha256": "D610F5AC5C7D98C47A812177451C9A17B5A4A9AA04F5109F7613994B052B4AC7"
+      },
+      "width": 640,
+      "height": 480,
+      "encoding": "PNG",
+      "color_type": 2,
+      "complete_pixel_sha256": "6B0252B136722B908038A9C3C9DAC94FF33C735D645C6C640F8259EAC9C851A5",
+      "composition": "complete-opaque-source-to-original-RGB"
+    },
+    {
+      "resource": "data/title/replay00.png",
+      "path": "complete-images/title/replay00.png",
+      "byte_length": 440713,
+      "sha256": "9977990A31B270B7B7B55309CCB8EE203F9684FD9EBF3D12BE751EE3703890F6",
+      "upstream": {
+        "path": "thpatch-menu/replay00.png",
+        "byte_length": 455223,
+        "sha256": "AEA6A2EF371541A53F7AAE1BB51589270404CEBEA64C65815D531F26EA028D6A"
+      },
+      "original": {
+        "resource": "replay00.png",
+        "byte_length": 377397,
+        "sha256": "E599066BAF86A0E7EB3CF7A8FACBCEB14F78B652425AD79D6B597E2ED4BAD4CA"
+      },
+      "width": 640,
+      "height": 480,
+      "encoding": "PNG",
+      "color_type": 2,
+      "complete_pixel_sha256": "68CBCA6D1A3661379596CAB902A1E1E5CB12A207BE5662834D93F058C79358C9",
+      "composition": "complete-opaque-source-to-original-RGB"
+    },
+    {
+      "resource": "data/title/result00.png",
+      "path": "complete-images/title/result00.png",
+      "byte_length": 453660,
+      "sha256": "73F24495AF31A906FB31388C2FEB253719CF5C5DBF108324A8E9228B21602E3F",
+      "upstream": {
+        "path": "thpatch-menu/result00.png",
+        "byte_length": 476498,
+        "sha256": "7690BF5C00C6D5CE229A9ABEC9B88C5A8584506C8257CF0A36A4307F78E8C4D3"
+      },
+      "original": {
+        "resource": "result00.png",
+        "byte_length": 398008,
+        "sha256": "327B8B85AE11BE13D2290D6AABB975C846BD60F75F087CB034FFA204FE64527B"
+      },
+      "width": 640,
+      "height": 480,
+      "encoding": "PNG",
+      "color_type": 2,
+      "complete_pixel_sha256": "1EDFEECA267BEC8079D28E2B3D3EBEAFA216E4912FD905A2C36E713D5A66364F",
+      "composition": "complete-opaque-source-to-original-RGB"
+    }
+  ]
+}

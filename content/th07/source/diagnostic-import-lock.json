@@ -1,0 +1,1170 @@
+{
+  "schema": "lilypatch.th07.diagnostics.v1",
+  "target_id": "th07_100b",
+  "executable_sha256": "35467EAF8DC7FC85F024F16FB2037255F151CEFDA33CF4867BC9122AAA2E80CA",
+  "source": "LilyPatch Chinese translations of exact original diagnostic text; user requested 2026-10-25.",
+  "redistribution_basis": "CC BY-SA 4.0; LilyPatch diagnostic translation contribution. Original game control/code not distributed.",
+  "fields": [
+    {
+      "key": "diagnostic-000",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-000.json",
+      "rva": 610436,
+      "original_guard": {
+        "byte_length": 48,
+        "sha256": "616026CE407DB81EB2BD460F9804D6C754927FC9D3DE36158A7E80B2183F9431"
+      }
+    },
+    {
+      "key": "diagnostic-001",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-001.json",
+      "rva": 611892,
+      "original_guard": {
+        "byte_length": 22,
+        "sha256": "0776F67652BF61E91B36B3740C369EE5512EAA712CFEB0BD71FAA74979E74CB3"
+      }
+    },
+    {
+      "key": "diagnostic-002",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-002.json",
+      "rva": 613168,
+      "original_guard": {
+        "byte_length": 24,
+        "sha256": "E72BC786D936D6CCA94833D1371E4EB9B5A7B485051832D8FC1AF1B30C717FBC"
+      }
+    },
+    {
+      "key": "diagnostic-003",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-003.json",
+      "rva": 613196,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "8A682F149545728BA902D6FA6BA6ED871951D037D919F3B231B9FD07324EEB67"
+      }
+    },
+    {
+      "key": "diagnostic-004",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-004.json",
+      "rva": 613248,
+      "original_guard": {
+        "byte_length": 54,
+        "sha256": "A18253869226B2E45BC80777EFEF6211661FB5C58E614801B8CF4D9BF2382B25"
+      }
+    },
+    {
+      "key": "diagnostic-005",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-005.json",
+      "rva": 613304,
+      "original_guard": {
+        "byte_length": 62,
+        "sha256": "9205AB634B5FC38C7977DC3EC926CF05C05D6B281F64259CB69C92D4D0F39A00"
+      }
+    },
+    {
+      "key": "diagnostic-006",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-006.json",
+      "rva": 613368,
+      "original_guard": {
+        "byte_length": 66,
+        "sha256": "C936065161946820DAE2D38B3CA1E1B9D04AC8B42B69C4C062AA7E87838CCEFA"
+      }
+    },
+    {
+      "key": "diagnostic-007",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-007.json",
+      "rva": 613436,
+      "original_guard": {
+        "byte_length": 30,
+        "sha256": "4D0867B609A812B167D14FB10ED5A4B45D6FD42C2F8A36A6A9BFB088FA4FDA25"
+      }
+    },
+    {
+      "key": "diagnostic-008",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-008.json",
+      "rva": 613468,
+      "original_guard": {
+        "byte_length": 30,
+        "sha256": "FB45E77A2719BE25F5D51962A7783487EB8139F2EDB54FBFD760EC95157BA7D8"
+      }
+    },
+    {
+      "key": "diagnostic-009",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-009.json",
+      "rva": 613500,
+      "original_guard": {
+        "byte_length": 58,
+        "sha256": "CF3A100E2BAF25A0B393387D5E76FEAEB355A689F31906450B1DF66B52BCAA7F"
+      }
+    },
+    {
+      "key": "diagnostic-010",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-010.json",
+      "rva": 613560,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "22D071AD10C376A0F7CD3796A24C32C42C3F2438BF40A1C2FD388189AE2630A5"
+      }
+    },
+    {
+      "key": "diagnostic-011",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-011.json",
+      "rva": 613620,
+      "original_guard": {
+        "byte_length": 53,
+        "sha256": "3DA7F1F3C839A1E0A389A729B6BBB642C7DD05D806DA808B78E700A135B3EBF9"
+      }
+    },
+    {
+      "key": "diagnostic-012",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-012.json",
+      "rva": 614008,
+      "original_guard": {
+        "byte_length": 54,
+        "sha256": "B5A5C5B2B921F49529B797623DEE8ACC409D1723DE51A8920DD26B03CE6B435B"
+      }
+    },
+    {
+      "key": "diagnostic-013",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-013.json",
+      "rva": 614256,
+      "original_guard": {
+        "byte_length": 64,
+        "sha256": "5F08D7395ED82CB4B204FB6DD2E76B3EAAB919C1B0A305801202F199C1EB5EFC"
+      }
+    },
+    {
+      "key": "diagnostic-014",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-014.json",
+      "rva": 614364,
+      "original_guard": {
+        "byte_length": 26,
+        "sha256": "68145E0680DA9A381EB3CA884168BBEA2AEE28B2161F4C30757E6DD01A1857AB"
+      }
+    },
+    {
+      "key": "diagnostic-015",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-015.json",
+      "rva": 614400,
+      "original_guard": {
+        "byte_length": 25,
+        "sha256": "50338F7AC7A99D1D7D13900E0CA9808C1CAC942E93EF6AB3F2303F3D028F6C45"
+      }
+    },
+    {
+      "key": "diagnostic-016",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-016.json",
+      "rva": 614436,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "B15A8C63BFDF8B17CC05BE482C5A164D2EF28AB050FE4668D5DDD4F924EEA9AA"
+      }
+    },
+    {
+      "key": "diagnostic-017",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-017.json",
+      "rva": 614476,
+      "original_guard": {
+        "byte_length": 46,
+        "sha256": "1934719A896DCD7225348E2841ADD25C3C5569773D9074B8982822781B486C16"
+      }
+    },
+    {
+      "key": "diagnostic-018",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-018.json",
+      "rva": 617504,
+      "original_guard": {
+        "byte_length": 86,
+        "sha256": "7C890F5395D5D8C25723C37F871A586B3FA1B59D6F4818400DED872D8C252763"
+      }
+    },
+    {
+      "key": "diagnostic-019",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-019.json",
+      "rva": 617592,
+      "original_guard": {
+        "byte_length": 29,
+        "sha256": "34AEA353CFEF8B43E6124E81C9DEEA1D7F234FDB6C3FC0B4FB7E59A9FFE2009B"
+      }
+    },
+    {
+      "key": "diagnostic-020",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-020.json",
+      "rva": 617624,
+      "original_guard": {
+        "byte_length": 22,
+        "sha256": "77658838C7BBFD8C88C409FC35965071DDCD34F9A73023F8E2D08BEC706C9FB1"
+      }
+    },
+    {
+      "key": "diagnostic-021",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-021.json",
+      "rva": 617648,
+      "original_guard": {
+        "byte_length": 30,
+        "sha256": "0C6C982B9D18912B90E6EF852599A0DDF93C2A1C0792A39810FD1864E98C891B"
+      }
+    },
+    {
+      "key": "diagnostic-022",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-022.json",
+      "rva": 617680,
+      "original_guard": {
+        "byte_length": 26,
+        "sha256": "3BE7E2C3BC257D5D8715BE98FAF23F1A84A2F480E643B12CD53E0D52D8BFD4B9"
+      }
+    },
+    {
+      "key": "diagnostic-023",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-023.json",
+      "rva": 617708,
+      "original_guard": {
+        "byte_length": 55,
+        "sha256": "AB5F4B3994AD56C25D61DEF72159F0B763743B2DC03219DB752F4FA255B24BF4"
+      }
+    },
+    {
+      "key": "diagnostic-024",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-024.json",
+      "rva": 617764,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "1B3B285A3A0C6BEAB938A0D52AB11A2B3AF66AF59BD8FBB13FE22BB5C0B5A688"
+      }
+    },
+    {
+      "key": "diagnostic-025",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-025.json",
+      "rva": 617804,
+      "original_guard": {
+        "byte_length": 30,
+        "sha256": "05E49259E4AF498A137CB3514069DCD2970F5EBA60C35C70632C30293C355B90"
+      }
+    },
+    {
+      "key": "diagnostic-026",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-026.json",
+      "rva": 617836,
+      "original_guard": {
+        "byte_length": 31,
+        "sha256": "2E7C430D9BE51DD94D5C0AA491C898E599E694796E56299730694A98964986CF"
+      }
+    },
+    {
+      "key": "diagnostic-027",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-027.json",
+      "rva": 617868,
+      "original_guard": {
+        "byte_length": 26,
+        "sha256": "19C513B4DE8402AACAC4B7C37DA18D0A9554225583DF1D2FB909CE209DE82ACD"
+      }
+    },
+    {
+      "key": "diagnostic-028",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-028.json",
+      "rva": 617896,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "C1DEB2D47A286662EE1988339C08F560B2E93EDEF9E7239FE091913678DCD1B5"
+      }
+    },
+    {
+      "key": "diagnostic-029",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-029.json",
+      "rva": 617936,
+      "original_guard": {
+        "byte_length": 40,
+        "sha256": "95123BE3CF54E7D0D8A80472636E8E35A1CF7015621052A8C0156383A5661192"
+      }
+    },
+    {
+      "key": "diagnostic-030",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-030.json",
+      "rva": 617980,
+      "original_guard": {
+        "byte_length": 34,
+        "sha256": "32426DC1118E70EB5C3346C836D7D464CBC1CCB20492EB13FD204F3D9CC301E9"
+      }
+    },
+    {
+      "key": "diagnostic-031",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-031.json",
+      "rva": 618016,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "96F83299545BC10B093A3124F2542F4ADCEF057CA34D938271E59A2A1099D559"
+      }
+    },
+    {
+      "key": "diagnostic-032",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-032.json",
+      "rva": 618056,
+      "original_guard": {
+        "byte_length": 26,
+        "sha256": "A3425A77CEC238DD49EDE29B744F60D776044B99257A6A52FEFF5570BC7256CE"
+      }
+    },
+    {
+      "key": "diagnostic-033",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-033.json",
+      "rva": 618084,
+      "original_guard": {
+        "byte_length": 32,
+        "sha256": "F8520BAC362F9978FD9E19B0ABFF61D9A1E4F165FB46AFD4A44E4E645AC1F2AB"
+      }
+    },
+    {
+      "key": "diagnostic-034",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-034.json",
+      "rva": 618120,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "4A1C0AE5B759FD30FB1E10ECD54984B386C6BD594E3DB704EF533E9173AC0492"
+      }
+    },
+    {
+      "key": "diagnostic-035",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-035.json",
+      "rva": 618172,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "0A01D14874A36AF288BDBBFAD3776D0CD279A2CC92D40C7EEEA62229BB3995A4"
+      }
+    },
+    {
+      "key": "diagnostic-036",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-036.json",
+      "rva": 618212,
+      "original_guard": {
+        "byte_length": 34,
+        "sha256": "A8F817CFD6304CC4D4E63460A21D4620A4BB98017A1D2855B92B16191EC4F803"
+      }
+    },
+    {
+      "key": "diagnostic-037",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-037.json",
+      "rva": 618260,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "A06B4A635768B0BB287AB86CE16D438001780BA45B2C6A7695A87BE25F216D06"
+      }
+    },
+    {
+      "key": "diagnostic-038",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-038.json",
+      "rva": 618336,
+      "original_guard": {
+        "byte_length": 29,
+        "sha256": "C5177EB1B411158D8006371EFDDD068F0A014F97B4AF81BB373ADF8D36D2A899"
+      }
+    },
+    {
+      "key": "diagnostic-039",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-039.json",
+      "rva": 618368,
+      "original_guard": {
+        "byte_length": 22,
+        "sha256": "902146AFDD6EEFE98D9411B7DB5AFE68B3859885A5DAE753D381330BCAA08377"
+      }
+    },
+    {
+      "key": "diagnostic-040",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-040.json",
+      "rva": 618424,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "86C779BB1F57F1F82ABF54F1AF7AFF3425582440D63D688F416492DF680FFB82"
+      }
+    },
+    {
+      "key": "diagnostic-041",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-041.json",
+      "rva": 618480,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "8C05BF7249BC2229EC635CBBBAB06BA3DA281A62710CFE6546936D6549160623"
+      }
+    },
+    {
+      "key": "diagnostic-042",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-042.json",
+      "rva": 618576,
+      "original_guard": {
+        "byte_length": 58,
+        "sha256": "1AE739F709DD94FA03A8B586E1A3FFE4BF1D5057D67F74FA9C1DEEDDFBF8E9E4"
+      }
+    },
+    {
+      "key": "diagnostic-043",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-043.json",
+      "rva": 618636,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "E7B58D63934AF20351957019AD923A704096B17F8610C8C1F2538F85B675C131"
+      }
+    },
+    {
+      "key": "diagnostic-044",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-044.json",
+      "rva": 618676,
+      "original_guard": {
+        "byte_length": 56,
+        "sha256": "5B587AB6E1D8381090D46E730BB02CEC6534425F8CE0337749A936ED94CCFBB9"
+      }
+    },
+    {
+      "key": "diagnostic-045",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-045.json",
+      "rva": 618736,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "86A9F3863094934449237D2B760F30824C9CB68911216147CC7903D54ACBF565"
+      }
+    },
+    {
+      "key": "diagnostic-046",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-046.json",
+      "rva": 618776,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "83C8B25C20F42C8CB61262CB45B53459466F95A2BA64714B95225BD810110F7F"
+      }
+    },
+    {
+      "key": "diagnostic-047",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-047.json",
+      "rva": 618844,
+      "original_guard": {
+        "byte_length": 28,
+        "sha256": "95E8979BB4CF6B88F1CC886FF4D249CE78698D5A92D4B57FEDF551712FD5F90D"
+      }
+    },
+    {
+      "key": "diagnostic-048",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-048.json",
+      "rva": 618876,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "E9A38832531441B1F5BC075A9F85AF92F323B47EA94303CEFA63B99A95A27691"
+      }
+    },
+    {
+      "key": "diagnostic-049",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-049.json",
+      "rva": 618916,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "7ED6C86F36863D5B5DE404B497D75DDFCE8A67BA243A061283E5B2DBED909ED6"
+      }
+    },
+    {
+      "key": "diagnostic-050",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-050.json",
+      "rva": 618968,
+      "original_guard": {
+        "byte_length": 44,
+        "sha256": "EE60F417832FD1D124AAC18EFC54679568348D2B19393466E0A8AC8A643A03AA"
+      }
+    },
+    {
+      "key": "diagnostic-051",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-051.json",
+      "rva": 619016,
+      "original_guard": {
+        "byte_length": 30,
+        "sha256": "3B2FBB35EFFB12F0E8E39A6A477B8ABAA5826B55754E73D7155E409579D43FB9"
+      }
+    },
+    {
+      "key": "diagnostic-052",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-052.json",
+      "rva": 619076,
+      "original_guard": {
+        "byte_length": 27,
+        "sha256": "6AD3B4A97048B22878148C2595F47FF8E1A4AA4945F103D656C8046991D5B2F6"
+      }
+    },
+    {
+      "key": "diagnostic-053",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-053.json",
+      "rva": 619152,
+      "original_guard": {
+        "byte_length": 62,
+        "sha256": "47BB7AB4770BC85A4752A8C5F4E9ABC12252606CF176C8FB21F092D68B3E4069"
+      }
+    },
+    {
+      "key": "diagnostic-054",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-054.json",
+      "rva": 619216,
+      "original_guard": {
+        "byte_length": 40,
+        "sha256": "614F01A93B728016FFFD4CDDD0C28E8888AA0A8C1DF485BDEC40827B0BD4933D"
+      }
+    },
+    {
+      "key": "diagnostic-055",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-055.json",
+      "rva": 619284,
+      "original_guard": {
+        "byte_length": 22,
+        "sha256": "E7C6367E686095F4D90BED056149E7DF09F8A1D0034203B93813E37709A30B79"
+      }
+    },
+    {
+      "key": "diagnostic-056",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-056.json",
+      "rva": 619376,
+      "original_guard": {
+        "byte_length": 27,
+        "sha256": "0BF37D1CE46A3602D96F9E948307D2701ECC92E1D784FE5835C3E3DA3ECA72F4"
+      }
+    },
+    {
+      "key": "diagnostic-057",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-057.json",
+      "rva": 619404,
+      "original_guard": {
+        "byte_length": 27,
+        "sha256": "9610B0FD9272043C2D6AC56B584192C191B3636E4936969DBB97B6E352A8AEFF"
+      }
+    },
+    {
+      "key": "diagnostic-058",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-058.json",
+      "rva": 619432,
+      "original_guard": {
+        "byte_length": 31,
+        "sha256": "8BBBC085892D1FA3D75110F7FB958384CF8B193DFC07298A05F9C24277E87C9A"
+      }
+    },
+    {
+      "key": "diagnostic-059",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-059.json",
+      "rva": 619464,
+      "original_guard": {
+        "byte_length": 21,
+        "sha256": "04301DECB5FD9506066FF5B6F907EA4FD2385EEF8BBD13C0AEACABB1045D4CEE"
+      }
+    },
+    {
+      "key": "diagnostic-060",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-060.json",
+      "rva": 619488,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "BB0ED9EFAFE92BD66366615E5ED724706F3458B9F025A028CBE85A32702623AD"
+      }
+    },
+    {
+      "key": "diagnostic-061",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-061.json",
+      "rva": 619524,
+      "original_guard": {
+        "byte_length": 49,
+        "sha256": "4E24474AE76220922FBD1FA4597157454CC958F8126978D2EB384CD429EE1F0E"
+      }
+    },
+    {
+      "key": "diagnostic-062",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-062.json",
+      "rva": 619576,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "6986EE884C2AD3B01AC91E5BAD23DC8FE4EDE8C85099BA2DE447E62349174803"
+      }
+    },
+    {
+      "key": "diagnostic-063",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-063.json",
+      "rva": 619612,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "8959B4B6D51387B5109EACBB453688EE3B8399C0C19A7B605E0FCB1CDE477D8C"
+      }
+    },
+    {
+      "key": "diagnostic-064",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-064.json",
+      "rva": 619648,
+      "original_guard": {
+        "byte_length": 27,
+        "sha256": "5F806E5E6D835BC87EE6EE2553C84250DBDA48D9E1CBE191F104FA91E44EC867"
+      }
+    },
+    {
+      "key": "diagnostic-065",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-065.json",
+      "rva": 619676,
+      "original_guard": {
+        "byte_length": 49,
+        "sha256": "0C6C4DE3ACA6C23357A857A4FEAFA78B6DAD395CCC129470EBBC1CDD48F49C3A"
+      }
+    },
+    {
+      "key": "diagnostic-066",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-066.json",
+      "rva": 619728,
+      "original_guard": {
+        "byte_length": 17,
+        "sha256": "5641E12A417DE26B78E5917DA52CA606132D791F76A7176511B13D25D5E62411"
+      }
+    },
+    {
+      "key": "diagnostic-067",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-067.json",
+      "rva": 619748,
+      "original_guard": {
+        "byte_length": 15,
+        "sha256": "CD1224BBAE96734580FC07F38A2B2756636F076267D71E0C3F44CE3C06338231"
+      }
+    },
+    {
+      "key": "diagnostic-068",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-068.json",
+      "rva": 619764,
+      "original_guard": {
+        "byte_length": 19,
+        "sha256": "B6A52681AE6CFCDF3D09823BA7FEE070D0EFE6137A8C83AE9167503359D33E88"
+      }
+    },
+    {
+      "key": "diagnostic-069",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-069.json",
+      "rva": 619784,
+      "original_guard": {
+        "byte_length": 20,
+        "sha256": "DF6E42E23611405D37D61AA2641C1C0E990BDFC48AF919D273AB1D2C4A2BCEFF"
+      }
+    },
+    {
+      "key": "diagnostic-070",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-070.json",
+      "rva": 619808,
+      "original_guard": {
+        "byte_length": 23,
+        "sha256": "77885F14D43FE044BE9C748CE3A068E62532A497FC148D554353FDBAB5D13BFA"
+      }
+    },
+    {
+      "key": "diagnostic-071",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-071.json",
+      "rva": 619832,
+      "original_guard": {
+        "byte_length": 15,
+        "sha256": "40ED57755DA5433341B0DCF7E3A83D7F7E9F974E0EE099198281D244DF679CBD"
+      }
+    },
+    {
+      "key": "diagnostic-072",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-072.json",
+      "rva": 619848,
+      "original_guard": {
+        "byte_length": 25,
+        "sha256": "D0C354DBC5A5997E8E2F326C0928F6095344BC4B54CB98AB9FD9934CCAFFCB8A"
+      }
+    },
+    {
+      "key": "diagnostic-073",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-073.json",
+      "rva": 619876,
+      "original_guard": {
+        "byte_length": 25,
+        "sha256": "AB02C113AA0C0C52CAA0054B5C4507FF2361662642B4740DA68A154F85EEC7B7"
+      }
+    },
+    {
+      "key": "diagnostic-074",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-074.json",
+      "rva": 619904,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "A9EF119BB72AB678382350559B99F6E43F60BC5143240C0C9B019C97695FEEB2"
+      }
+    },
+    {
+      "key": "diagnostic-075",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-075.json",
+      "rva": 619956,
+      "original_guard": {
+        "byte_length": 31,
+        "sha256": "12775A889488C80DAD575B891DB63A2B10C9ED9144809290D1EA3A64C0D9DD80"
+      }
+    },
+    {
+      "key": "diagnostic-076",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-076.json",
+      "rva": 619988,
+      "original_guard": {
+        "byte_length": 21,
+        "sha256": "6969A861929997529AE1C49210BF22AD0C8C342F45AAE5C9BCBBA016B3970AD6"
+      }
+    },
+    {
+      "key": "diagnostic-077",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-077.json",
+      "rva": 620012,
+      "original_guard": {
+        "byte_length": 29,
+        "sha256": "CE0DE3AE90EFA5F65C1D69F76165AD38BBFB4E7E656CB15D20DF1561F92763C5"
+      }
+    },
+    {
+      "key": "diagnostic-078",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-078.json",
+      "rva": 620044,
+      "original_guard": {
+        "byte_length": 31,
+        "sha256": "0C285026A74E4CDC090C9A4D7291A7016403ACCB4631BCDE3C0F8973F4712829"
+      }
+    },
+    {
+      "key": "diagnostic-079",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-079.json",
+      "rva": 620076,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "70F1702C8EE0DF1D973702768CCCC200D200EEDC7CADD66A2BAC4CE6B9820CA3"
+      }
+    },
+    {
+      "key": "diagnostic-080",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-080.json",
+      "rva": 620112,
+      "original_guard": {
+        "byte_length": 31,
+        "sha256": "50631EF25AD0E7AAAB629BF55EBAB61BBCC772C1AA4B1079B201971B4EF6BD8D"
+      }
+    },
+    {
+      "key": "diagnostic-081",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-081.json",
+      "rva": 620160,
+      "original_guard": {
+        "byte_length": 51,
+        "sha256": "3DADB3C4D7AB59CD42580C2E043E89C3F3339DA2683CD740FA649330680FF482"
+      }
+    },
+    {
+      "key": "diagnostic-082",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-082.json",
+      "rva": 620212,
+      "original_guard": {
+        "byte_length": 37,
+        "sha256": "BBCEDB77C4AC32220875A44C697168DBF8B61B250E05261219E97816AD7307BC"
+      }
+    },
+    {
+      "key": "diagnostic-083",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-083.json",
+      "rva": 620252,
+      "original_guard": {
+        "byte_length": 39,
+        "sha256": "A8BC833AFE385ED59245532174DD2843EF85725EAAF3F5A341B23B500889295B"
+      }
+    },
+    {
+      "key": "diagnostic-084",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-084.json",
+      "rva": 620292,
+      "original_guard": {
+        "byte_length": 28,
+        "sha256": "56938D2539C08DE1F863D711053E1F10625DA6815366B6A0011DF9127B481AFE"
+      }
+    },
+    {
+      "key": "diagnostic-085",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-085.json",
+      "rva": 620324,
+      "original_guard": {
+        "byte_length": 37,
+        "sha256": "A4DA4BF18FEDE5B82BFBCF7419BCBF26379F2B6A86BE7BFC71CD40691573BF56"
+      }
+    },
+    {
+      "key": "diagnostic-086",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-086.json",
+      "rva": 620364,
+      "original_guard": {
+        "byte_length": 37,
+        "sha256": "99F3BBF87ECA2E371A9671DEB5C51D632DD849CB6D0B7E9A8E2ED75705D5619B"
+      }
+    },
+    {
+      "key": "diagnostic-087",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-087.json",
+      "rva": 620404,
+      "original_guard": {
+        "byte_length": 21,
+        "sha256": "0E66DF291749F931C8E8EBF84095FF97F09D8E0C900C07F3470E52B71CC6568E"
+      }
+    },
+    {
+      "key": "diagnostic-088",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-088.json",
+      "rva": 620428,
+      "original_guard": {
+        "byte_length": 37,
+        "sha256": "E57C0C53ECB6AF8F427850C60B3F7169E7394118AC8ACA64FF8F67ADB66AA8F3"
+      }
+    },
+    {
+      "key": "diagnostic-089",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-089.json",
+      "rva": 620468,
+      "original_guard": {
+        "byte_length": 50,
+        "sha256": "E8EDD28EE86F98EAB2E460B7F58B923663DD15E9946C3D1144281FAEB8B37448"
+      }
+    },
+    {
+      "key": "diagnostic-090",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-090.json",
+      "rva": 620520,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "7BFFF82F7224E2FCE72125D180B3F37E24458FA9E95F435184405DA3B8A582C5"
+      }
+    },
+    {
+      "key": "diagnostic-091",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-091.json",
+      "rva": 620560,
+      "original_guard": {
+        "byte_length": 34,
+        "sha256": "43ED8AF686B587F61F0992D4C3A4DD4C35E593D2FB5BB3AF158B0D050CA55014"
+      }
+    },
+    {
+      "key": "diagnostic-092",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-092.json",
+      "rva": 620596,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "BDD871582A83527C94BBF5FE3434E5BACBDBBD726FAC4233AFB544A0BE87C00B"
+      }
+    },
+    {
+      "key": "diagnostic-093",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-093.json",
+      "rva": 620652,
+      "original_guard": {
+        "byte_length": 44,
+        "sha256": "7DA11ADD27A96D13384230C874088856CE9181989DA328EAD181C35A290F2FD1"
+      }
+    },
+    {
+      "key": "diagnostic-094",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-094.json",
+      "rva": 620720,
+      "original_guard": {
+        "byte_length": 64,
+        "sha256": "1A79C3D3F3B3A9FC56E05CB372DC55B97ADF713F875951716F1BA3AC863C62BB"
+      }
+    },
+    {
+      "key": "diagnostic-095",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-095.json",
+      "rva": 620792,
+      "original_guard": {
+        "byte_length": 76,
+        "sha256": "44106F655576D069326D73C4CD69C5D9712E41F9A125C5F3E50CC9184941CAA5"
+      }
+    },
+    {
+      "key": "diagnostic-096",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-096.json",
+      "rva": 620872,
+      "original_guard": {
+        "byte_length": 79,
+        "sha256": "7EB5C348BA19C6336185D0CEA564A1DCF893BC1923D22764F33B3498348C2DB1"
+      }
+    },
+    {
+      "key": "diagnostic-097",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-097.json",
+      "rva": 620952,
+      "original_guard": {
+        "byte_length": 24,
+        "sha256": "BF2D6711B20197FB3F8CF72547849594D2DB983A5599ED1AC91B5E42D875A7AB"
+      }
+    },
+    {
+      "key": "diagnostic-098",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-098.json",
+      "rva": 620980,
+      "original_guard": {
+        "byte_length": 18,
+        "sha256": "9285DDABF07F47C5191634B08E6ED214AB4EA167CF28E25DF70B444F2F9734B7"
+      }
+    },
+    {
+      "key": "diagnostic-099",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-099.json",
+      "rva": 621000,
+      "original_guard": {
+        "byte_length": 57,
+        "sha256": "647409A3AF8B83E849333158B23DC089D8C937A2C67B27DFE1A5952168462EF9"
+      }
+    },
+    {
+      "key": "diagnostic-100",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-100.json",
+      "rva": 621060,
+      "original_guard": {
+        "byte_length": 53,
+        "sha256": "120C6EE548AAFE64BA3BCD06E67B361C619BEC0B9DC6A318EAC77B6B3CAEBB6A"
+      }
+    },
+    {
+      "key": "diagnostic-101",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-101.json",
+      "rva": 621116,
+      "original_guard": {
+        "byte_length": 60,
+        "sha256": "743ABE9C1C8F800D7BB31E8C9E602D29364510825CA0FC0C7A17C32DF73E3C61"
+      }
+    },
+    {
+      "key": "diagnostic-102",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-102.json",
+      "rva": 621180,
+      "original_guard": {
+        "byte_length": 52,
+        "sha256": "840636EF7763280C4D5E887E918228DFDC13DE7E671B2DB27933C7DEEF4C2F2D"
+      }
+    },
+    {
+      "key": "diagnostic-103",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-103.json",
+      "rva": 621236,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "FC36DD8C8CAF1D06F377A0F56C2B5BDEC0D280F307567E9F0664773376AD4AAA"
+      }
+    },
+    {
+      "key": "diagnostic-104",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-104.json",
+      "rva": 621276,
+      "original_guard": {
+        "byte_length": 28,
+        "sha256": "05FBFA99EA1CF5542A12B581C1A39D1FD610C6C1A7743EAD692A4E112F11A440"
+      }
+    },
+    {
+      "key": "diagnostic-105",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-105.json",
+      "rva": 621308,
+      "original_guard": {
+        "byte_length": 32,
+        "sha256": "47751AA340B1914EAA548CFA5718C3F1689E67286CEE5CEB8DEA5925C3C1740A"
+      }
+    },
+    {
+      "key": "diagnostic-106",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-106.json",
+      "rva": 621344,
+      "original_guard": {
+        "byte_length": 35,
+        "sha256": "95EEA053CD6F64242A11DA38E437CA8715F3A8603EB5A0DC573EF0AC63F21925"
+      }
+    },
+    {
+      "key": "diagnostic-107",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-107.json",
+      "rva": 621380,
+      "original_guard": {
+        "byte_length": 42,
+        "sha256": "7E0062580D26941510048F55AE3FD1A72B13A861C67B200BF91CD8A86D958171"
+      }
+    },
+    {
+      "key": "diagnostic-108",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-108.json",
+      "rva": 621424,
+      "original_guard": {
+        "byte_length": 42,
+        "sha256": "7BC16E438A5380D9E5D4EF0AD5F2961D091B2B43B8CEE840D8025D6424011328"
+      }
+    },
+    {
+      "key": "diagnostic-109",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-109.json",
+      "rva": 621528,
+      "original_guard": {
+        "byte_length": 47,
+        "sha256": "5A441B3AA8F84ABFF6EA2F2827869B29017CE143719B25565A976959B40E1CBF"
+      }
+    },
+    {
+      "key": "diagnostic-110",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-110.json",
+      "rva": 621608,
+      "original_guard": {
+        "byte_length": 54,
+        "sha256": "D4259ABE7ADF7305805B13E7C20B620E3DC1D44943D304581FF426D3B67F7C5F"
+      }
+    },
+    {
+      "key": "diagnostic-111",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-111.json",
+      "rva": 621980,
+      "original_guard": {
+        "byte_length": 40,
+        "sha256": "E835F98544249CC37995A69A67CE9D86321F7F513D7C25D4D48C3A600466BC8C"
+      }
+    },
+    {
+      "key": "diagnostic-112",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-112.json",
+      "rva": 622128,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "2A38288D6B3F971EE0D0317FD2C1F794DD1B1CF34DC3760D23053C608A37D7BC"
+      }
+    },
+    {
+      "key": "diagnostic-113",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-113.json",
+      "rva": 622168,
+      "original_guard": {
+        "byte_length": 42,
+        "sha256": "24803F94ABC43334BA9F20DD3CF69F62D9943B44A9071F8195AB2B06C1158D82"
+      }
+    },
+    {
+      "key": "diagnostic-114",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-114.json",
+      "rva": 622212,
+      "original_guard": {
+        "byte_length": 38,
+        "sha256": "6FA390C8DB3169AB41BF2013E1582E88E0D4A8B2D58238421A65AA6FD9DA83BC"
+      }
+    },
+    {
+      "key": "diagnostic-115",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-115.json",
+      "rva": 622412,
+      "original_guard": {
+        "byte_length": 34,
+        "sha256": "0FA35879497C8324DA849BD65E8615D8E5F0986D70F1F6B1C1972C8D97595C9F"
+      }
+    },
+    {
+      "key": "diagnostic-116",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-116.json",
+      "rva": 622608,
+      "original_guard": {
+        "byte_length": 36,
+        "sha256": "ED357FAA46BDB1F8BF2B3D50BDB535551027972757321468F7460A43E2AF0969"
+      }
+    },
+    {
+      "key": "diagnostic-117",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-117.json",
+      "rva": 622648,
+      "original_guard": {
+        "byte_length": 42,
+        "sha256": "24152132CCB1F50F90C5CA4965980E4C59B6C87134BC7AED912EE101389FDB4F"
+      }
+    },
+    {
+      "key": "diagnostic-118",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-118.json",
+      "rva": 622692,
+      "original_guard": {
+        "byte_length": 42,
+        "sha256": "E4E0CA4E3DD27F406B3A9C1FA28587EEE8D11021738D8B7DA9EB539E39D957F8"
+      }
+    },
+    {
+      "key": "diagnostic-119",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-119.json",
+      "rva": 622736,
+      "original_guard": {
+        "byte_length": 48,
+        "sha256": "4AEAB94AA7B25FE2E0AC2AD593C91770005460B03FFEC9A878EBEACFB3EBCA11"
+      }
+    },
+    {
+      "key": "diagnostic-120",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-120.json",
+      "rva": 622856,
+      "original_guard": {
+        "byte_length": 54,
+        "sha256": "F92401B191AF9FD85520F642693F6C33E1A449DE9A642DC2508297ED2A3EF873"
+      }
+    },
+    {
+      "key": "diagnostic-121",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-121.json",
+      "rva": 624088,
+      "original_guard": {
+        "byte_length": 72,
+        "sha256": "320AE2245B53DF201D4D6BD2D762CACD42625CE530A8C078614DE2078A2A0A78"
+      }
+    },
+    {
+      "key": "diagnostic-122",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-122.json",
+      "rva": 624384,
+      "original_guard": {
+        "byte_length": 68,
+        "sha256": "51B30ABEEE867A7962759C06335CF068A416C7A131CE4907CD6FFB67601DA28F"
+      }
+    },
+    {
+      "key": "diagnostic-123",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-123.json",
+      "rva": 624780,
+      "original_guard": {
+        "byte_length": 54,
+        "sha256": "AA02B3F913F5C470D211EA1BE0C0BBA198733E06CFEE78FE6C71C390ADBD1C84"
+      }
+    },
+    {
+      "key": "diagnostic-124",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-124.json",
+      "rva": 620144,
+      "original_guard": {
+        "byte_length": 15,
+        "sha256": "762A14B2FAAFEF350E07E2D75F09FCCADE9AC34A6FF3BC7CDC7BD964ECA3453A"
+      }
+    },
+    {
+      "key": "diagnostic-125",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-125.json",
+      "rva": 620632,
+      "original_guard": {
+        "byte_length": 19,
+        "sha256": "38BC848AE136D37A7295BE97960941D8D73BA054022B736A49B51A88BD192A4A"
+      }
+    },
+    {
+      "key": "diagnostic-126",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-126.json",
+      "rva": 620700,
+      "original_guard": {
+        "byte_length": 4,
+        "sha256": "15AB48B10F9C7B4277DCEDDBAE500301A6C909727C77ED6F8E1A9D7BB1685693"
+      }
+    },
+    {
+      "key": "diagnostic-127",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-127.json",
+      "rva": 620708,
+      "original_guard": {
+        "byte_length": 6,
+        "sha256": "7E6326A2BECC871FE7032AFA7F172821B02B55C7A9062051BEBAA43CCF058F9B"
+      }
+    },
+    {
+      "key": "diagnostic-128",
+      "asset": "lilypatch/th07/hardcoded/diagnostic-128.json",
+      "rva": 622024,
+      "original_guard": {
+        "byte_length": 61,
+        "sha256": "76829A0457718A6704E3FA6FD0072F2CD753922287A86119D30BBBF012D5F73B"
+      }
+    }
+  ]
+}

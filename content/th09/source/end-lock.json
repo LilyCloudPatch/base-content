@@ -1,0 +1,234 @@
+{
+  "schema": "lilypatch.th09.end-source.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "Touhou Patch Center lang_zh-hans contributors",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed by user 2026-10-31; no per-game reauthorization.",
+  "resources": [
+    {
+      "resource": "end00.end",
+      "asset": "end00.end.json",
+      "path": "end/end00.end.json",
+      "byte_length": 15500,
+      "sha256": "00A60F99BD0BB50CED5B3F7C36FBFF6E37109A1A37F61F121FE6C25C950BCBBF",
+      "original": {
+        "byte_length": 4158,
+        "sha256": "770B0EE10F24B1694B5D02C05D52EFD4986D49B7A36A3B7147EE00C085834259"
+      },
+      "upstream": {
+        "path": "thpatch-end/end00.end.jdiff",
+        "byte_length": 7766,
+        "sha256": "7D0E80B75C24CDA58906A26EFBF025EA0179B671F6F99A955DD2C71CC845A579"
+      }
+    },
+    {
+      "resource": "end01.end",
+      "asset": "end01.end.json",
+      "path": "end/end01.end.json",
+      "byte_length": 10290,
+      "sha256": "F38189B1B98279DF7AA388615307E1564ADD2DDBCF7212A7E0F36261B66CD50E",
+      "original": {
+        "byte_length": 2845,
+        "sha256": "81044EE1E7DAB864A90B47EC9E7881CB174E47F2684D121A7B40209431174416"
+      },
+      "upstream": {
+        "path": "thpatch-end/end01.end.jdiff",
+        "byte_length": 5155,
+        "sha256": "14132B21DB10AC5A039D969C10D6DB47853C960C0B311E62D813CE9C76397B9C"
+      }
+    },
+    {
+      "resource": "end02.end",
+      "asset": "end02.end.json",
+      "path": "end/end02.end.json",
+      "byte_length": 11672,
+      "sha256": "4D0BC2C123C8F564C2F920923D7F381904E4CA815D1DC5729F892C5112934843",
+      "original": {
+        "byte_length": 3119,
+        "sha256": "8D70EABE7E9AB8E409BB798A1001E833D6EE67260B08B4398EB7B09392347FBC"
+      },
+      "upstream": {
+        "path": "thpatch-end/end02.end.jdiff",
+        "byte_length": 6009,
+        "sha256": "BA177A09FEA7E7AD52454E21B509DBD16CA44146F6AD6178B5C35A096082C27C"
+      }
+    },
+    {
+      "resource": "end03.end",
+      "asset": "end03.end.json",
+      "path": "end/end03.end.json",
+      "byte_length": 12961,
+      "sha256": "4740DF45BFED2715FA4289F7B13F80342502D157FA476D9C2324D01AAD2A8C8B",
+      "original": {
+        "byte_length": 3253,
+        "sha256": "DB6E40D1044F2AF87216C0CE7F7F8B4F805789CB3CE93C88ADE589B1D451F68E"
+      },
+      "upstream": {
+        "path": "thpatch-end/end03.end.jdiff",
+        "byte_length": 6667,
+        "sha256": "41F4F8CBAB04D1DDB44C98A75B6C89744E2B1BF8F9CA57464F46CEB4111EC5FC"
+      }
+    },
+    {
+      "resource": "end04.end",
+      "asset": "end04.end.json",
+      "path": "end/end04.end.json",
+      "byte_length": 14238,
+      "sha256": "D1544CE4162377C781F4DE9BDB9E98C02CC94BDD20785A39394605C9655FDE3D",
+      "original": {
+        "byte_length": 3885,
+        "sha256": "E00F0AF80B1E219D9ABFE2A2913423BEFF97091AF07725D2BFB2C01524FFB73C"
+      },
+      "upstream": {
+        "path": "thpatch-end/end04.end.jdiff",
+        "byte_length": 7255,
+        "sha256": "25DF3F501C541411D0591D5AC7020D26495B94C0189C548979896F59952F1DD3"
+      }
+    },
+    {
+      "resource": "end05.end",
+      "asset": "end05.end.json",
+      "path": "end/end05.end.json",
+      "byte_length": 9961,
+      "sha256": "9B17181119C8A4197207B706682FFE9D7CE6703CD6309AEF7BEE2A5E0AA65813",
+      "original": {
+        "byte_length": 2767,
+        "sha256": "7BA9B6E83F89571D69CD0FE4425D364B6589C98C7A8FA0B3B6943724899EA931"
+      },
+      "upstream": {
+        "path": "thpatch-end/end05.end.jdiff",
+        "byte_length": 4997,
+        "sha256": "352A40F097C5313A6E95A6186165CFC406DBD63DB597653F76DAE3524EB91B02"
+      }
+    },
+    {
+      "resource": "end06.end",
+      "asset": "end06.end.json",
+      "path": "end/end06.end.json",
+      "byte_length": 10425,
+      "sha256": "2EEEC18C932F2D029E60DF57F037405F548110AAABBC7ECE999F744D338FFEBE",
+      "original": {
+        "byte_length": 2929,
+        "sha256": "EAF065CF4C1A9A75C49E068A41CBF88703FFAB50400EBF22138E2D9FA1DB1FB0"
+      },
+      "upstream": {
+        "path": "thpatch-end/end06.end.jdiff",
+        "byte_length": 5244,
+        "sha256": "84800C958AF698066C499E0AC1AA96D440495B62B8CC93950D0DFE72DCF3BE66"
+      }
+    },
+    {
+      "resource": "end07.end",
+      "asset": "end07.end.json",
+      "path": "end/end07.end.json",
+      "byte_length": 10756,
+      "sha256": "3EF838C64A2417DD28BF6897B04A977172AE2A8F960FB0E99810CBB99364AF2F",
+      "original": {
+        "byte_length": 2975,
+        "sha256": "8450EF5BAA5AEE68241EFBEB9DCF2E54830B19D454B13D660634675C4C204E91"
+      },
+      "upstream": {
+        "path": "thpatch-end/end07.end.jdiff",
+        "byte_length": 5474,
+        "sha256": "1564019720EFADD7CB3F3D9B5A9BA614F4E7B841E4DF6F8E0C7A230B68792D72"
+      }
+    },
+    {
+      "resource": "end08.end",
+      "asset": "end08.end.json",
+      "path": "end/end08.end.json",
+      "byte_length": 12087,
+      "sha256": "02160B19EC5FF07056476653D8B725F1D13F5CB7064B9474B9A55FAEF2626065",
+      "original": {
+        "byte_length": 3299,
+        "sha256": "5C97807CEC637C457A7609E972FAAE0651C28095A7B8E9CC88857D7572B00DBA"
+      },
+      "upstream": {
+        "path": "thpatch-end/end08.end.jdiff",
+        "byte_length": 6069,
+        "sha256": "A9F78EB2088C65253FA695B6A4A6F4B6757995C91DBE965FB16641745CC74A86"
+      }
+    },
+    {
+      "resource": "end09.end",
+      "asset": "end09.end.json",
+      "path": "end/end09.end.json",
+      "byte_length": 10615,
+      "sha256": "74A50FAEB4E40665C99E85D50C353EAE1D21A677588D334D821687824C9A744B",
+      "original": {
+        "byte_length": 2732,
+        "sha256": "3C22EB44DA05B1BD9B4CA3833E62CF09E51DC3E7CBC470BB3717E2FDC8A738EA"
+      },
+      "upstream": {
+        "path": "thpatch-end/end09.end.jdiff",
+        "byte_length": 5328,
+        "sha256": "5BE52F66EBA2B7C6906719F1E841704ACFE4E7706667EDC6BCBD7D4CF1770C2E"
+      }
+    },
+    {
+      "resource": "end10.end",
+      "asset": "end10.end.json",
+      "path": "end/end10.end.json",
+      "byte_length": 11225,
+      "sha256": "1C971EF75163847910C45ABB36324707893B77C376190BD27389F9257C9DF2F5",
+      "original": {
+        "byte_length": 3022,
+        "sha256": "45005402C710088977F7026767D8AC2AC6628446A29AAC85ADBC253F6352BB03"
+      },
+      "upstream": {
+        "path": "thpatch-end/end10.end.jdiff",
+        "byte_length": 5637,
+        "sha256": "7CA3ECDC67684897FED87565F0FB76EC3F7BE10CC38BB2E0ABD7986A1DEF4E69"
+      }
+    },
+    {
+      "resource": "end11.end",
+      "asset": "end11.end.json",
+      "path": "end/end11.end.json",
+      "byte_length": 9570,
+      "sha256": "A31925EDFA379016C0BB55FD6974AF0F185538B4413D151ED44D69A1BEDF0E35",
+      "original": {
+        "byte_length": 2600,
+        "sha256": "D9D2C744B3CA196D4AF1D0DE2D9C6D23353C583A2ADD6DD3E6E432764F1A0D75"
+      },
+      "upstream": {
+        "path": "thpatch-end/end11.end.jdiff",
+        "byte_length": 4783,
+        "sha256": "22514C050D6B1B29DE8B2561F41840E990888F7C3BF3B096BBF149D441BAD522"
+      }
+    },
+    {
+      "resource": "end12.end",
+      "asset": "end12.end.json",
+      "path": "end/end12.end.json",
+      "byte_length": 14217,
+      "sha256": "AFC9768A865261C7DAFB1776ACA93964A0E3DD5E50396A353E9FB34B684A5933",
+      "original": {
+        "byte_length": 3736,
+        "sha256": "F6CF870D3CFB8B41AFC3D0722DB2BEEAD94A0F23BE4DC2441739C4D772002F48"
+      },
+      "upstream": {
+        "path": "thpatch-end/end12.end.jdiff",
+        "byte_length": 6996,
+        "sha256": "29F97F4A692EF66AA2FDA235D5C02033AFF9BCB79EC4D1566401F6E4DED57E47"
+      }
+    },
+    {
+      "resource": "end13.end",
+      "asset": "end13.end.json",
+      "path": "end/end13.end.json",
+      "byte_length": 12262,
+      "sha256": "3248475AC8A479BC3E249EDAF44DC275E4A9A1E67CB32AD76A46AF53735206BB",
+      "original": {
+        "byte_length": 3400,
+        "sha256": "98D653F695147F72FF41FB145D1C1A8B5CB676DF2FF26BFE16CD2BEDB5B0481F"
+      },
+      "upstream": {
+        "path": "thpatch-end/end13.end.jdiff",
+        "byte_length": 6161,
+        "sha256": "48FF496993BE7D00788739BF383E68D316152C475D6B6550F381AA36671145E6"
+      }
+    }
+  ]
+}

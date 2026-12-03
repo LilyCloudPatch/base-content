@@ -1,0 +1,2229 @@
+{
+  "schema": "lilypatch.th07.alphes-textures.v1",
+  "game_id": "th07",
+  "target_id": "th07_100b",
+  "original_archive": {
+    "file_name": "th07.dat",
+    "byte_length": 23829135,
+    "sha256": "5FE8D772191505BF208F966DA8070EE0A9E0D0EE8567A8827EF3A362BCB0C287"
+  },
+  "upstream_commit": "6d2e44fb6d6bfd9dcced2b5f8ab9b358e6547530",
+  "placements": [
+    {
+      "name": "data/face/marisa/face_mr00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2280,
+      "pixel_length": 1048576,
+      "pixel_sha256": "16C46BED108A3DA74E1893F1944DE5B4E73243F9C90C5420ED50A7E274C3A9FE",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 8,
+      "archive_path": "data/face_mr00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "EE3CD937E42EC1822B4B32E762E95F01674629BA1416F1ABD2C8E73E6003BC32"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/marisa/face_mr01.png",
+      "entry_offset": 1050856,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1051088,
+      "pixel_length": 1048576,
+      "pixel_sha256": "573E489268C763B35B4CFCA58C4BF2848726F8E213DE8A5474B7375C40D4D374",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_mr00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "EE3CD937E42EC1822B4B32E762E95F01674629BA1416F1ABD2C8E73E6003BC32"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "empty_preserve"
+        }
+      ]
+    },
+    {
+      "name": "data/face/reimu/face_rm00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2280,
+      "pixel_length": 1048576,
+      "pixel_sha256": "90339E3EEF8F74504AAFD3A8F98E51E5370FB4DC0B6971B6FE19C4DDD7308805",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 8,
+      "archive_path": "data/face_rm00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "1E0295903FCAAB9FACF2DC15DF728DC826D3D67D954F3B66544E380D50ED7646"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/reimu/face_rm01.png",
+      "entry_offset": 1050856,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1051088,
+      "pixel_length": 1048576,
+      "pixel_sha256": "123E37706433C0FD0F83C44A13B69D1F0E2DDE19C52734DCE9AF192D536D3619",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_rm00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "1E0295903FCAAB9FACF2DC15DF728DC826D3D67D954F3B66544E380D50ED7646"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "empty_preserve"
+        }
+      ]
+    },
+    {
+      "name": "data/face/sakuya/face_sk00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2280,
+      "pixel_length": 1048576,
+      "pixel_sha256": "C2AEBBD89DAAC33F081864A655439CF9931F8F1D175285F9444E179E2EB43FBA",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 8,
+      "archive_path": "data/face_sk00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "51FBD9CCE8E2C6ABEDA8BFA653D95DC33625A6DAB1F4F41B6E5233036943E510"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/sakuya/face_sk01.png",
+      "entry_offset": 1050856,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1051088,
+      "pixel_length": 1048576,
+      "pixel_sha256": "65BA68E70550075F89C1D984CF638972B9E38D4BC809A6B84FA28DCBF17C0607",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_sk00.anm",
+      "archive_guard": {
+        "byte_length": 2099664,
+        "sha256": "51FBD9CCE8E2C6ABEDA8BFA653D95DC33625A6DAB1F4F41B6E5233036943E510"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "empty_preserve"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st01/face_01_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 232,
+      "pixel_length": 1048576,
+      "pixel_sha256": "0F4CD6D20A569D52CF46577BD3B500D807B0DF09B3AAD7694807E944C84701B2",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_01_00.anm",
+      "archive_guard": {
+        "byte_length": 1048808,
+        "sha256": "C577E495DB3F7782635A858DDF97704AE9DE9EAA2CF1DB96C2578AC099C1F1D9"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st02/face_02_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 232,
+      "pixel_length": 1048576,
+      "pixel_sha256": "BA9D5DBAC71AE7E984EBF8FBA5881B45839675502B0F2571572DC935CC292CE7",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_02_00.anm",
+      "archive_guard": {
+        "byte_length": 1048808,
+        "sha256": "4358E9B5ED9B6E9AC2C51577AA93616477CAF89CCFF98E0ADAF323986B6FDE3C"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st02/face_02_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 208,
+      "pixel_length": 1048576,
+      "pixel_sha256": "BA9D5DBAC71AE7E984EBF8FBA5881B45839675502B0F2571572DC935CC292CE7",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_07_00.anm",
+      "archive_guard": {
+        "byte_length": 3146256,
+        "sha256": "7EE763F041DAD4909B463413A044C4641FD96A7786364D215CC6EF7D617103C1"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st03/face_03_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 232,
+      "pixel_length": 1048576,
+      "pixel_sha256": "7A51F357FB3596F5FE4DDAFF5697070D81C83EC6FDC6C563A638EFEF01723F52",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ],
+        [
+          4,
+          433,
+          0,
+          78,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_03_00.anm",
+      "archive_guard": {
+        "byte_length": 1048808,
+        "sha256": "FE59376566FB3CD3602576EDEF0007026710FE6EF267FB7223228D616EA174EF"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            433,
+            0,
+            78,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st04/face_04_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 208,
+      "pixel_length": 1048576,
+      "pixel_sha256": "3B78642CFB8E2FC75A3F5C0F20DFE9B832067E5F544295A7A6ACD5F495EE8B65",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_04_00.anm",
+      "archive_guard": {
+        "byte_length": 3146352,
+        "sha256": "3085194048EDEF5CDB03EE9B01AD54EBC595D02D190DBAE4178CD5AC59515CC3"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st04/face_04_01.png",
+      "entry_offset": 1048784,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1048992,
+      "pixel_length": 1048576,
+      "pixel_sha256": "72577A2AB97329ABCCD4E1F99431B8C55F6779331467DA1B2B975B1786322568",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_04_00.anm",
+      "archive_guard": {
+        "byte_length": 3146352,
+        "sha256": "3085194048EDEF5CDB03EE9B01AD54EBC595D02D190DBAE4178CD5AC59515CC3"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st04/face_04_02.png",
+      "entry_offset": 2097568,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2097776,
+      "pixel_length": 1048576,
+      "pixel_sha256": "229344036D77F6E1298C53B69F92D572A71E0FA99A29A68AE1B988CB483F3EB2",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          1,
+          1,
+          126,
+          510
+        ],
+        [
+          1,
+          129,
+          1,
+          126,
+          510
+        ],
+        [
+          2,
+          257,
+          1,
+          126,
+          510
+        ],
+        [
+          3,
+          385,
+          1,
+          126,
+          510
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_04_00.anm",
+      "archive_guard": {
+        "byte_length": 3146352,
+        "sha256": "3085194048EDEF5CDB03EE9B01AD54EBC595D02D190DBAE4178CD5AC59515CC3"
+      },
+      "operations": [
+        {
+          "rect": [
+            1,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            129,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            257,
+            1,
+            126,
+            510
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            385,
+            1,
+            126,
+            510
+          ],
+          "mode": "empty_preserve"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st05/face_05_00.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 160,
+      "pixel_length": 1048576,
+      "pixel_sha256": "79BCD47A089F3188C9D568345640A5358BA7E06FD180C82FE4AAE845216C1D76",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_05_00.anm",
+      "archive_guard": {
+        "byte_length": 2097472,
+        "sha256": "C04E3435DB9AFBCFD61C8A65EBD065677BA98EDD1BCBD18390593F042C259088"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st05/face_05_01.png",
+      "entry_offset": 1048736,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1048896,
+      "pixel_length": 1048576,
+      "pixel_sha256": "D9A1F43162D93A68BFD306A09EDAD9BE6614E4F1210E421AD60F1728CE581FE6",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_05_00.anm",
+      "archive_guard": {
+        "byte_length": 2097472,
+        "sha256": "C04E3435DB9AFBCFD61C8A65EBD065677BA98EDD1BCBD18390593F042C259088"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st05/face_05_01.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 160,
+      "pixel_length": 1048576,
+      "pixel_sha256": "D9A1F43162D93A68BFD306A09EDAD9BE6614E4F1210E421AD60F1728CE581FE6",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_06_00.anm",
+      "archive_guard": {
+        "byte_length": 3146208,
+        "sha256": "E6E93542DFAB7423B7381BFE919EFB9D4FA5FAAB9079FE8348DC1B035061DE23"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st06/face_06_00.png",
+      "entry_offset": 1048736,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1048896,
+      "pixel_length": 1048576,
+      "pixel_sha256": "7A2FA725FBAC2515C49EF10724DA8A73889FEC6CE9484B32E12027736E16106D",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_06_00.anm",
+      "archive_guard": {
+        "byte_length": 3146208,
+        "sha256": "E6E93542DFAB7423B7381BFE919EFB9D4FA5FAAB9079FE8348DC1B035061DE23"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st06/face_06_01.png",
+      "entry_offset": 2097472,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2097632,
+      "pixel_length": 1048576,
+      "pixel_sha256": "479E7FAFC50D1F3C61284B006BE6CC2A575177C267C0D052CC16BC5CA3D8B6D7",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_06_00.anm",
+      "archive_guard": {
+        "byte_length": 3146208,
+        "sha256": "E6E93542DFAB7423B7381BFE919EFB9D4FA5FAAB9079FE8348DC1B035061DE23"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st07/face_07_01.png",
+      "entry_offset": 1048784,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1048944,
+      "pixel_length": 1048576,
+      "pixel_sha256": "4D9D1AE4E4F45742EEF30BE190C786F01CE6D4EA7D9CC45BAFD009FBA127233F",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_07_00.anm",
+      "archive_guard": {
+        "byte_length": 3146256,
+        "sha256": "7EE763F041DAD4909B463413A044C4641FD96A7786364D215CC6EF7D617103C1"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st07/face_07_01.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 160,
+      "pixel_length": 1048576,
+      "pixel_sha256": "4D9D1AE4E4F45742EEF30BE190C786F01CE6D4EA7D9CC45BAFD009FBA127233F",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_08_00.anm",
+      "archive_guard": {
+        "byte_length": 4194872,
+        "sha256": "7EE96AD3C4B21B7D9F1E622225A5E360BE89EE86E48148949E11C96D864DA8F8"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st07/face_07_02.png",
+      "entry_offset": 2097520,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2097680,
+      "pixel_length": 1048576,
+      "pixel_sha256": "6121B92D3D7695F8D93BDFF38BC4D069988325AD5E117B54553BB072D5A89635",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          512
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_07_00.anm",
+      "archive_guard": {
+        "byte_length": 3146256,
+        "sha256": "7EE763F041DAD4909B463413A044C4641FD96A7786364D215CC6EF7D617103C1"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        },
+        {
+          "rect": [
+            256,
+            0,
+            256,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st08/face_08_00.png",
+      "entry_offset": 1048736,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1048872,
+      "pixel_length": 1048576,
+      "pixel_sha256": "2B030D366AB831324A33BCCDD5E6526E3EEB88B0E8EC9FB2806B9C5220FBC6DD",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          512,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_08_00.anm",
+      "archive_guard": {
+        "byte_length": 4194872,
+        "sha256": "7EE96AD3C4B21B7D9F1E622225A5E360BE89EE86E48148949E11C96D864DA8F8"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st08/face_08_01.png",
+      "entry_offset": 2097448,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2097584,
+      "pixel_length": 1048576,
+      "pixel_sha256": "3282548734A75055AF56984F219BAE8BAFA40FC945FFAB34BB03BA0CC4155ACA",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          512,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_08_00.anm",
+      "archive_guard": {
+        "byte_length": 4194872,
+        "sha256": "7EE96AD3C4B21B7D9F1E622225A5E360BE89EE86E48148949E11C96D864DA8F8"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/face/st08/face_08_02.png",
+      "entry_offset": 3146160,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 3146296,
+      "pixel_length": 1048576,
+      "pixel_sha256": "127DFBDE561629F6CDE94629EC4AEA7E3FF4A7C265DEE43C243960F71D9EC401",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          512,
+          512
+        ]
+      ],
+      "scripts": 0,
+      "archive_path": "data/face_08_00.anm",
+      "archive_guard": {
+        "byte_length": 4194872,
+        "sha256": "7EE96AD3C4B21B7D9F1E622225A5E360BE89EE86E48148949E11C96D864DA8F8"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/title/sl_pl00.png",
+      "entry_offset": 1332588,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 1333664,
+      "pixel_length": 1048576,
+      "pixel_sha256": "1A5AA1A76364D952298A57CFA627FF9AFC67C7FED9267633077169C2A32CE076",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          480
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          128
+        ],
+        [
+          2,
+          256,
+          128,
+          256,
+          128
+        ],
+        [
+          3,
+          256,
+          256,
+          256,
+          128
+        ],
+        [
+          4,
+          256,
+          384,
+          256,
+          128
+        ]
+      ],
+      "scripts": 3,
+      "archive_path": "data/title01.anm",
+      "archive_guard": {
+        "byte_length": 5541332,
+        "sha256": "D89161C484BFD14993C21985CFD5C780AD3F5945F70DC74CB5B60D6232BDC63A"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            480
+          ],
+          "mode": "runtime_sprite_overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/title/sl_pl01.png",
+      "entry_offset": 2382240,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 2383316,
+      "pixel_length": 1048576,
+      "pixel_sha256": "03B2E70FF69E8D3E5657EA1E9419607AE2CAE2A14153B1CB593D8CBDEB2B1C44",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          480
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          128
+        ],
+        [
+          2,
+          256,
+          128,
+          256,
+          128
+        ],
+        [
+          3,
+          256,
+          256,
+          256,
+          128
+        ],
+        [
+          4,
+          256,
+          384,
+          256,
+          128
+        ]
+      ],
+      "scripts": 3,
+      "archive_path": "data/title01.anm",
+      "archive_guard": {
+        "byte_length": 5541332,
+        "sha256": "D89161C484BFD14993C21985CFD5C780AD3F5945F70DC74CB5B60D6232BDC63A"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            480
+          ],
+          "mode": "runtime_sprite_overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/title/sl_pl02.png",
+      "entry_offset": 3431892,
+      "width": 512,
+      "height": 512,
+      "format": 1,
+      "version": 2,
+      "pixel_offset": 3432968,
+      "pixel_length": 1048576,
+      "pixel_sha256": "94E03DAFC19E46BEF2F597E18896EE3171A75269F632E0A6DE5D8B5C5FBBA11F",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          480
+        ],
+        [
+          1,
+          256,
+          0,
+          256,
+          128
+        ],
+        [
+          2,
+          256,
+          128,
+          256,
+          128
+        ],
+        [
+          3,
+          256,
+          256,
+          256,
+          128
+        ],
+        [
+          4,
+          256,
+          384,
+          256,
+          128
+        ]
+      ],
+      "scripts": 3,
+      "archive_path": "data/title01.anm",
+      "archive_guard": {
+        "byte_length": 5541332,
+        "sha256": "D89161C484BFD14993C21985CFD5C780AD3F5945F70DC74CB5B60D6232BDC63A"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            480
+          ],
+          "mode": "runtime_sprite_overwrite"
+        }
+      ]
+    },
+    {
+      "name": "data/eff00/eff08.png",
+      "entry_offset": 0,
+      "width": 256,
+      "height": 256,
+      "format": 3,
+      "version": 2,
+      "pixel_offset": 372,
+      "pixel_length": 131072,
+      "pixel_sha256": "ED11477C8829B23AA5883133B05921C1D8EA31B011D0AD790895B53B62D6A1B9",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          256,
+          256
+        ]
+      ],
+      "scripts": 1,
+      "archive_path": "data/eff08.anm",
+      "archive_guard": {
+        "byte_length": 262844,
+        "sha256": "940FE920EAC8C43C972C573CDD78149C7DCD23628B9D1431021C2A0C24E6A86A"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "mode": "rgb565_opaque_whole"
+        }
+      ]
+    },
+    {
+      "name": "data/image/loading.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 3,
+      "version": 2,
+      "pixel_offset": 220,
+      "pixel_length": 524288,
+      "pixel_sha256": "4196962ED7731EDE71D726F299923EA31A875CA8611F5023B02211EAF29E477F",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          384,
+          448
+        ]
+      ],
+      "scripts": 1,
+      "archive_path": "data/loading.anm",
+      "archive_guard": {
+        "byte_length": 524508,
+        "sha256": "2DDE716B9AC5E539F47859F246F1473F01CBEB28E0E933F416CAD076105CB0E8"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "rgb565_opaque_whole"
+        }
+      ]
+    },
+    {
+      "name": "data/image/loading2.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 3,
+      "version": 2,
+      "pixel_offset": 220,
+      "pixel_length": 524288,
+      "pixel_sha256": "576E7793DED7AEB1403A759BA3C926A61CBFBEAA31C16416EB50DB164C583F1D",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          384,
+          448
+        ]
+      ],
+      "scripts": 1,
+      "archive_path": "data/loading2.anm",
+      "archive_guard": {
+        "byte_length": 524508,
+        "sha256": "4430EA23FAFDF3B007687D61553424BC63395D858758ACA2F2D8A46B406B2721"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "rgb565_opaque_whole"
+        }
+      ]
+    },
+    {
+      "name": "data/image/loading3.png",
+      "entry_offset": 0,
+      "width": 512,
+      "height": 512,
+      "format": 3,
+      "version": 2,
+      "pixel_offset": 220,
+      "pixel_length": 524288,
+      "pixel_sha256": "8D00E8BA0FC7CEEE210E00AF7A17918B68DF0B3E7F765CF7C29777B276070D67",
+      "colorkey": 0,
+      "priority": 0,
+      "sprites": [
+        [
+          0,
+          0,
+          0,
+          384,
+          448
+        ]
+      ],
+      "scripts": 1,
+      "archive_path": "data/loading3.anm",
+      "archive_guard": {
+        "byte_length": 524508,
+        "sha256": "BA5D5CE9AAE4C3A97520A0A9DEB572A0940DA5692F7FFD5CD6C871C6F041D413"
+      },
+      "operations": [
+        {
+          "rect": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "mode": "rgb565_opaque_whole"
+        }
+      ]
+    }
+  ],
+  "deferred": [],
+  "jpeg_placements": [
+    {
+      "resource_path": "data/result/music.jpg",
+      "resolver_path": "data/music.jpg",
+      "original_guard": {
+        "byte_length": 105832,
+        "sha256": "D3E12B5C14E49470B9F779049D8EB9028643B2CF4ECF801C7B4292A3E44A4548"
+      }
+    },
+    {
+      "resource_path": "data/result/result.jpg",
+      "resolver_path": "data/result.jpg",
+      "original_guard": {
+        "byte_length": 124400,
+        "sha256": "8080611CE33E1E03E7597153ED48A7D63C27D2DFC90197041E6DDD9B90642AAB"
+      }
+    },
+    {
+      "resource_path": "data/title/title00.jpg",
+      "resolver_path": "data/title00.jpg",
+      "original_guard": {
+        "byte_length": 148321,
+        "sha256": "27E08E964387DF7F2EDABDAF55EE8F2754924BF2243B70516759217508E2272D"
+      }
+    }
+  ]
+}

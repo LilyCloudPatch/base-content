@@ -1,0 +1,121 @@
+{
+  "schema": "lilypatch.startup-dialog-layout.v1",
+  "target_id": "th14_100b",
+  "source": {
+    "resource_type": 5,
+    "resource_id": 203,
+    "language_id": 1041,
+    "original_bytes": 438,
+    "original_sha256": "4361F653ECF63CA775F7E3300D7E8B54398B06D6D2537C94F0A78CACE93D8110"
+  },
+  "dialog": {
+    "help_id": 0,
+    "extended_style": 8,
+    "style": 2160593089,
+    "x": 0,
+    "y": 0,
+    "cx": 109,
+    "cy": 102,
+    "font": {
+      "point_size": 10,
+      "weight": 0,
+      "italic": 0,
+      "charset": 1,
+      "typeface": "宋体"
+    },
+    "controls": [
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342308352,
+        "x": 7,
+        "y": 3,
+        "cx": 102,
+        "cy": 8,
+        "id": 65535,
+        "class_ordinal": 130,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-resolution-label"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342177289,
+        "x": 7,
+        "y": 17,
+        "cx": 102,
+        "cy": 10,
+        "id": 205,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-resolution-640"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342177289,
+        "x": 7,
+        "y": 28,
+        "cx": 45,
+        "cy": 10,
+        "id": 206,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-resolution-960"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342177289,
+        "x": 7,
+        "y": 40,
+        "cx": 102,
+        "cy": 10,
+        "id": 207,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-resolution-1280"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342242819,
+        "x": 7,
+        "y": 53,
+        "cx": 102,
+        "cy": 14,
+        "id": 203,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-fullscreen"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342242819,
+        "x": 7,
+        "y": 68,
+        "cx": 87,
+        "cy": 10,
+        "id": 202,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-ask"
+      },
+      {
+        "help_id": 0,
+        "extended_style": 0,
+        "style": 1342242817,
+        "x": 28,
+        "y": 82,
+        "cx": 50,
+        "cy": 14,
+        "id": 208,
+        "class_ordinal": 128,
+        "extra_bytes": 0,
+        "title_key": "startup-dialog-start"
+      }
+    ],
+    "title_key": "startup-dialog-title"
+  }
+}

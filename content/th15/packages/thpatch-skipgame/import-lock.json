@@ -1,0 +1,22 @@
+{
+  "schema": "lilypatch.th15.skipgame.v1",
+  "game_id": "th15",
+  "target_id": "th15_100b",
+  "package_id": "thpatch-skipgame",
+  "package_version": "0.1.0",
+  "executable": {"file": "th15.exe", "architecture": 32, "bytes": 951808, "sha256": "67a642357c8777089f468aab9c7a0ae346ebdb62849d842a7b7b18d1e6910364"},
+  "archive": {"file": "th15.dat", "format": 15, "bytes": 77453661, "sha256": "f3802e71db30f99b86d61b6e98b8325716c5cbae892547c563dded7837862ae7"},
+  "source_url": "https://srv.thpatch.net/skipgame/",
+  "attribution": "Touhou Patch Center / skipgame contributors; mirror supplied and maintained by the workspace owner",
+  "redistribution_basis": "CC BY-SA 4.0: Touhou Patch Center skipgame resources, verified against the official TH15 server; redistributed under the same license with attribution. Review: ATTRIBUTION.md (2026-10-14).",
+  "capability": "th15-ecl-scpt",
+  "assets": [
+    {"resource": "data/st01.ecl", "file": "st01.ecl", "bytes": 1632, "sha256": "a70062dc6b79a557c63aae5794d00511e75a43c21ccd349e7dfa65dd22489367", "original_bytes": 30484, "original_sha256": "7f10e6b29e02a323f7c44c644860c7fe4758d4b171a41a5eeae5786daffd9efb"},
+    {"resource": "data/st02.ecl", "file": "st02.ecl", "bytes": 1424, "sha256": "3b2382aa5556ba96efdbd04032ea0212f48ed8edafc5b9daef23c7d8e8fc0784", "original_bytes": 30908, "original_sha256": "d23573ea9dd5fce0db8b6d9f681c414856110a500e180fec022f93a878db15ee"},
+    {"resource": "data/st03.ecl", "file": "st03.ecl", "bytes": 2108, "sha256": "4416ba3f8b73a504bd9e1193684bd300df7ab35d7257cb5770ea035bdf95e18b", "original_bytes": 42652, "original_sha256": "f2ac76abbeb86d306183c572b0ae04f71a9a76322f451bd5fee3cac9f1ce3b14"},
+    {"resource": "data/st04.ecl", "file": "st04.ecl", "bytes": 1700, "sha256": "3b0de8c60715342019bceb503e8e95663f0c22173f428cc4fb682e3568c7bfca", "original_bytes": 35384, "original_sha256": "34c7519c30d796c2d1962f6debfcc29a87b5f51548cb15bb9461ca22cedd6afe"},
+    {"resource": "data/st05.ecl", "file": "st05.ecl", "bytes": 3272, "sha256": "143eb29e807e0c48ea8fd45e29bf178b548048f75fa6a4aefd02f007479b1284", "original_bytes": 41640, "original_sha256": "ca922767e479945f84be56c077a08e7a9a1254152390ff21f6d3ab7846396cda"},
+    {"resource": "data/st06.ecl", "file": "st06.ecl", "bytes": 2552, "sha256": "58e61080d23e180dfdb463e2eae9d26bedde37e03b581f7ef728563258709f0a", "original_bytes": 38280, "original_sha256": "93041cac42c7dc4965626e1d015cf89d7d71724886f437e55eaadc84f8f478e0"},
+    {"resource": "data/st07.ecl", "file": "st07.ecl", "bytes": 3984, "sha256": "d1f0a39b8e730672ebc729da3287d27d89ce864cb63c5a9a3ea30e9da6595ce3", "original_bytes": 37972, "original_sha256": "f0751e8716190716ff61896e5cee2f040e5c0382b129bc59ab360dfd8f5b6ad3"}
+  ]
+}

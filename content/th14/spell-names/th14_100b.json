@@ -1,0 +1,258 @@
+{
+  "schema": "lilypatch.th14.spell-names.v1",
+  "target_id": "th14_100b",
+  "resource_path": "lilypatch/spell-names/th14_100b/ecl-spell-cards",
+  "origin": {
+    "source_file": "spellCard.txt",
+    "source_sha256": "EC515AE28FAEBB19409AF1438C36FD0C71361B18563F7A41F1788ACFEF103E66",
+    "ecl_count": 24,
+    "slot_count": 68,
+    "note": "ECL-resident spell-card names only; Shift-JIS originals matched in stage ECLs, CP936 translations written back."
+  },
+  "entries": [
+    {
+      "japanese": "氷符「アルティメットブリザード」",
+      "chinese": "冰符「Ultimate Blizzard」"
+    },
+    {
+      "japanese": "水符「テイルフィンスラップ」",
+      "chinese": "水符「Tail Fin Slap」"
+    },
+    {
+      "japanese": "鱗符「スケールウェイブ」",
+      "chinese": "鳞符「Scale Wave」"
+    },
+    {
+      "japanese": "鱗符「逆鱗の荒波」",
+      "chinese": "鳞符「逆鳞的惊涛」"
+    },
+    {
+      "japanese": "鱗符「逆鱗の大荒波」",
+      "chinese": "鳞符「逆鳞的大惊涛」"
+    },
+    {
+      "japanese": "飛符「フライングヘッド」",
+      "chinese": "飞符「Flying Head」"
+    },
+    {
+      "japanese": "首符「クローズアイショット」",
+      "chinese": "首符「Close-Eye Shot」"
+    },
+    {
+      "japanese": "首符「ろくろ首飛来」",
+      "chinese": "首符「辘轳首飞来」"
+    },
+    {
+      "japanese": "飛頭「マルチプリケイティブヘッド」",
+      "chinese": "飞头「Multiplicative Head」"
+    },
+    {
+      "japanese": "飛頭「セブンズヘッド」",
+      "chinese": "飞头「Seventh Head」"
+    },
+    {
+      "japanese": "飛頭「ナインズヘッド」",
+      "chinese": "飞头「Ninth Head」"
+    },
+    {
+      "japanese": "飛頭「デュラハンナイト」",
+      "chinese": "飞头「Dullahan Night」"
+    },
+    {
+      "japanese": "牙符「月下の犬歯」",
+      "chinese": "牙符「月下的犬齿」"
+    },
+    {
+      "japanese": "変身「トライアングルファング」",
+      "chinese": "变身「Triangle Fang」"
+    },
+    {
+      "japanese": "変身「スターファング」",
+      "chinese": "变身「Star Fang」"
+    },
+    {
+      "japanese": "咆哮「ストレンジロア」",
+      "chinese": "咆哮「Strange Roar」"
+    },
+    {
+      "japanese": "咆哮「満月の遠吠え」",
+      "chinese": "咆哮「满月的远吠」"
+    },
+    {
+      "japanese": "狼符「スターリングパウンス」",
+      "chinese": "狼符「Star Ring Pounce」"
+    },
+    {
+      "japanese": "天狼「ハイスピードパウンス」",
+      "chinese": "天狼「High-Speed Pounce」"
+    },
+    {
+      "japanese": "平曲「祇園精舎の鐘の音」",
+      "chinese": "平曲「祇园精舍的钟声」"
+    },
+    {
+      "japanese": "怨霊「耳無し芳一」",
+      "chinese": "怨灵「无耳芳一」"
+    },
+    {
+      "japanese": "怨霊「平家の大怨霊」",
+      "chinese": "怨灵「平家的大怨灵」"
+    },
+    {
+      "japanese": "楽符「邪悪な五線譜」",
+      "chinese": "乐符「邪恶的五线谱」"
+    },
+    {
+      "japanese": "楽符「凶悪な五線譜」",
+      "chinese": "乐符「凶恶的五线谱」"
+    },
+    {
+      "japanese": "楽符「ダブルスコア」",
+      "chinese": "乐符「Double Score」"
+    },
+    {
+      "japanese": "琴符「諸行無常の琴の音」",
+      "chinese": "琴符「诸行无常的琴声」"
+    },
+    {
+      "japanese": "響符「平安の残響」",
+      "chinese": "响符「平安的残响」"
+    },
+    {
+      "japanese": "響符「エコーチェンバー」",
+      "chinese": "响符「Echo Chamber」"
+    },
+    {
+      "japanese": "箏曲「下克上送箏曲」",
+      "chinese": "筝曲「下克上送筝曲」"
+    },
+    {
+      "japanese": "箏曲「下克上レクイエム」",
+      "chinese": "筝曲「下克上安魂曲」"
+    },
+    {
+      "japanese": "欺符「逆針撃」",
+      "chinese": "欺符「逆针击」"
+    },
+    {
+      "japanese": "逆符「鏡の国の弾幕」",
+      "chinese": "逆符「镜之国的弹幕」"
+    },
+    {
+      "japanese": "逆符「イビルインザミラー」",
+      "chinese": "逆符「Evil in the Mirror」"
+    },
+    {
+      "japanese": "逆符「天地有用」",
+      "chinese": "逆符「天地有用」"
+    },
+    {
+      "japanese": "逆符「天下転覆」",
+      "chinese": "逆符「天下翻覆」"
+    },
+    {
+      "japanese": "逆弓「天壌夢弓」",
+      "chinese": "逆弓「天壤梦弓」"
+    },
+    {
+      "japanese": "逆弓「天壌夢弓の詔勅」",
+      "chinese": "逆弓「天壤梦弓的诏敕」"
+    },
+    {
+      "japanese": "逆転「リバースヒエラルキー」",
+      "chinese": "逆转「Reverse Hierarchy」"
+    },
+    {
+      "japanese": "逆転「チェンジエアブレイブ」",
+      "chinese": "逆转「Change Air Brave」"
+    },
+    {
+      "japanese": "小弾「小人の道」",
+      "chinese": "小弹「小人的道路」"
+    },
+    {
+      "japanese": "小弾「小人の茨道」",
+      "chinese": "小弹「小人的荆棘路」"
+    },
+    {
+      "japanese": "小槌「大きくなあれ」",
+      "chinese": "小槌「变大吧」"
+    },
+    {
+      "japanese": "小槌「もっと大きくなあれ」",
+      "chinese": "小槌「变得更大吧」"
+    },
+    {
+      "japanese": "妖剣「輝針剣」",
+      "chinese": "妖剑「辉针剑」"
+    },
+    {
+      "japanese": "小槌「お前が大きくなあれ」",
+      "chinese": "小槌「你给我变大吧」"
+    },
+    {
+      "japanese": "「進撃の小人」",
+      "chinese": "「进击的小人」"
+    },
+    {
+      "japanese": "「ウォールオブイッスン」",
+      "chinese": "「一寸之壁」"
+    },
+    {
+      "japanese": "「ホップオマイサムセブン」",
+      "chinese": "「七个小拇指」"
+    },
+    {
+      "japanese": "「七人の一寸法師」",
+      "chinese": "「七个一寸法师」"
+    },
+    {
+      "japanese": "弦楽「嵐のアンサンブル」",
+      "chinese": "弦乐「风暴的合奏」"
+    },
+    {
+      "japanese": "弦楽「浄瑠璃世界」",
+      "chinese": "弦乐「净琉璃世界」"
+    },
+    {
+      "japanese": "一鼓「暴れ宮太鼓」",
+      "chinese": "一鼓「暴乱宫太鼓」"
+    },
+    {
+      "japanese": "二鼓「怨霊アヤノツヅミ」",
+      "chinese": "二鼓「怨灵绫鼓」"
+    },
+    {
+      "japanese": "三鼓「午前零時のスリーストライク」",
+      "chinese": "三鼓「午夜零时的三振」"
+    },
+    {
+      "japanese": "死鼓「ランドパーカス」",
+      "chinese": "死鼓「Land Percuss」"
+    },
+    {
+      "japanese": "五鼓「デンデン太鼓」",
+      "chinese": "五鼓「雷电拨浪鼓」"
+    },
+    {
+      "japanese": "六鼓「オルタネイトスティッキング」",
+      "chinese": "六鼓「Alternate Sticking」"
+    },
+    {
+      "japanese": "七鼓「高速和太鼓ロケット」",
+      "chinese": "七鼓「高速和太鼓火箭」"
+    },
+    {
+      "japanese": "八鼓「雷神の怒り」",
+      "chinese": "八鼓「雷神之怒」"
+    },
+    {
+      "japanese": "「ブルーレディショー」",
+      "chinese": "「Blue Lady Show」"
+    },
+    {
+      "japanese": "「プリスティンビート」",
+      "chinese": "「Pristine Beat」"
+    }
+  ]
+}

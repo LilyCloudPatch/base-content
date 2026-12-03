@@ -1,0 +1,23 @@
+{
+  "schema": "lilypatch.th09.window-title.v1",
+  "target_id": "th09_150a",
+  "executable": {
+    "file_name": "th09.exe",
+    "architecture": 32,
+    "byte_length": 685056,
+    "sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822"
+  },
+  "file": {
+    "path": "hardcoded.json",
+    "byte_length": 34068,
+    "sha256": "0b138983bdb8c371ce8306927b82873b3ea85c8a54905164d9a3aef023dccbe0"
+  },
+  "original": {
+    "rva": 590308,
+    "hex": "938c95fb89d4896692cb81408160205068616e7461736d61676f726961206f6620466c6f77657220566965772e2076657220312e353061",
+    "byte_length": 55,
+    "sha256": "8934052983c9717a2f6ac2b5724c096de13e2d04600814f9b951a1502d52ba9d"
+  },
+  "asset": "lilypatch/th09/hardcoded/window-title.json",
+  "provenance": "Self-authored translation of the locked game window caption; original English retained."
+}

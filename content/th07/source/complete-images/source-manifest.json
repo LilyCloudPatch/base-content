@@ -1,0 +1,509 @@
+{
+  "schema": "lilypatch.th07.complete-images.v1",
+  "game_id": "th07",
+  "target_id": "th07_100b",
+  "recipe_sha256": "4D6EED5292478B4BF39A301B9DF434FA1DE93D7DE59208880682CECC90A615A5",
+  "redistribution_basis": "CC BY-SA 4.0; Touhou Patch Center official server artwork and derived complete translations.",
+  "resources": [
+    {
+      "resource_path": "data/ascii/ascii.png",
+      "file": "data/ascii/ascii.png",
+      "byte_length": 35823,
+      "sha256": "C497867A482316C317854FF6676E2FC640310C3EB386F2693E4580A638A25F2A",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "7DA8D184246B10FD6D06294D2F4AE222EB54CE682442F4F71002FB721A3399D6",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "093EB4F69E321C71B0779FCB1B2E26B8FC9E25DD0F3133033304531D7E631918"
+      },
+      "upstream": {
+        "path": "data/ascii/ascii.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/ascii/ascii.png",
+        "byte_length": 13695,
+        "sha256": "D27F426B7A0190144BAA2E86D2252D2CEF8B6FE29508683FDCC28D73432418D0"
+      }
+    },
+    {
+      "resource_path": "data/ascii/pause.png",
+      "file": "data/ascii/pause.png",
+      "byte_length": 38112,
+      "sha256": "DEC6E2650E629AEE1F11D133156AF7ADCBFB3DFA06EF424EECA84963F66DAB2D",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "DA711A0BD58C6DA7787B2E077CA7BFCCCD804D976253F7AACF520DDCF41798A6",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "E21579572AF198845CF57AFBA9BC6C413F7C03D86DB49E71F2ED946BDAEFF03E"
+      },
+      "upstream": {
+        "path": "data/ascii/pause.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/ascii/pause.png",
+        "byte_length": 47942,
+        "sha256": "9F75A397023233C79FDBAE546AC49067515B723C2C4E7F65CF2AE772717E2473"
+      }
+    },
+    {
+      "resource_path": "data/result/music00.png",
+      "file": "data/result/music00.png",
+      "byte_length": 9687,
+      "sha256": "BA00EB0A773DBDA6588CA64328DC45E02F8CAA286BDC3ECC13FD995FAC8869CE",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "6BFE41F74827206ED8F9CC935B757D7CD87D64CECF6CB42137D6FDD82AEB793E",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "E11788A00F22A71CDF7AA406D725FC783BF4F5C153157BD935AA1F9A6B0F6796"
+      },
+      "upstream": {
+        "path": "data/result/music00.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/result/music00.png",
+        "byte_length": 16762,
+        "sha256": "BF9711334E0AE7D911FF7DDCFB267450FB964E60CA5ED3AEC63B57B0953A17BE"
+      }
+    },
+    {
+      "resource_path": "data/result/result00.png",
+      "file": "data/result/result00.png",
+      "byte_length": 31329,
+      "sha256": "9809FB027930A9A8C1A9D8F35520496A2F75567EE7E0548C989E4FB07F4E8CAE",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "6D3441708174AE912A223924D458E4184FFF4752C8B7B34743B69CD7A3119F8B",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "98EED95014C877F2564C5F68CAA414EBF0941CF43704C01D630B85A2076C41A6"
+      },
+      "upstream": {
+        "path": "data/result/result00.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/result/result00.png",
+        "byte_length": 48937,
+        "sha256": "3CFBAD501E27C5C23C700E38AFB8F41779934411DAEECF6B9533A265BCC5E3D7"
+      }
+    },
+    {
+      "resource_path": "data/result/result02.png",
+      "file": "data/result/result02.png",
+      "byte_length": 32348,
+      "sha256": "FD4A359F3608F3A80E8B05FA420F0364E12E4701AD325E8546D7431BD67D7B6A",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "1EA8887CB48EFCBDC0EF40D2F3B52D56566E8E1E14D2AA9B362AD23EFB2B25DD",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "6FB166EF350D86B3556E0E745806EC9C3C6809DB64B0D7249162E5D348A0CA20"
+      },
+      "upstream": {
+        "path": "data/result/result02.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/result/result02.png",
+        "byte_length": 50271,
+        "sha256": "76D94D5B21DB6464A544A1F63EEFA18B0D3ACCB16EA0317D1AF33C3108E9BA36"
+      }
+    },
+    {
+      "resource_path": "data/result/result03.png",
+      "file": "data/result/result03.png",
+      "byte_length": 17784,
+      "sha256": "09899BAEB8D7748662D15141B00521DBF369EB48B200A42284A6A835FD64CB75",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "6F9022A216EF5D9C25DA1A3ED07CE453635D00E76A685E856BE1F5DDF94F21C0",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "77003D70C9F452FB8592AFA68845C7F02F6049ED65FBEA26C3FED2F0DE16BAC7"
+      },
+      "upstream": {
+        "path": "data/result/result03.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/result/result03.png",
+        "byte_length": 28665,
+        "sha256": "023B6C7ED8CE2468916B7973FC58BDD26ED5F41E77362EBFA44A3E5DC4754151"
+      }
+    },
+    {
+      "resource_path": "data/end/staff01.png",
+      "file": "data/end/staff01.png",
+      "byte_length": 38152,
+      "sha256": "C37351A8A22D6C274E29F37B8D17F94CD5D6AE3C864C306D5D1CE6A27F186904",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "26C45CC73B58DD3515AE1206B335809961FC49D492E8917CA5F3943DD4195490",
+      "original_guard": {
+        "byte_length": 1048576,
+        "sha256": "A74E5CF3C73ED7CA60D3DA9C6AB18B5AED1F6EF7F82ECF92D5D555831D612EB9"
+      },
+      "upstream": {
+        "path": "data/end/staff01.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/end/staff01.png",
+        "byte_length": 45253,
+        "sha256": "C20B14951154EA664AA0373E3578E6EF122A1B1BBC5C93ADD35FC5297FD9DA70"
+      }
+    },
+    {
+      "resource_path": "data/text/std1txt.png",
+      "file": "data/text/std1txt.png",
+      "byte_length": 27575,
+      "sha256": "D09BF4FA16D123B57AD9359AD362B6216B8EAD80FFEBAA110725F4B3CE8F3353",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "A3B8D18BEF02F0A6A992D1A42E8E4965F077E1CAB99EBFCE9D090C0C3232B2CE",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "722B655AB9472C487F54FB0DC5622C72A46F0CED6B808C8AE9D754465856C52C"
+      },
+      "upstream": {
+        "path": "data/text/std1txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std1txt.png",
+        "byte_length": 31210,
+        "sha256": "002321BC06A69367EDC657A4F170FFFFE086B482BCC90B3EB67D75F066A316D6"
+      }
+    },
+    {
+      "resource_path": "data/text/std2txt.png",
+      "file": "data/text/std2txt.png",
+      "byte_length": 34138,
+      "sha256": "9BB494E1B33E9D9575D14361D2AC360FD8FFF25A337851D912F56C19A2D32073",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "37A329EFCD4A8B37250CCB2DEC7CA97CC7182CF2E58E2E02D7818D77A81FF628",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "7E795B5D2ECB9C5DD62D563EFA659BBF95279631DE57BF540503788299DD013E"
+      },
+      "upstream": {
+        "path": "data/text/std2txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std2txt.png",
+        "byte_length": 33788,
+        "sha256": "8E8F8B55B85D5723584128028809006864086317C9C4EA09192A3A588A2FA408"
+      }
+    },
+    {
+      "resource_path": "data/text/std3txt.png",
+      "file": "data/text/std3txt.png",
+      "byte_length": 33033,
+      "sha256": "DAAC2217E39DB4BDE373DEC2CAD0F5C640188FD5DD780581E1EAA4510993182F",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "E3EA7F769B683F033F6E6AB29581F98A47F8CFF266F2AD55596ACB0EE9F9BCA4",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "476A144CD7312E44A73B7718B4D03A9B490999518EB65929726ABBE87802ABB9"
+      },
+      "upstream": {
+        "path": "data/text/std3txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std3txt.png",
+        "byte_length": 35098,
+        "sha256": "BC31DD3BDDC4A4CE7F298E23F55105BD5A62286AC002A89130F4DADB36C32FA2"
+      }
+    },
+    {
+      "resource_path": "data/text/std4txt.png",
+      "file": "data/text/std4txt.png",
+      "byte_length": 59239,
+      "sha256": "7E62C2F9ECB61171435CFEDF7DE9782CC05AE6A3CCD16EBEDB5F05F9C07248FE",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "9BFC11B991CCC92FA39CD1C641A2A7B4BF6636391FD24CCD8F3E47A65CD6E156",
+      "original_guard": {
+        "byte_length": 524288,
+        "sha256": "AB225FED7947E0A8E1B45FD10F7CA40A70B3E8CCFC7BCD4BF668B411C0759EA7"
+      },
+      "upstream": {
+        "path": "data/text/std4txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std4txt.png",
+        "byte_length": 36321,
+        "sha256": "D55A0A4F9AA172250D88CF8C0E5159A5776BFEDDAC9937F1BEFC907321E23EC6"
+      }
+    },
+    {
+      "resource_path": "data/text/std5txt.png",
+      "file": "data/text/std5txt.png",
+      "byte_length": 42458,
+      "sha256": "8586F2DB226F523BBFF06A07AF45FED7D8E5AE7BE11AB22084F55B04A77E3D42",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "5F94D51D2BD16FF6A340FC718D86A504B0A8B7C7DC3F01442788AFE2A83F0650",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "B8FFED8F41F6281BA4DAE0FB242F391ADE5ED2E5D2D1E86C5910C97DF1B1F260"
+      },
+      "upstream": {
+        "path": "data/text/std5txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std5txt.png",
+        "byte_length": 66149,
+        "sha256": "18A8902262EE95E116CBE81FC7209B792AE28423AD3136EBEB8B4218ACCC96FD"
+      }
+    },
+    {
+      "resource_path": "data/text/std6txt.png",
+      "file": "data/text/std6txt.png",
+      "byte_length": 47284,
+      "sha256": "A5FF68CE985361B269C811819000D8EA2F93A20C64C2A3C66EE4D446C061302B",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "A9A47D1AFF0F65A5C5A01D68EFF33AD84198FF97F05941F65103D4F78A3B71D8",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "57202E2EA83C294D2CC414DFE48681A8AB0CEC9FCEBBFEAD98788AEB0F23514A"
+      },
+      "upstream": {
+        "path": "data/text/std6txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std6txt.png",
+        "byte_length": 74442,
+        "sha256": "C9A5DDCD0BEEB0F16C741FD76F42B597B703AA923DDA3CB2A0E4B11B79368E53"
+      }
+    },
+    {
+      "resource_path": "data/text/std7txt.png",
+      "file": "data/text/std7txt.png",
+      "byte_length": 96836,
+      "sha256": "2B40A573A37E1949935E59238487FAE7A606A1762F2A544028EF3A16EE6720C9",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "D5FDCBCE0706DA53D49FD6BF3232E3F93E0E618AB860F1090F3806CDB09588A9",
+      "original_guard": {
+        "byte_length": 524288,
+        "sha256": "50B1E513F7E9433AEF5C35FD2D789786663132691C31AFEEE138401C401B32B6"
+      },
+      "upstream": {
+        "path": "data/text/std7txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std7txt.png",
+        "byte_length": 89105,
+        "sha256": "E7E417671AD159214A8D731D632DB7EE186B32B0477C25233F70C6B7BE58DED5"
+      }
+    },
+    {
+      "resource_path": "data/text/std8txt.png",
+      "file": "data/text/std8txt.png",
+      "byte_length": 74652,
+      "sha256": "CE92515EB1A5DE7613EFB52B0740F30BF25696A89A964A2F393FCF8AC8BEF2B1",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "BCA71DFD644D619C052BAA371553D8EC08410F3D1107D73BBDCE45250825EA7B",
+      "original_guard": {
+        "byte_length": 524288,
+        "sha256": "C8B25EBAEA955C9681297184EB483171D7C417E0D1B9F3FE64BA33509C6C1710"
+      },
+      "upstream": {
+        "path": "data/text/std8txt.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/text/std8txt.png",
+        "byte_length": 73402,
+        "sha256": "F380F0AE41EEC00057F679F37E34E60ECF5FCAC28C3270FA2027B233276E15E2"
+      }
+    },
+    {
+      "resource_path": "data/stgenm/stg6enm2.png",
+      "file": "data/stgenm/stg6enm2.png",
+      "byte_length": 315435,
+      "sha256": "957676DBA66404BB03641AFB34C8D4485901F0FE4DB8F49F9F7F633C25C442E4",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "38604FFDED8B2EE18C2DC7EB4254C152276365C3C25B1E4080698FB843E484A3",
+      "original_guard": {
+        "byte_length": 1048576,
+        "sha256": "3F1025D44478ED290A682B64606D1FEFB16FE88F2CD6708416BB6B784BFBDA4D"
+      },
+      "upstream": {
+        "path": "data/stgenm/stg6enm2.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/stgenm/stg6enm2.png",
+        "byte_length": 18928,
+        "sha256": "387D6CCEE2BDEB71972C7FC4BBBF7A913B419D6BD424D5CC5A563652B848D312"
+      }
+    },
+    {
+      "resource_path": "data/title/select01.png",
+      "file": "data/title/select01.png",
+      "byte_length": 101477,
+      "sha256": "9CD6C31B949ED8E97ED7309337C0D414AAD24B4D8867136FEE1B8FC3B977482A",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "86EB9F1085516E89F4A59969FADD2DBB28CA484368202EE6509E4D29A2AEE32A",
+      "original_guard": {
+        "byte_length": 524288,
+        "sha256": "204506C82DA5C55FD0D63F3A59ACE6656E041250D68133DE6EF77EFB64F9BB48"
+      },
+      "upstream": {
+        "path": "data/title/select01.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/select01.png",
+        "byte_length": 200726,
+        "sha256": "37C2B1099A593DE3AFCC13D7F21C1B22A6B21A7F4711AF4D883519C75021F738"
+      }
+    },
+    {
+      "resource_path": "data/title/sl_pl00.png",
+      "file": "data/title/sl_pl00.png",
+      "byte_length": 176886,
+      "sha256": "248EAA4850E2FC8F7BF307E7DBBBB99BCD513B79C35418599760E410E3588253",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "6262FCBA54102158ADEEB48372A24F07ACA6B3F1992CC14AA976FDCA3F9FCAD4",
+      "original_guard": {
+        "byte_length": 1048576,
+        "sha256": "1A5AA1A76364D952298A57CFA627FF9AFC67C7FED9267633077169C2A32CE076"
+      },
+      "upstream": {
+        "path": "data/title/sl_pl00.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/sl_pl00.png",
+        "byte_length": 100482,
+        "sha256": "65FF1759822235B3780250440332E842AE9B35E01039D85945C1C38D73611F74"
+      }
+    },
+    {
+      "resource_path": "data/title/sl_pl01.png",
+      "file": "data/title/sl_pl01.png",
+      "byte_length": 189549,
+      "sha256": "49DD9AB61B52200B9241535367754913A4252097F85ABFED1DD4863CED0BD0EB",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "493B0B7BEF95C2D986FBB83B69FA50F852DDAF9A36316E72FA097A90FB1D79D4",
+      "original_guard": {
+        "byte_length": 1048576,
+        "sha256": "03B2E70FF69E8D3E5657EA1E9419607AE2CAE2A14153B1CB593D8CBDEB2B1C44"
+      },
+      "upstream": {
+        "path": "data/title/sl_pl01.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/sl_pl01.png",
+        "byte_length": 108607,
+        "sha256": "E9BB6222BEB26D0D9C50FC8F2567FFEA3DB092AD32A081B0EF39DDA08BCFD75E"
+      }
+    },
+    {
+      "resource_path": "data/title/sl_pl02.png",
+      "file": "data/title/sl_pl02.png",
+      "byte_length": 205178,
+      "sha256": "BA2AA1B7C846419C8CAB06C56579D143B12DB562E05D51F9D6666241A246AD12",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "FAD65EC34E1740BB2A4EE2B15D38FF385BD5BEDAF88F2AD9C69FCACA3D62C09D",
+      "original_guard": {
+        "byte_length": 1048576,
+        "sha256": "94E03DAFC19E46BEF2F597E18896EE3171A75269F632E0A6DE5D8B5C5FBBA11F"
+      },
+      "upstream": {
+        "path": "data/title/sl_pl02.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/sl_pl02.png",
+        "byte_length": 107960,
+        "sha256": "4F64C337A7E0E9E417DA706168E575A870263F69B5DBC3905CAC4415710B95F3"
+      }
+    },
+    {
+      "resource_path": "data/title/sl_pltx.png",
+      "file": "data/title/sl_pltx.png",
+      "byte_length": 62387,
+      "sha256": "A0E936B9F9FF71C66C5DB2F9BA34A1947247B6467B80F67F48FB2242D71C0D45",
+      "width": 512,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "D28EB2FA8D3F5BA585674290E2769819857DD5AEF2A1A64381A89E37905A1324",
+      "original_guard": {
+        "byte_length": 262144,
+        "sha256": "CEDF061673BF937F9ED41CBE8C5A666629EED344E29A749B2FEA9EC9EA11EA7E"
+      },
+      "upstream": {
+        "path": "data/title/sl_pltx.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/sl_pltx.png",
+        "byte_length": 85940,
+        "sha256": "F40FB682B85A34033D9888DEECEED3E6A43E68BB9C46C46DE96FBEDB990ECC2A"
+      }
+    },
+    {
+      "resource_path": "data/title/sl_text.png",
+      "file": "data/title/sl_text.png",
+      "byte_length": 20804,
+      "sha256": "ABC8ED4F7ED01524CF8CEAF280A24238EA7F03FE15201631633A4DCAA076C2DA",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "EA788622B65E6EBE47BE2E5C8BAA05050C08FA03ADDB60AACE05E6CA9A5E162C",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "D3B1165870B8751933C35098562D9FE716626722EA063F40A51BD7E85F463D18"
+      },
+      "upstream": {
+        "path": "data/title/sl_text.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/sl_text.png",
+        "byte_length": 40496,
+        "sha256": "1B89E87F3DEEBD9C721D01D329FC19DAAD6AF0A2BE91AB1D6338DAC482BA78A0"
+      }
+    },
+    {
+      "resource_path": "data/title/replay00.png",
+      "file": "data/title/replay00.png",
+      "byte_length": 26411,
+      "sha256": "1B96B0AA4C79E0278B0F036E26C18B67D6F09CFB3DE0A4967423F5BC4E828D81",
+      "width": 256,
+      "height": 256,
+      "encoding": "PNG",
+      "native_sha256": "8C150362AC18B5CC2D9CE848D81911EB6AB87B9ADB18C676DDBFA3A8712C0A8F",
+      "original_guard": {
+        "byte_length": 131072,
+        "sha256": "0D0F106CC3F84486CB1772A85FE5E9D70A5A205B78352A1CC888A96130631D6E"
+      },
+      "upstream": {
+        "path": "data/title/replay00.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/replay00.png",
+        "byte_length": 37391,
+        "sha256": "A01F057F44988D4C45644DE492B0E1CDFF085DEC44977C1AECDAE0E4FD25F863"
+      }
+    },
+    {
+      "resource_path": "data/title/select02.png",
+      "file": "data/title/select02.png",
+      "byte_length": 39011,
+      "sha256": "67B7EF7B6A126C897CD199EB19BB896DEA018F4DE1DC37807B9F4007ECC03ABC",
+      "width": 512,
+      "height": 512,
+      "encoding": "PNG",
+      "native_sha256": "CC18F45B7745E0696B95302727E54B2981524C1E5272D9B2232824C750E12ECA",
+      "original_guard": {
+        "byte_length": 524288,
+        "sha256": "A9AB282D1A6B23C5058E52D992D1DD008A6AE9CCACE72686E8D5D4AAFA2886C6"
+      },
+      "upstream": {
+        "path": "data/title/select02.png",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/data/title/select02.png",
+        "byte_length": 74955,
+        "sha256": "A8D48FD83EDEA42F4AAA7F84BF5972DD96170B83F567A231E780D876BB8BA257"
+      }
+    },
+    {
+      "resource_path": "data/title/phantasm.jpg",
+      "file": "data/title/phantasm.jpg",
+      "byte_length": 66922,
+      "sha256": "9A22B47B3632B248E9CCD7C62AC8961295AE8CEB96C564FB88F471E7376E91B1",
+      "width": 640,
+      "height": 480,
+      "encoding": "JPEG",
+      "native_sha256": "1E085ABD82336D746D07D28859FE7386081FCAAD01D243867C6478FFF10D0EF0",
+      "original_guard": {
+        "byte_length": 74656,
+        "sha256": "62B3D329C707B6530720AADB7DB47CF46E8E2048F2B5CEEDBE46038EECFDD86E"
+      },
+      "upstream": {
+        "path": "phantasm.jpg",
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/phantasm.jpg",
+        "byte_length": 147166,
+        "sha256": "19DD54C9B4B5EA5028C3A2A9CCC3D04DAA2ECF9FC690F0E2B811DD3BBE6D1901"
+      }
+    }
+  ]
+}

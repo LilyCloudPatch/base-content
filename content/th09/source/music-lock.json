@@ -1,0 +1,33 @@
+{
+  "schema": "lilypatch.th09.music-source.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "Touhou Patch Center lang_zh-hans contributors",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed by user 2026-10-31.",
+  "resources": [
+    {
+      "resource": "sprt/musiccmt.txt",
+      "asset": "data/sprt/musiccmt.txt.json",
+      "path": "music/musiccmt.txt.json",
+      "byte_length": 22408,
+      "sha256": "890FBB436C293222953E055B3683A74E3B1EA9BC75348ACD268A17112B2B7183",
+      "original": {
+        "byte_length": 7164,
+        "sha256": "65308FF5A61DE5266F163C9BD0D25629BF678D972BB57E1C28BEBA5DEB66982A"
+      },
+      "upstream": [
+        {
+          "path": "thpatch-music/musiccmt.js",
+          "byte_length": 8788,
+          "sha256": "1FC7AC60649D79355C12207D82E952334F9882E981884F2680E3F97DC4BE898E"
+        },
+        {
+          "path": "thpatch-music/themes.js",
+          "byte_length": 36440,
+          "sha256": "3077808DDA4763A905B23399A5D7BC1E72A794DE0D47C889A3AE1523324492A6"
+        }
+      ]
+    }
+  ]
+}

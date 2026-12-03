@@ -1,0 +1,570 @@
+{
+  "schema": "lilypatch.th08.hardcoded-replacements.v1",
+  "research_only": true,
+  "replacements": [
+    {
+      "id": "th08-bomb-reimu-last",
+      "source_id": "th08 Bomb Reimu Last"
+    },
+    {
+      "id": "th08-spell-dissolve",
+      "source_id": "th08 Spell Dissolve"
+    },
+    {
+      "id": "th08-bomb-alice",
+      "source_id": "th08 Bomb Alice"
+    },
+    {
+      "id": "th08-bomb-alice-last",
+      "source_id": "th08 Bomb Alice Last"
+    },
+    {
+      "id": "th06-bomb-marisa-b",
+      "source_id": "th06 Bomb Marisa B"
+    },
+    {
+      "id": "th08-bomb-marisa-last",
+      "source_id": "th08 Bomb Marisa Last"
+    },
+    {
+      "id": "th08-bomb-remilia",
+      "source_id": "th08 Bomb Remilia"
+    },
+    {
+      "id": "th08-bomb-remilia-last",
+      "source_id": "th08 Bomb Remilia Last"
+    },
+    {
+      "id": "th07-bomb-sakuya-a-focused",
+      "source_id": "th07 Bomb Sakuya A focused"
+    },
+    {
+      "id": "th08-bomb-sakuya-last",
+      "source_id": "th08 Bomb Sakuya Last"
+    },
+    {
+      "id": "th08-bomb-yukari",
+      "source_id": "th08 Bomb Yukari"
+    },
+    {
+      "id": "th08-bomb-yukari-last",
+      "source_id": "th08 Bomb Yukari Last"
+    },
+    {
+      "id": "th08-bomb-youmu",
+      "source_id": "th08 Bomb Youmu"
+    },
+    {
+      "id": "th08-bomb-youmu-last",
+      "source_id": "th08 Bomb Youmu Last"
+    },
+    {
+      "id": "th08-bomb-yuyuko",
+      "source_id": "th08 Bomb Yuyuko"
+    },
+    {
+      "id": "th08-bomb-yuyuko-last",
+      "source_id": "th08 Bomb Yuyuko Last"
+    },
+    {
+      "id": "th08-spell-resurrection",
+      "source_id": "th08 Spell Resurrection"
+    },
+    {
+      "id": "th06-log-no-gamepad",
+      "source_id": "th06_log_no_gamepad"
+    },
+    {
+      "id": "th06-log-header",
+      "source_id": "th06_log_header"
+    },
+    {
+      "id": "th06-log-tl-hal",
+      "source_id": "th06_log_tl_hal"
+    },
+    {
+      "id": "th06-log-direct3d-init-failure",
+      "source_id": "th06_log_direct3d_init_failure"
+    },
+    {
+      "id": "th07-log-refresh-rate-suggestion",
+      "source_id": "th07_log_refresh_rate_suggestion"
+    },
+    {
+      "id": "th07-log-async-update-failure",
+      "source_id": "th07_log_async_update_failure"
+    },
+    {
+      "id": "th06-log-hal-unavailable",
+      "source_id": "th06_log_hal_unavailable"
+    },
+    {
+      "id": "th06-log-tl-hal-unavailable",
+      "source_id": "th06_log_tl_hal_unavailable"
+    },
+    {
+      "id": "th07-log-async-vsync-test",
+      "source_id": "th07_log_async_vsync_test"
+    },
+    {
+      "id": "th06-log-first-startup-32bit",
+      "source_id": "th06_log_first_startup_32bit"
+    },
+    {
+      "id": "th06-error-two-instances",
+      "source_id": "th06_error_two_instances"
+    },
+    {
+      "id": "th06-log-character-init-failure",
+      "source_id": "th06_log_character_init_failure"
+    },
+    {
+      "id": "th06-log-valid-pad",
+      "source_id": "th06_log_valid_pad"
+    },
+    {
+      "id": "th06-log-directinput-init",
+      "source_id": "th06_log_directinput_init"
+    },
+    {
+      "id": "th06-log-read-only-full-disk",
+      "source_id": "th06_log_read_only_full_disk"
+    },
+    {
+      "id": "th06-log-export-failure",
+      "source_id": "th06_log_export_failure"
+    },
+    {
+      "id": "th07-log-vsync",
+      "source_id": "th07_log_Vsync"
+    },
+    {
+      "id": "th07-log-bgm-memory",
+      "source_id": "th07_log_BGM_memory"
+    },
+    {
+      "id": "th07-log-draw-screen",
+      "source_id": "th07_log_draw_screen"
+    },
+    {
+      "id": "th06-log-directinput-usage",
+      "source_id": "th06_log_directinput_usage"
+    },
+    {
+      "id": "th06-log-rasterizer-mode",
+      "source_id": "th06_log_rasterizer_mode"
+    },
+    {
+      "id": "th06-log-window-mode",
+      "source_id": "th06_log_window_mode"
+    },
+    {
+      "id": "th06-log-color-composition",
+      "source_id": "th06_log_color_composition"
+    },
+    {
+      "id": "th06-log-depth-test",
+      "source_id": "th06_log_depth_test"
+    },
+    {
+      "id": "th06-log-gouraud-shading",
+      "source_id": "th06_log_Gouraud_shading"
+    },
+    {
+      "id": "th06-log-minimum-graphics",
+      "source_id": "th06_log_minimum_graphics"
+    },
+    {
+      "id": "th06-log-16bit-textures",
+      "source_id": "th06_log_16bit_textures"
+    },
+    {
+      "id": "th06-log-fog",
+      "source_id": "th06_log_fog"
+    },
+    {
+      "id": "th06-log-vertex",
+      "source_id": "th06_log_vertex"
+    },
+    {
+      "id": "th07-log-reinit-abnormal-config",
+      "source_id": "th07_log_reinit_abnormal_config"
+    },
+    {
+      "id": "th06-log-reinit-missing-config",
+      "source_id": "th06_log_reinit_missing_config"
+    },
+    {
+      "id": "th08-stats-total-all-characters",
+      "source_id": "th08 Stats Total (All Characters)"
+    },
+    {
+      "id": "th08-stats-yuyuko",
+      "source_id": "th08 Stats Yuyuko"
+    },
+    {
+      "id": "th08-stats-youmu",
+      "source_id": "th08 Stats Youmu"
+    },
+    {
+      "id": "th08-stats-remilia",
+      "source_id": "th08 Stats Remilia"
+    },
+    {
+      "id": "th08-stats-sakuya",
+      "source_id": "th08 Stats Sakuya"
+    },
+    {
+      "id": "th08-stats-alice",
+      "source_id": "th08 Stats Alice"
+    },
+    {
+      "id": "th08-stats-marisa",
+      "source_id": "th08 Stats Marisa"
+    },
+    {
+      "id": "th08-stats-yukari",
+      "source_id": "th08 Stats Yukari"
+    },
+    {
+      "id": "th08-stats-reimu",
+      "source_id": "th08 Stats Reimu"
+    },
+    {
+      "id": "th08-stats-youmu-yuyuko",
+      "source_id": "th08 Stats Youmu & Yuyuko"
+    },
+    {
+      "id": "th08-stats-sakuya-remilia",
+      "source_id": "th08 Stats Sakuya & Remilia"
+    },
+    {
+      "id": "th08-stats-marisa-alice",
+      "source_id": "th08 Stats Marisa & Alice"
+    },
+    {
+      "id": "th08-stats-reimu-yukari",
+      "source_id": "th08 Stats Reimu & Yukari"
+    },
+    {
+      "id": "th08-spell-result-character-select",
+      "source_id": "th08 Spell Result Character Select"
+    },
+    {
+      "id": "th08-stats-practice",
+      "source_id": "th08 Stats Practice"
+    },
+    {
+      "id": "th08-stats-continue",
+      "source_id": "th08 Stats Continue"
+    },
+    {
+      "id": "th08-stats-clear-count",
+      "source_id": "th08 Stats Clear Count"
+    },
+    {
+      "id": "th08-stats-play-count",
+      "source_id": "th08 Stats Play Count"
+    },
+    {
+      "id": "th08-stats-total-playtime",
+      "source_id": "th08 Stats Total Playtime"
+    },
+    {
+      "id": "th08-stats-time-since-startup",
+      "source_id": "th08 Stats Time Since Startup"
+    },
+    {
+      "id": "th06-log-directsound-init",
+      "source_id": "th06_log_directsound_init"
+    },
+    {
+      "id": "th06-log-sound-file-read-error",
+      "source_id": "th06_log_sound_file_read_error"
+    },
+    {
+      "id": "th06-log-texture-read-error",
+      "source_id": "th06_log_texture_read_error"
+    },
+    {
+      "id": "th06-log-unable-to-read-file",
+      "source_id": "th06_log_unable_to_read_file"
+    },
+    {
+      "id": "th08-spell-practice-last-word",
+      "source_id": "th08 Spell Practice Last Word"
+    },
+    {
+      "id": "th08-spell-practice-extra-mode",
+      "source_id": "th08 Spell Practice Extra Mode"
+    },
+    {
+      "id": "th08-spell-practice-lunatic-mode",
+      "source_id": "th08 Spell Practice Lunatic Mode"
+    },
+    {
+      "id": "th08-spell-practice-hard-mode",
+      "source_id": "th08 Spell Practice Hard Mode"
+    },
+    {
+      "id": "th08-spell-practice-normal-mode",
+      "source_id": "th08 Spell Practice Normal Mode"
+    },
+    {
+      "id": "th08-spell-practice-easy-mode",
+      "source_id": "th08 Spell Practice Easy Mode"
+    },
+    {
+      "id": "th08-spell-condition-line-1-222",
+      "source_id": "th08 Spell Condition Line 1 222"
+    },
+    {
+      "id": "th08-spell-condition-line-2-221",
+      "source_id": "th08 Spell Condition Line 2 221"
+    },
+    {
+      "id": "th08-spell-condition-line-1-221",
+      "source_id": "th08 Spell Condition Line 1 221"
+    },
+    {
+      "id": "th08-spell-condition-line-1-220",
+      "source_id": "th08 Spell Condition Line 1 220"
+    },
+    {
+      "id": "th08-spell-condition-line-1-219",
+      "source_id": "th08 Spell Condition Line 1 219"
+    },
+    {
+      "id": "th08-spell-condition-line-2-218",
+      "source_id": "th08 Spell Condition Line 2 218"
+    },
+    {
+      "id": "th08-spell-condition-line-1-218",
+      "source_id": "th08 Spell Condition Line 1 218"
+    },
+    {
+      "id": "th08-spell-condition-line-1-217",
+      "source_id": "th08 Spell Condition Line 1 217"
+    },
+    {
+      "id": "th08-spell-condition-line-2-216",
+      "source_id": "th08 Spell Condition Line 2 216"
+    },
+    {
+      "id": "th08-spell-condition-line-1-216",
+      "source_id": "th08 Spell Condition Line 1 216"
+    },
+    {
+      "id": "th08-spell-condition-line-2-215",
+      "source_id": "th08 Spell Condition Line 2 215"
+    },
+    {
+      "id": "th08-spell-condition-line-1-215",
+      "source_id": "th08 Spell Condition Line 1 215"
+    },
+    {
+      "id": "th08-spell-condition-line-1-214",
+      "source_id": "th08 Spell Condition Line 1 214"
+    },
+    {
+      "id": "th08-spell-condition-line-2-213-214-222",
+      "source_id": "th08 Spell Condition Line 2 213 214 222"
+    },
+    {
+      "id": "th08-spell-condition-line-1-213",
+      "source_id": "th08 Spell Condition Line 1 213"
+    },
+    {
+      "id": "th08-spell-condition-line-2-212",
+      "source_id": "th08 Spell Condition Line 2 212"
+    },
+    {
+      "id": "th08-spell-condition-line-1-212",
+      "source_id": "th08 Spell Condition Line 1 212"
+    },
+    {
+      "id": "th08-spell-condition-line-1-211",
+      "source_id": "th08 Spell Condition Line 1 211"
+    },
+    {
+      "id": "th08-spell-condition-line-1-210",
+      "source_id": "th08 Spell Condition Line 1 210"
+    },
+    {
+      "id": "th08-spell-condition-line-1-209",
+      "source_id": "th08 Spell Condition Line 1 209"
+    },
+    {
+      "id": "th08-spell-condition-line-2-208-211-217-220",
+      "source_id": "th08 Spell Condition Line 2 208 211 217 220"
+    },
+    {
+      "id": "th08-spell-condition-line-1-208",
+      "source_id": "th08 Spell Condition Line 1 208"
+    },
+    {
+      "id": "th08-spell-condition-line-1-207",
+      "source_id": "th08 Spell Condition Line 1 207"
+    },
+    {
+      "id": "th08-spell-condition-line-2-206-207-209",
+      "source_id": "th08 Spell Condition Line 2 206 207 209"
+    },
+    {
+      "id": "th08-spell-condition-line-1-206",
+      "source_id": "th08 Spell Condition Line 1 206"
+    },
+    {
+      "id": "th08-spell-condition-line-2-205",
+      "source_id": "th08 Spell Condition Line 2 205"
+    },
+    {
+      "id": "th08-spell-condition-line-1-205",
+      "source_id": "th08 Spell Condition Line 1 205"
+    },
+    {
+      "id": "th07-menu-quit",
+      "source_id": "th07 Menu Quit"
+    },
+    {
+      "id": "th07-menu-option",
+      "source_id": "th07 Menu Option"
+    },
+    {
+      "id": "th07-menu-music-room",
+      "source_id": "th07 Menu Music Room"
+    },
+    {
+      "id": "th07-menu-result",
+      "source_id": "th07 Menu Result"
+    },
+    {
+      "id": "th07-menu-replay",
+      "source_id": "th07 Menu Replay"
+    },
+    {
+      "id": "th07-menu-practice-start",
+      "source_id": "th07 Menu Practice Start"
+    },
+    {
+      "id": "th08-menu-spell-practice",
+      "source_id": "th08 Menu Spell Practice"
+    },
+    {
+      "id": "th07-menu-extra-start",
+      "source_id": "th07 Menu Extra Start"
+    },
+    {
+      "id": "th07-menu-start",
+      "source_id": "th07 Menu Start"
+    },
+    {
+      "id": "th07-option-quit",
+      "source_id": "th07 Option Quit"
+    },
+    {
+      "id": "th07-option-key-config",
+      "source_id": "th07 Option Key Config"
+    },
+    {
+      "id": "th07-option-reset",
+      "source_id": "th07 Option Reset"
+    },
+    {
+      "id": "th07-option-slow-mode",
+      "source_id": "th07 Option Slow Mode"
+    },
+    {
+      "id": "th07-option-window-mode",
+      "source_id": "th07 Option Window Mode"
+    },
+    {
+      "id": "th08-option-se-volume",
+      "source_id": "th08 Option SE Volume"
+    },
+    {
+      "id": "th08-option-bgm-volume",
+      "source_id": "th08 Option BGM Volume"
+    },
+    {
+      "id": "th07-option-bgm",
+      "source_id": "th07 Option BGM"
+    },
+    {
+      "id": "th07-option-graphic",
+      "source_id": "th07 Option Graphic"
+    },
+    {
+      "id": "th07-option-player",
+      "source_id": "th07 Option Player"
+    },
+    {
+      "id": "th07-key-quit",
+      "source_id": "th07 Key Quit"
+    },
+    {
+      "id": "th07-key-reset",
+      "source_id": "th07 Key Reset"
+    },
+    {
+      "id": "th07-key-shotslow",
+      "source_id": "th07 Key ShotSlow"
+    },
+    {
+      "id": "th07-key-right",
+      "source_id": "th07 Key Right"
+    },
+    {
+      "id": "th07-key-left",
+      "source_id": "th07 Key Left"
+    },
+    {
+      "id": "th07-key-down",
+      "source_id": "th07 Key Down"
+    },
+    {
+      "id": "th07-key-up",
+      "source_id": "th07 Key Up"
+    },
+    {
+      "id": "th07-key-pause",
+      "source_id": "th07 Key Pause"
+    },
+    {
+      "id": "th07-key-skip",
+      "source_id": "th07 Key Skip"
+    },
+    {
+      "id": "th07-key-slow",
+      "source_id": "th07 Key Slow"
+    },
+    {
+      "id": "th07-key-bomb",
+      "source_id": "th07 Key Bomb"
+    },
+    {
+      "id": "th07-key-shot",
+      "source_id": "th07 Key Shot"
+    },
+    {
+      "id": "th08-spell-practice-comment",
+      "source_id": "th08 Spell Practice Comment"
+    },
+    {
+      "id": "th08-spell-practice-highscore-title",
+      "source_id": "th08 Spell Practice Highscore Title"
+    },
+    {
+      "id": "th08-spell-practice-owner-difficulty-line",
+      "source_id": "th08 Spell Practice Owner/Difficulty Line"
+    },
+    {
+      "id": "th08-spell-practice-last-spell",
+      "source_id": "th08 Spell Practice Last Spell"
+    },
+    {
+      "id": "stats-character-format-context",
+      "identity_format": true
+    }
+  ]
+}

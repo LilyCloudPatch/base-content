@@ -1,0 +1,1465 @@
+{
+  "schema": "lilypatch.th08.content-contract.v1",
+  "target_id": "th08_100d",
+  "executable": {
+    "byte_length": 840704,
+    "sha256": "330FBDBF58A710829D65277B4F312CFBB38D5448B3DF523E79350B879213D924"
+  },
+  "resources": [
+    {
+      "file_name": "end00a.end",
+      "byte_length": 751,
+      "sha256": "46632E0F5F43B06EEF33F4C75D46EF1FFE78FFD725ABD1C572F18A6A9A21AD6D"
+    },
+    {
+      "file_name": "end00b.end",
+      "byte_length": 1947,
+      "sha256": "7FB7935BFD730FE8FDCEB30D61A53649F794E798F12E1F1B786C4554F55ECDA7"
+    },
+    {
+      "file_name": "end00c.end",
+      "byte_length": 4636,
+      "sha256": "16E9D34BE786BE6DDA290F807B5075B1EC7944CEC97D609B642E8BFD1E5FAF60"
+    },
+    {
+      "file_name": "end01a.end",
+      "byte_length": 719,
+      "sha256": "C726BB2B37FB6C5A1810EA5E4FC738F5C16B6F18E78D6A7591122263042F9BED"
+    },
+    {
+      "file_name": "end01b.end",
+      "byte_length": 2425,
+      "sha256": "5CB84A122CDD6BA8FD8A469F301270016C42160A3269821B4FF10FD1A0BC3104"
+    },
+    {
+      "file_name": "end01c.end",
+      "byte_length": 4390,
+      "sha256": "032CD87F61B907E84F0754F479B3B7A4FE82FD3D44559DB10DE7027876B65147"
+    },
+    {
+      "file_name": "end02a.end",
+      "byte_length": 759,
+      "sha256": "3FD2BCB27A163D3E34810EFA65BE3EF125F855D3CF0B48A7B719BEDDCBD42750"
+    },
+    {
+      "file_name": "end02b.end",
+      "byte_length": 2513,
+      "sha256": "81999C640506583947DF3094081856A553138F87D182CD014D43026097ADADC6"
+    },
+    {
+      "file_name": "end02c.end",
+      "byte_length": 4616,
+      "sha256": "86C6126E62B4B4B716557A8A6E632F7E45C67835B72D31245A7F81EEB0257FBF"
+    },
+    {
+      "file_name": "end03a.end",
+      "byte_length": 817,
+      "sha256": "4F79B8AD2D52DEFCE2D49527FE88F2F1988B5731A899EDAC97B768FA1C06D9E8"
+    },
+    {
+      "file_name": "end03b.end",
+      "byte_length": 2287,
+      "sha256": "895BB92C7974D47A8BE57077DC833FED8B62A6A73FAAF0095DCE6850C37C7405"
+    },
+    {
+      "file_name": "end03c.end",
+      "byte_length": 5230,
+      "sha256": "EB7D0DF0DFF7796ABC19791BA9F05D991DAE55FA3D8AA879AF427F1E24F29080"
+    },
+    {
+      "file_name": "msg1a.dat",
+      "byte_length": 1740,
+      "sha256": "E8EE11141619839E00DAFBCC609A620A497C2ECC095F6C30A39BDBCEC172830F"
+    },
+    {
+      "file_name": "msg1b.dat",
+      "byte_length": 1636,
+      "sha256": "AE41E16FA592716011A04DF7DC5B2ABEE7483581AFAA2F51E0A98A77851B68B0"
+    },
+    {
+      "file_name": "msg1c.dat",
+      "byte_length": 1600,
+      "sha256": "CEA6DFFA8DE9BFA9D173E0C2FC1000702C5C63761CE2343636BF69CBCDF4AEBC"
+    },
+    {
+      "file_name": "msg1d.dat",
+      "byte_length": 2132,
+      "sha256": "060ACB5DCAEDD64DB155BEDC9A084A7F7FE5A3603F449BB6A39052EA080A3DEE"
+    },
+    {
+      "file_name": "msg2a.dat",
+      "byte_length": 2284,
+      "sha256": "0D2901DFFACCC2063B027D931E44A5D24AA059E4214559A5CF281834AC869621"
+    },
+    {
+      "file_name": "msg2b.dat",
+      "byte_length": 1864,
+      "sha256": "0DD50BA0E48D06610A24D9FA88C68FB6A4F6BDF63005D210CF0D49818B6003AD"
+    },
+    {
+      "file_name": "msg2c.dat",
+      "byte_length": 1740,
+      "sha256": "F7BEF8B829594C264F2AE8666360C8BE1CCCC383D72C94722D93C81CF053BC43"
+    },
+    {
+      "file_name": "msg2d.dat",
+      "byte_length": 1704,
+      "sha256": "8039DF31968581293198A10AF562407D4380A27C5670D84BEB88CD8BEE4172A8"
+    },
+    {
+      "file_name": "msg3a.dat",
+      "byte_length": 3332,
+      "sha256": "B169A88FE1E0C14F150CA75DF60F0C00792045A775699F1CFE7C4ABAC7852B1A"
+    },
+    {
+      "file_name": "msg3b.dat",
+      "byte_length": 3224,
+      "sha256": "82EAF9455AF59A60C2AC6F5538807C510CED19EE109238D90A0EF90232A8B8B0"
+    },
+    {
+      "file_name": "msg3c.dat",
+      "byte_length": 3508,
+      "sha256": "84D7806049C477FD6857665A3F366D725AA1E4A4707AA85FF68F6BA13F6A4240"
+    },
+    {
+      "file_name": "msg3d.dat",
+      "byte_length": 3068,
+      "sha256": "3F5D1920DFCABE8C9CE5BF2305DBD66CD0DC5ECD4462A14B1C6FC6EC5DDADF8E"
+    },
+    {
+      "file_name": "msg4ab.dat",
+      "byte_length": 2896,
+      "sha256": "3B2C5288043466833FEF940D426A03CEE3F365BF2F9FF6EBB43A10F553B617B2"
+    },
+    {
+      "file_name": "msg4ac.dat",
+      "byte_length": 3532,
+      "sha256": "82964F7FE7168D9093B5FB45950504DC7C3CD059104C3664EA0B48209A72EE9C"
+    },
+    {
+      "file_name": "msg4ba.dat",
+      "byte_length": 3004,
+      "sha256": "5147122D0A7FBD25373C8D7DB9490416B3A9DF82C315B93AB514572AA77C8189"
+    },
+    {
+      "file_name": "msg4bd.dat",
+      "byte_length": 2764,
+      "sha256": "00B43AFA101BC10E7A0607A5BE3749D9B76AED06B8628CCBB1C73B3A8F6E631B"
+    },
+    {
+      "file_name": "msg4dm.dat",
+      "byte_length": 280,
+      "sha256": "AD800B3DA337FFD028DB544A53558AB39260988BAD3BAE3CBF9046F5B8949C8F"
+    },
+    {
+      "file_name": "msg5a.dat",
+      "byte_length": 3680,
+      "sha256": "BB646D2E392FE4B33234785EB143BA02CEBF9D08531C114F1D09B13CE12944ED"
+    },
+    {
+      "file_name": "msg5b.dat",
+      "byte_length": 4784,
+      "sha256": "5D4CAC1B0D7FA5770C955307A4B02C9E6FB30CD88232695243943BC646F3F758"
+    },
+    {
+      "file_name": "msg5c.dat",
+      "byte_length": 4268,
+      "sha256": "8B4CEC78D09A6F4C6E385292A2782359B2F0DED0E3E6AD7FD8415ED400C5DA5B"
+    },
+    {
+      "file_name": "msg5d.dat",
+      "byte_length": 4272,
+      "sha256": "F3870FC6D40D7AFAD4B971D637501CB95FB1032F69DFC5121736BE4B30394338"
+    },
+    {
+      "file_name": "msg6a.dat",
+      "byte_length": 3672,
+      "sha256": "7FC7F53BF6D03CF5A8714F257484C3483BEAD3073EF3BB777B77BB24281F87A9"
+    },
+    {
+      "file_name": "msg6b.dat",
+      "byte_length": 3716,
+      "sha256": "6BBB6BEAECFC01DD369A207F90A9D1D856F626F4571705D547406DFBFD9585B9"
+    },
+    {
+      "file_name": "msg6c.dat",
+      "byte_length": 4592,
+      "sha256": "7881047CB9E3431F4CD92E1608C57D3CC47714B9F66C762553A27BE2D981E85F"
+    },
+    {
+      "file_name": "msg6d.dat",
+      "byte_length": 4672,
+      "sha256": "CDED9DE97322EEADFCE66429A42BDE1B38FDAE935A1C44E82424154D2B9C3D00"
+    },
+    {
+      "file_name": "msg7a.dat",
+      "byte_length": 3612,
+      "sha256": "C025CF087F1D2EEE5E75B06B30108A6653F442A24EBDE7B3AA98B1209D4F20AD"
+    },
+    {
+      "file_name": "msg7b.dat",
+      "byte_length": 3884,
+      "sha256": "823021C007DEF26CDF06ED2257B63BC1B8E459B9E362A0C7D968B912CB832224"
+    },
+    {
+      "file_name": "msg7c.dat",
+      "byte_length": 4532,
+      "sha256": "7253005BECDD400E22834311E805408BA009C53509F96FFD3BE93C9A5A22C712"
+    },
+    {
+      "file_name": "msg7d.dat",
+      "byte_length": 4364,
+      "sha256": "E5AAE30135605C5EE056F15D04E758C4E8229F21FC8E3588E915398E6F1CF2A7"
+    },
+    {
+      "file_name": "msg8a.dat",
+      "byte_length": 5984,
+      "sha256": "5851A7B66C96B9D9A15A2F6F00D059274F1BCC9ABF130A8EFF2D5CBD2BAA253E"
+    },
+    {
+      "file_name": "msg8b.dat",
+      "byte_length": 6612,
+      "sha256": "F55A258192625F82843FD0C487C99C59A5EAA280940D8C92DB8EC83F8787B5FE"
+    },
+    {
+      "file_name": "msg8c.dat",
+      "byte_length": 6076,
+      "sha256": "BDF04DA2FC2EDC6D53CF21E78DAB4B59CB81CCAA7D55291190F95C00EE59B23B"
+    },
+    {
+      "file_name": "msg8d.dat",
+      "byte_length": 6816,
+      "sha256": "98368D5A31443189B4E5064413A58D9B5911336E95DC2980E84AE23FA3BD880E"
+    },
+    {
+      "file_name": "musiccmt.txt",
+      "byte_length": 7427,
+      "sha256": "CF3CCFDF98B05DAA67B46FA2F6C6E93FBEFA46C21570A03B7C02B48C5E4F7797"
+    },
+    {
+      "file_name": "staff00.end",
+      "byte_length": 428,
+      "sha256": "F1734A6CFB1C7E74A09790DD79CEBB5D4E8ACEABF26300FA6A49FAEC503B90AC"
+    },
+    {
+      "file_name": "staff00b.end",
+      "byte_length": 389,
+      "sha256": "71C89A1D20AB54C4791D3E044D03E6A404110EC17DAF76A42FECB5B8EB021B2E"
+    }
+  ],
+  "hardcoded": [
+    {
+      "id": "bomb-reimu",
+      "original_length": 17,
+      "original_sha256": "57B49ABAD1373A4110E7A72B8BD144E0EBC05353EF5E69EDDA63875122D36FA8",
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "spell-list-description",
+      "original_length": 36,
+      "original_sha256": "9AB8B2A744815AECC1FA945A2DEB70456872DFCD5D95BD4BF82871AA7E8B6B5D",
+      "call_rva": "0x6c077"
+    },
+    {
+      "id": "spell-statistics-description",
+      "original_length": 53,
+      "original_sha256": "2EE2DB9F25D97B20B4E81384CEA5AD8F0DC1C3A013920795771E70DBE6D4784C",
+      "call_rva": "0x6b593"
+    },
+    {
+      "id": "spell-statistics-percentages",
+      "original_length": 27,
+      "original_sha256": "FCAACD84D6F1AE871EB200686AD34E220E1CAE5EB34A86A952F47C809B9E0E64",
+      "call_rva": "0x6b683"
+    },
+    {
+      "id": "music-locked-1",
+      "original_length": 17,
+      "original_sha256": "C3942A62D3AEF8927A6AAEB1A807146C7EBDCB0496726B0AAFD0F1C8339DEFBC",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-2",
+      "original_length": 43,
+      "original_sha256": "1F5D6BAC1CF75326877B34A1EA322ADAA709E6044DC8D1CD213B8CD5F04DC24C",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-3",
+      "original_length": 59,
+      "original_sha256": "D28757E72D401B8A21A48B34428B307D6DCA3C2801077FD042A633042B2CDC0E",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-4",
+      "original_length": 57,
+      "original_sha256": "160A067F0EF71555E1D7CF140721FA1BB4476F3FD6BE661654400D73F5FB3EFD",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-5",
+      "original_length": 3,
+      "original_sha256": "6D14CD9DDF49ED568184B4C64663499C195E352F4B95B130529C6B93803F28B4",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-6",
+      "original_length": 51,
+      "original_sha256": "EDEE8DBD7FC53483E923D6D18DEBD57B0F1B709C5B80E2757FE1437944418BFD",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "music-locked-7",
+      "original_length": 51,
+      "original_sha256": "F501A5DB4E65BBB6846ACC68C4BD2B10DEEAB5B6C206B47DA978E129B3D32B28",
+      "call_rva": "0x48fbe"
+    },
+    {
+      "id": "th08-bomb-reimu-last",
+      "original_length": 21,
+      "original_sha256": "826178B6CCABF448B305BE71E18D8F9AEED0FBCBEA51CD05F1935D0C87963ECA",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-spell-dissolve",
+      "original_length": 21,
+      "original_sha256": "B0C8F90D1DD250194493972651422BF587C20FC6D38DC8B06ABB5338D7702717",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-alice",
+      "original_length": 35,
+      "original_sha256": "95F897FDBC27F7C260FC749D123248C9E033A295FEC16A5FC8E79D2CB6CE9A25",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-alice-last",
+      "original_length": 31,
+      "original_sha256": "8EA3CEA2E640D0C03536E02CFFFF57BE6569B1241A2FFDBA4D777B89335AEF31",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th06-bomb-marisa-b",
+      "original_length": 25,
+      "original_sha256": "F2BFDFC4C5CEF9C73A3F4257710B723579962317DDBD4AA8B67496EC852C850A",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-marisa-last",
+      "original_length": 27,
+      "original_sha256": "A3068B1E114C1799BA4F7D1F23B4376F586EDB61C43A1E35A31BBCF953E74E81",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-remilia",
+      "original_length": 21,
+      "original_sha256": "CFCA4B8FDA7681C5622F45914CF67E55C05F42627B6D54FA03B81D6B9CA344BF",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-remilia-last",
+      "original_length": 27,
+      "original_sha256": "861C48A23F14E7A9D11D99B6CA520C0A80F2E249577F8F1D1E0477A46B58EB48",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th07-bomb-sakuya-a-focused",
+      "original_length": 19,
+      "original_sha256": "419678C7FBD2E08F8944E94F86668C84B8148EDD77843AD7F83168944BA303D1",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-sakuya-last",
+      "original_length": 25,
+      "original_sha256": "978B91C431EDF50BBCF292E74A6BBBA3489AE26E4C022549C8381A877366CC3F",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-yukari",
+      "original_length": 17,
+      "original_sha256": "0BB160458F0B6E4A94771CFE79A5F458FD6830B7EEC3AA0D7B779011122ECAC4",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-yukari-last",
+      "original_length": 21,
+      "original_sha256": "3DA05C0816BA286EC6D9641CB2F63090730B5A4A90E2F6CFB869BFE9CB08A0AF",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-youmu",
+      "original_length": 15,
+      "original_sha256": "D05FBB167ED43CDC875E956A51ECDCF01CCE615FD3F9C55DFDB7A82D5BBB8B94",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-youmu-last",
+      "original_length": 19,
+      "original_sha256": "A462E1467DB5295758140A19481F0E2FC836C49F165F513B1D654D02A8A0D37E",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-yuyuko",
+      "original_length": 27,
+      "original_sha256": "E26C65E02D521AEBB7515170C45A44819D6D288266A8B1C7B8CE398A80D42020",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-bomb-yuyuko-last",
+      "original_length": 19,
+      "original_sha256": "915F9E98FC7276D815C7C7F418E075F95EB114E8C30E0F94D4EFD4744341E79A",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x15e7a"
+    },
+    {
+      "id": "th08-spell-resurrection",
+      "original_length": 19,
+      "original_sha256": "24B9EF1D50B3733AA751BA7FA240FB0AFC9BE7519869FEAC0566BB50E1067107",
+      "maximum": 131,
+      "route": 5,
+      "call_rva": "0x1608a"
+    },
+    {
+      "id": "th06-log-no-gamepad",
+      "original_length": 41,
+      "original_sha256": "11FBB6A1390AA78187B6DF85A793C05F6E1A6AF6DE338C3C040D0F5B7DFA0F3A",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x3d0ee"
+    },
+    {
+      "id": "th06-log-header",
+      "original_length": 62,
+      "original_sha256": "74F9401D8B318BA3AB12FD5A9E6CD9C78FC8CE88CCACD28A3FE9D8C9AFE9C600",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x41946"
+    },
+    {
+      "id": "th06-log-tl-hal",
+      "original_length": 25,
+      "original_sha256": "736DDC7E7E4C7A9741A848D491EAA369A7851D7C0CD054BB0735C3D7C3A41FA2",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x42826"
+    },
+    {
+      "id": "th06-log-direct3d-init-failure",
+      "original_length": 54,
+      "original_sha256": "64CFCF5F3AFF15BA1F074360E2C65F061BF39886318DA4D57F794E5899D3B906",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x4279d"
+    },
+    {
+      "id": "th07-log-refresh-rate-suggestion",
+      "original_length": 61,
+      "original_sha256": "02F3742C6F55F9E96EFEC67C1267DD3B34AAD47F1674A1224730868592CC4F47",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x42778"
+    },
+    {
+      "id": "th07-log-async-update-failure",
+      "original_length": 53,
+      "original_sha256": "5416E99785120C4257D0C3E9B8AF814D74760ED7E0340E24FF1B2AA07A85591B",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x42766"
+    },
+    {
+      "id": "th06-log-hal-unavailable",
+      "original_length": 29,
+      "original_sha256": "A5E2D7735F19C04E5CEF7A4E6E483CC355FBE1BC689C4C5AC13EC6AB8BACF42C",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x426e3"
+    },
+    {
+      "id": "th06-log-tl-hal-unavailable",
+      "original_length": 33,
+      "original_sha256": "D1505DFF652805C3D80A7E3033C72F2B4637C0929743F8CA56CD9381A1A44E93",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x4269c"
+    },
+    {
+      "id": "th07-log-async-vsync-test",
+      "original_length": 36,
+      "original_sha256": "F31337292C49CE22A1D34611AF5996F068568F5DF64DE0D41A3F8AD54AD2F33E",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x425ea"
+    },
+    {
+      "id": "th06-log-first-startup-32bit",
+      "original_length": 43,
+      "original_sha256": "33217B762862F2F9F14CF04EBB979D907D7BF4B96C52A9AC2C809A268633C78D",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x4254b"
+    },
+    {
+      "id": "th06-error-two-instances",
+      "original_length": 23,
+      "original_sha256": "2D177597833B58F0C2AC1B3C3F017AC4A67C38DD0ABAE8805E3BAB383D06DFD6",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x4345b"
+    },
+    {
+      "id": "th06-log-character-init-failure",
+      "original_length": 37,
+      "original_sha256": "E8480AC56B3D72726F3E3E7B813FA9EA4EA74BB3B951D115133FD0103C44C184",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x465d6"
+    },
+    {
+      "id": "th06-log-valid-pad",
+      "original_length": 29,
+      "original_sha256": "4F4369C656B38CCCEB4A79BAB39046AE4156DE76F6CD0247F6DEBAC73A38684D",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x46cbc"
+    },
+    {
+      "id": "th06-log-directinput-init",
+      "original_length": 39,
+      "original_sha256": "1B28E377E2B80B38081D81BC40C73770F08D3B96B04B584A60EF532B0452D180",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x46c18"
+    },
+    {
+      "id": "th06-log-read-only-full-disk",
+      "original_length": 87,
+      "original_sha256": "1E3B605763D27EA47DE7009A2493EB9539EB8C36B190316FC5EADCE8CB828422",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x47cf0"
+    },
+    {
+      "id": "th06-log-export-failure",
+      "original_length": 30,
+      "original_sha256": "98439B4000CC9EC44B0226A0ACCB89D2A57E706CE7D23BCE5B4A0381C50D2ABB",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x47cde"
+    },
+    {
+      "id": "th07-log-vsync",
+      "original_length": 23,
+      "original_sha256": "A9E7957968A5C5D3DDBC1AC827F47A8FFE02A6B568A002945CC8BD42E807297D",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47c89"
+    },
+    {
+      "id": "th07-log-bgm-memory",
+      "original_length": 31,
+      "original_sha256": "32CB71250C930687182697ADA800E84018263F27ED54A37BD79DCB73290F0CFC",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47c65"
+    },
+    {
+      "id": "th07-log-draw-screen",
+      "original_length": 27,
+      "original_sha256": "D0872EA1B2AEE3B6FE58C9321DD35CDF3B9B134620BAB30D72A50FBC8AF9502B",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47c41"
+    },
+    {
+      "id": "th06-log-directinput-usage",
+      "original_length": 56,
+      "original_sha256": "DD2B3532D508EDB64A29DA9F2DFDE93136EF32D29CF437FD095C249222BC47D3",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47c1d"
+    },
+    {
+      "id": "th06-log-rasterizer-mode",
+      "original_length": 39,
+      "original_sha256": "7224EEF964107F49DAB6B8493B00C6378B630AFB0B35F8216133D78C6A9880B4",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47bf9"
+    },
+    {
+      "id": "th06-log-window-mode",
+      "original_length": 31,
+      "original_sha256": "680A35942C27AF0AC4EAB05497DCDF0E27C90D50C9C29AA1BBAD4C6D9AF67C64",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47bd5"
+    },
+    {
+      "id": "th06-log-color-composition",
+      "original_length": 33,
+      "original_sha256": "D411E9BB29232CF68080F73FF4C827919078DEE376207C7EB42E229AE5F52D4E",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47bb6"
+    },
+    {
+      "id": "th06-log-depth-test",
+      "original_length": 27,
+      "original_sha256": "8F0CB828132A95FB3506298134BE5A860421B6FF8FF573E80A810793C6D7B9D4",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47b71"
+    },
+    {
+      "id": "th06-log-gouraud-shading",
+      "original_length": 37,
+      "original_sha256": "32B415D7BF2E441F181E2BA2148E3AEB4124FB0939E8BF4C259017B24EE0A820",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47b4d"
+    },
+    {
+      "id": "th06-log-minimum-graphics",
+      "original_length": 41,
+      "original_sha256": "05F444FC54697EEE81187444C2AA778A24D5DBC45600D012B1C9BF33149DE723",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47b29"
+    },
+    {
+      "id": "th06-log-16bit-textures",
+      "original_length": 39,
+      "original_sha256": "1DE6DEACB1145EF316F57C45559B1E24E7992CC57AA80038A455E97E130EC1AF",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47ad0"
+    },
+    {
+      "id": "th06-log-fog",
+      "original_length": 27,
+      "original_sha256": "CB0B1CF5D75975B6FB67997BC02306039896C78D78CCA621AB4DADAF26AA8285",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47aac"
+    },
+    {
+      "id": "th06-log-vertex",
+      "original_length": 33,
+      "original_sha256": "AFE1B03AFA02A990F311DCCBC99DEBD5AC41C392DDC83CD082A77B3BF46AA453",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47a88"
+    },
+    {
+      "id": "th07-log-reinit-abnormal-config",
+      "original_length": 51,
+      "original_sha256": "D740E050A5642535D2800328B5C0988D82D1C0979913EB1D012D91E3B8969047",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x47a37"
+    },
+    {
+      "id": "th06-log-reinit-missing-config",
+      "original_length": 51,
+      "original_sha256": "68B50FDDA1358ADDF96A536DB4D977A2B08FF4530C8A8BDFFCA153F060197CD5",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x477ec"
+    },
+    {
+      "id": "th08-stats-total-all-characters",
+      "original_length": 17,
+      "original_sha256": "5B223674C53732B1ABDF58829332909720E59A91137A8D064DF56562C7595030",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-yuyuko",
+      "original_length": 17,
+      "original_sha256": "0E20D35E6510ED75B6A938594B94EBBFAFB3613874D0FE6066FD92060A42B8C4",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-youmu",
+      "original_length": 17,
+      "original_sha256": "3D67A591BB325B84E35CC22566623C7C6BB07BBBC6ED4D9A20F549F03A921FE7",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-remilia",
+      "original_length": 17,
+      "original_sha256": "DD62652B55E629EB9B15E0F49B7F53613C8A3CB8AAE4CC76FB917CA55DB00259",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-sakuya",
+      "original_length": 17,
+      "original_sha256": "BC7A081CE67B683810F404396A7A3E33875D04C68C4110CE2976F0CC79A57672",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-alice",
+      "original_length": 17,
+      "original_sha256": "0257E1088EDFC16F435FA334038C72664DEA7621632BD58615DEBC0776214C07",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-marisa",
+      "original_length": 17,
+      "original_sha256": "5B7EDA5C24D6349B0CE5E58B8C18B0719B1BE6DCE962F12D6EF2601DA2AFB24C",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-yukari",
+      "original_length": 17,
+      "original_sha256": "AA87BC0859063648107A4816E406E46835071B1DB7409A1A9D375952DE275BA1",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-reimu",
+      "original_length": 17,
+      "original_sha256": "CA553C95E1AD7800AD297F4FC5F19A4C220AE66ED1406ADBC03F29267C06D672",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-youmu-yuyuko",
+      "original_length": 17,
+      "original_sha256": "DDF623C7690B2E623BDBC97F15A4FF20EC50E9969854E78E60E3B6837F077744",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-sakuya-remilia",
+      "original_length": 17,
+      "original_sha256": "175E4E95014C6BAC2BA636021EF431C45095A5DBB31A3223952EA7F1B255CABC",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-marisa-alice",
+      "original_length": 17,
+      "original_sha256": "4018E53875A65A49FA8755EC957D046CFD7C2F065DD78F5806EC6183A6AE6796",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-stats-reimu-yukari",
+      "original_length": 17,
+      "original_sha256": "6F4C8C01D7FA2A84307F59082E813038B3206A41C0D19DF27F918F1DAAF3EAF9",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0",
+      "direct_center_call": "0x56304"
+    },
+    {
+      "id": "th08-spell-result-character-select",
+      "original_length": 30,
+      "original_sha256": "CEA1A35DD8217300A8FBC3C737D5697F3099C0164948FD21BDAD55B75C8417E3",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x5610e"
+    },
+    {
+      "id": "th08-stats-practice",
+      "original_length": 41,
+      "original_sha256": "6E88839152CE05D3AA533E057DB500E49C6935D4355EB78EF575655484C3E017",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57c4c"
+    },
+    {
+      "id": "th08-stats-continue",
+      "original_length": 41,
+      "original_sha256": "B261616E1B87C858F8FD55F77B19F4600A6C12D91C6C087E894B693EC331924E",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57be5"
+    },
+    {
+      "id": "th08-stats-clear-count",
+      "original_length": 41,
+      "original_sha256": "026003058FC897F9A965AEA31C1E785169CCA9D597A341737732E82705F7AA7C",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57b7e"
+    },
+    {
+      "id": "th08-stats-play-count",
+      "original_length": 59,
+      "original_sha256": "A07C893044802CA13D62D94D50E922394C563DFCC2A5C75A187DEC8A66ECB478",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57a05"
+    },
+    {
+      "id": "th08-stats-total-playtime",
+      "original_length": 28,
+      "original_sha256": "16F6D5A83F98326DD241459528414A2D3E7CC152B5A8C1F43C446B3120E01230",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x579c2"
+    },
+    {
+      "id": "th08-stats-time-since-startup",
+      "original_length": 28,
+      "original_sha256": "2CA4045BF51FDF4FF6B1F4953CF2A822763BD680D5E0FDF621F0AF72E6B6B2CB",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57954"
+    },
+    {
+      "id": "th06-log-directsound-init",
+      "original_length": 39,
+      "original_sha256": "C964FAE6BA78E72B2D0FC2FC3DDA5C6E7B0BE3D06F872AD998BAFDC6BDBD2700",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x5c45f"
+    },
+    {
+      "id": "th06-log-sound-file-read-error",
+      "original_length": 55,
+      "original_sha256": "71E7F761EBF1A3213CE0E2A479229A471A520BC9D2F9AEA9D2AAAEFC64FC36C6",
+      "maximum": 1023,
+      "route": 2,
+      "call_rva": "0x5d48f"
+    },
+    {
+      "id": "th06-log-texture-read-error",
+      "original_length": 67,
+      "original_sha256": "258250B638AE27B5B26E848C96AD99978592D41C5E99CC2AA321A8DEEBAE25A3",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x65b5c"
+    },
+    {
+      "id": "th06-log-unable-to-read-file",
+      "original_length": 25,
+      "original_sha256": "056BE9BFE8BE3E58214176EEC85E089BDB3BF159E2DCB22F42C50E1F20823ACE",
+      "maximum": 511,
+      "route": 4,
+      "call_rva": "0x66819"
+    },
+    {
+      "id": "th08-spell-practice-last-word",
+      "original_length": 21,
+      "original_sha256": "6337E9202414E1951587462F59EAF1A16D0D89F005613730CF330938C4E48A2A",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-practice-extra-mode",
+      "original_length": 19,
+      "original_sha256": "B02D89971B2C9721EF36945E02E367B920E365D5B2BDCE790B4551734010DF78",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-practice-lunatic-mode",
+      "original_length": 21,
+      "original_sha256": "F5A359CB28FF8C1AE926BB9A654B844F2B88EE8EE4F48F84AEE70415073DD0A9",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-practice-hard-mode",
+      "original_length": 19,
+      "original_sha256": "4EA27CDFCD8A752BB2F2FD362C5F9BF2596DDFAB8E8E81946F568701AC01AF4B",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-practice-normal-mode",
+      "original_length": 19,
+      "original_sha256": "469575E7A4E0EDFBF4D65F40C7CB45C449471E8EE11567BB4517D9CA6826D6D1",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-practice-easy-mode",
+      "original_length": 17,
+      "original_sha256": "92254DCB0C38499103CC667D4AE82D8E37A4666F4EA634A3DDDC738415F77EF3",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "th08-spell-condition-line-1-222",
+      "original_length": 53,
+      "original_sha256": "DAA0ADD94A839AA53C3AB56CC6136049773139B5BECDDCFFCFE84B78EC705D2D",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-221",
+      "original_length": 49,
+      "original_sha256": "ECE2395D89CE7CA4392991B6B2355583C2FAF8E15AD960131BDBABA17F844BDA",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-221",
+      "original_length": 49,
+      "original_sha256": "847BDE8E1E19A843AB9328A3026BD396486685EA921F40980382D043788838BA",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-220",
+      "original_length": 67,
+      "original_sha256": "361B14DC92F7A1BA831181243CA339B1CEB99DA8427870C9124CEED0A97500EB",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-219",
+      "original_length": 59,
+      "original_sha256": "2CE297A6D2B7BBB70757BD4C216589A0C42CFDBF5DA613EDB681272754EE90F6",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-218",
+      "original_length": 15,
+      "original_sha256": "53144CF64AEC2E18581D36F8B6E8B4998103C8733A372FD5001B0BEC49393E87",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-218",
+      "original_length": 57,
+      "original_sha256": "8895696AA62CA431D840E67EB90B9D9455E5B2C38B259B216C27071D21F72DA5",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-217",
+      "original_length": 66,
+      "original_sha256": "B111721788AE35D14EA171EDD892BE757E90E5B0944629E4F90451ADFE950546",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-216",
+      "original_length": 35,
+      "original_sha256": "1A50F59E5C4014E715877EBAE6D86FFBEA35BDD016D5BA3E7D83965C00008915",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-216",
+      "original_length": 65,
+      "original_sha256": "7D9454D4D98115C8C602FB4FF1722C0B2DE73E7E83DF47CB872928B5CC9C77E7",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-215",
+      "original_length": 39,
+      "original_sha256": "9AEF0C2E61094190743BC3D3D8FDBE261E9588C555317F98E89B3DA783A33932",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-215",
+      "original_length": 55,
+      "original_sha256": "BF6F9FE2ACFD7047176193018C71B20A21048CC785B15DD272732FB29B45C291",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-214",
+      "original_length": 53,
+      "original_sha256": "401FCB8BE3477808ED7CD359B19B3F94675D6FDABDDB09223213ADD65F94C8B2",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-213-214-222",
+      "original_length": 33,
+      "original_sha256": "6C567C78A561686ADC4CE7321E90D931F62D2F6F6C35BA23127ABC0C05068638",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-213",
+      "original_length": 48,
+      "original_sha256": "B7033B07067B9A42F4C18D82D9A1558A5AE6ED84E3D75CF645844105886978D8",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-212",
+      "original_length": 44,
+      "original_sha256": "1E9F72C4AD492D19F6AC1FE0FA02BC3DBA99013B0E39A0223F8F672AF6AB1C91",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-212",
+      "original_length": 35,
+      "original_sha256": "90BBB44A6E7F42D81CC7A5B92499A77C514257830917CD3C0CE65BF439510065",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-211",
+      "original_length": 67,
+      "original_sha256": "A9128F5E96B5DD30CEDF01C8557865DE9E0C2F0602240732C93E6B875A60D861",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-210",
+      "original_length": 34,
+      "original_sha256": "7052D61306D4D4C15CEE6C06AF4B9ECAFB7F020113DE3585610956B678C4A461",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-209",
+      "original_length": 57,
+      "original_sha256": "810328B93B31BB2403B9FB67BD32267090869708A939D8627DC853C7CCA81BB9",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-208-211-217-220",
+      "original_length": 29,
+      "original_sha256": "FA12DB3AC1EA7F122515FC2E3F0DA9D65ADEB0C2C96BB979F9D3D236A857A34B",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-208",
+      "original_length": 67,
+      "original_sha256": "3B3E1191B0A93BF3F863F395E7FEC191D2739337132D3B700ABF8207D16DA42B",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-1-207",
+      "original_length": 57,
+      "original_sha256": "B44AD5993D496FA2C164CD4359246AC03CABFB6E6C862A48ED8F357CB0B92088",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-206-207-209",
+      "original_length": 27,
+      "original_sha256": "81E0BBC86727F53870AE21994BBF99EBE3AAFF1CCCA41D6E717457C464069F8F",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-206",
+      "original_length": 57,
+      "original_sha256": "4AD4CFB2704FD7EF6B0C1C54C55AE1D1DA5DC7B56F57BFE44AEE84451E308734",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th08-spell-condition-line-2-205",
+      "original_length": 27,
+      "original_sha256": "D23820C9BC6E37AC89F03ED12E6924D01BEF59C70EBF8DF3BD6CB0FF4A0703DA",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6e00d"
+    },
+    {
+      "id": "th08-spell-condition-line-1-205",
+      "original_length": 63,
+      "original_sha256": "64E8A77DD9F1C9599636486BC967FA9B1A36CCBC9A53054CD6EC8DD56E14AB2F",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6de42"
+    },
+    {
+      "id": "th07-menu-quit",
+      "original_length": 21,
+      "original_sha256": "CF35AA9880106A03A5AE36239152FA1C2EAFAB343F05E6D2B3E727C28E1B37EC",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-option",
+      "original_length": 17,
+      "original_sha256": "ACADDDCA971E44EB101AE66124715144F8E5E0C11D11E6D058E5A75856D6E36F",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-music-room",
+      "original_length": 15,
+      "original_sha256": "D1EFF75055EB59AFD5B7043E2AB4138F88F366FF5CE3719A9C77EF41195502EC",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-result",
+      "original_length": 47,
+      "original_sha256": "CF63FAB329C498D5601DCD952376A15E83B2187CD1AF0C1122B97EE53A23FBE1",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-replay",
+      "original_length": 23,
+      "original_sha256": "36EA6903350DABF4753591EA10EFD95DA36D01F15A66B8C09A5D5A338A73B542",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-practice-start",
+      "original_length": 35,
+      "original_sha256": "DBF45895BA34E42719270A2EB7EC881184AA6DF7551328B8AFF2F797488843B2",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th08-menu-spell-practice",
+      "original_length": 33,
+      "original_sha256": "CBCB41E7B3329B7F920A248C8F2FB829B98075AF818DDEF3202BD7274F1EA58B",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-extra-start",
+      "original_length": 31,
+      "original_sha256": "573202ABAD8511199B1AE000B21BC3BE3CB032887A38A20CB5D241832CF73CC7",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-menu-start",
+      "original_length": 19,
+      "original_sha256": "D3E38B4FE65D1178FD4CD3D9655D3377B7665C591A07D39DC205647A7ADFAAFA",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x67911"
+    },
+    {
+      "id": "th07-option-quit",
+      "original_length": 21,
+      "original_sha256": "1DF404C26EEF4B0CF0DE8F4986C79032129CAEA7BDAC6C98CF9621DFB6D62184",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-key-config",
+      "original_length": 35,
+      "original_sha256": "74E686EDC2BBCCF08DC2EC1C37F56DCCCEB8D2B2A17E931DE96F0BAF3A548DE8",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-reset",
+      "original_length": 21,
+      "original_sha256": "EA1657AEC1B98E0397496562277112C32C6FA8B50B11A09A97E33BEDF49011AB",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-slow-mode",
+      "original_length": 63,
+      "original_sha256": "4329D5696448DED34AEFD8C8C3EECFDBD4F3BE6B3084233C2E00465A1D2E6A9D",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-window-mode",
+      "original_length": 39,
+      "original_sha256": "9028D43021256462BC7A743010CF666DBC804E9C796A7D1347EB209A364E99E4",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th08-option-se-volume",
+      "original_length": 25,
+      "original_sha256": "50D5E03BB2A5D40E1E7AD461B309EF6A8E88E2D9FB46CFF40A8F908D6618BBEC",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th08-option-bgm-volume",
+      "original_length": 25,
+      "original_sha256": "CF75D5B96B5456966D69210FE9078CF0A38619ABA2BF54DB29B4D769BABA691F",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-bgm",
+      "original_length": 51,
+      "original_sha256": "BE841EB398B41E1E2880BDE1477EC97739787FE475F05C8C19EAD27C069008DF",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-graphic",
+      "original_length": 63,
+      "original_sha256": "B2581F2FE59E792F494EA58D78A8B05542D7C23F6AC9C61DD0FB5384C90F0260",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-option-player",
+      "original_length": 49,
+      "original_sha256": "7FD43762E90020C46832BC70E3D5C23DF525FBFEEBD38363A89356EA97BC01B3",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x684d0"
+    },
+    {
+      "id": "th07-key-quit",
+      "original_length": 19,
+      "original_sha256": "244056FD555A0D490399F6D56517DCB9A5EBD7D3E501B6FA3988D986F283D4C5",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-reset",
+      "original_length": 19,
+      "original_sha256": "3B592587669E5CB5AC6770F5BF53148C83D8809DA1800BC2D7E3A6041B53A4C5",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-shotslow",
+      "original_length": 49,
+      "original_sha256": "521BA87532E078497BB5E34E863E5BD50D794133E8B5FDB5D34B54E843CAFDE1",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-right",
+      "original_length": 25,
+      "original_sha256": "86F710FEF8D345543882615874A61D0067A09E4A314811D0AC6035CAE27F9170",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-left",
+      "original_length": 25,
+      "original_sha256": "4ADFA11D32AA072E36368A25C009EAE30ECAA02AFC9F3D0EAC8F2F9360DF864B",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-down",
+      "original_length": 25,
+      "original_sha256": "FF093192ACCC0120A9A930627AE1C8E63F7A5F49D269A040EA21F88A3B48D0AB",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-up",
+      "original_length": 25,
+      "original_sha256": "FA30728482D4B009966D20F938A78473B33EC487A415531C06B64197C138FDF8",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-pause",
+      "original_length": 25,
+      "original_sha256": "82F76537B84527B3859C399BF0DD1F43FA41AC2D5A7E1E83AD40B7636BA19671",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-skip",
+      "original_length": 37,
+      "original_sha256": "83A631C343550A370AD34EC29607C76ABD51EC2D126EE823825D904846AB4E01",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-slow",
+      "original_length": 27,
+      "original_sha256": "80533FD2D378DF7BEC472CF00A12323DECEFBD65B3C5823469D97D276E062035",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-bomb",
+      "original_length": 35,
+      "original_sha256": "D257A3CD6344DCA0D374504923221B19E811970F84C0E05F5DC6D0D136B6F2AB",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th07-key-shot",
+      "original_length": 33,
+      "original_sha256": "EB209B7FFCE2621042FA6130E4CC254396901731F5687887467335F915ECA2EC",
+      "maximum": 79,
+      "route": 1,
+      "call_rva": "0x698df"
+    },
+    {
+      "id": "th08-spell-practice-comment",
+      "original_length": 13,
+      "original_sha256": "975E8ED6BD9D4103C5F6AA2AD9AF53BFDB11DC9D01B83AD55894C8EBF774D21F",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6dd03"
+    },
+    {
+      "id": "th08-spell-practice-highscore-title",
+      "original_length": 40,
+      "original_sha256": "8713991CD1008A274AFE5F66D0FD8AF3FAEAEB6ADB59FDE9D6B026FFFB997A51",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6d9bd"
+    },
+    {
+      "id": "th08-spell-practice-owner-difficulty-line",
+      "original_length": 20,
+      "original_sha256": "42D54F31DE4A9597ADA4488331EDC133436F1105F69D3F12983CF796642ACB6A",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x6d97e"
+    },
+    {
+      "id": "th08-spell-practice-last-spell",
+      "original_length": 5,
+      "original_sha256": "07D0DE61CFE95BC838051C655E9FB61EE5D315B5E15F8C49824B2705ECE3F555",
+      "maximum": 131,
+      "route": 3,
+      "call_rva": "0x0"
+    },
+    {
+      "id": "stats-character-format-context",
+      "original_length": 27,
+      "original_sha256": "50C5844062D606160B130D67732E4972254E8FD182AB11FCCD39F69BA52E1F8A",
+      "maximum": 131,
+      "route": 0,
+      "call_rva": "0x57aa5"
+    }
+  ],
+  "window_title": {
+    "id": "window-title",
+    "original_length": 45,
+    "original_sha256": "DB6E33F316D64FBE1BFC0F9E994B8CBF94C571B0AE4F1ED9B2CA39DDF4AA5B0C",
+    "maximum": 512
+  }
+}

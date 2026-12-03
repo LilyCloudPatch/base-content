@@ -1,0 +1,112 @@
+{
+  "schema": "lilypatch.package-source.v1",
+  "content_version": "0.1.0",
+  "game_id": "th07",
+  "minimum_launcher_version": "0.1.0",
+  "package_id": "thpatch-skipgame",
+  "package_version": "0.1.0",
+  "target_id": "th07_100b",
+  "executable": {
+    "file_name": "th07.exe",
+    "architecture": 32,
+    "sha256": "35467eaf8dc7fc85f024f16fb2037255f151cefda33cf4867bc9122aaa2e80ca"
+  },
+  "payload_kind": "resources",
+  "resources": [
+    {
+      "resource_path": "data/ecldata1.ecl",
+      "file": "source/ecldata1.ecl",
+      "sha256": "a91fe93e6b98382f031045360ba480901c39964871c7280613a917e4f9ed77a7",
+      "byte_length": 35496,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "c443e28b86cb20eeb7613d786c7ff667c2bd39726bf7ffbb38a3c0e354db1b40",
+        "byte_length": 44920
+      }
+    },
+    {
+      "resource_path": "data/ecldata2.ecl",
+      "file": "source/ecldata2.ecl",
+      "sha256": "565a32fbe0fc668abe49281b878a7f3f6827197e5b2b446fffb680eb25dd8239",
+      "byte_length": 56888,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "69e69afbae924d59e409acd6cb9604244d159a7f6af65892aa49cb0c7dd35119",
+        "byte_length": 67384
+      }
+    },
+    {
+      "resource_path": "data/ecldata3.ecl",
+      "file": "source/ecldata3.ecl",
+      "sha256": "6c84bb349b85850c25fc329bb889ff0b4490d6132817d2de6074abf54a892add",
+      "byte_length": 44052,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "d6dd7f616db1313f2a9eafcf7b5846775ef943e148f3a15da2ff07b134b4babe",
+        "byte_length": 53356
+      }
+    },
+    {
+      "resource_path": "data/ecldata4.ecl",
+      "file": "source/ecldata4.ecl",
+      "sha256": "038155d3bd572b5075050cda477402710b569aacd85fa9cb5b0cd0fe8d465eab",
+      "byte_length": 109240,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "c7ad6b6eefb4e3597991faf60c99b3354ef91156fcaab4e725baa6152cb679c7",
+        "byte_length": 131804
+      }
+    },
+    {
+      "resource_path": "data/ecldata5.ecl",
+      "file": "source/ecldata5.ecl",
+      "sha256": "8a614fbb90d196578ad72ac7baffb98e7275a0bb7f926c70bdd2fa711ba89247",
+      "byte_length": 44916,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "4abdf06440ef145471dd5390fa29edf50f80e41b708db5ee43e5672db582188a",
+        "byte_length": 48312
+      }
+    },
+    {
+      "resource_path": "data/ecldata6.ecl",
+      "file": "source/ecldata6.ecl",
+      "sha256": "7014e03ac798720c07d986f167dfdf57b3b3e7569365938db9c709581f0ebfd3",
+      "byte_length": 57660,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "b5fc1512351d8e357ab4e5784b4d54e42cfa782f70ca78c3f36b81c30b3b9288",
+        "byte_length": 59232
+      }
+    },
+    {
+      "resource_path": "data/ecldata7.ecl",
+      "file": "source/ecldata7.ecl",
+      "sha256": "2785f2ace0439bdfabaaaf54eb998f550410bee6f33cc78dcecefc77f711d2f8",
+      "byte_length": 57128,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "a55cec0d1216edd0132ccd493b355a03531aab14520889a4887c77489f546747",
+        "byte_length": 66152
+      }
+    },
+    {
+      "resource_path": "data/ecldata8.ecl",
+      "file": "source/ecldata8.ecl",
+      "sha256": "eb863acbeaed80774556c2ae00e1ea714ff16cb7dce3cb03f11c493222bab19e",
+      "byte_length": 70468,
+      "source_encoding": "th07-ecl-v1",
+      "guard": {
+        "sha256": "ad5e15ee4f268e9d47d1763d3cceb11fe4022d848946b6fa1c6a4fc33ec16a0b",
+        "byte_length": 82372
+      }
+    }
+  ],
+  "dependencies": [],
+  "conflicts": [],
+  "evidence": {
+    "file": "import-lock.json",
+    "byte_length": 4511,
+    "sha256": "dbb643df6cd6cd44de1ba57563269d5bcdff85af661044d84b9ed31a61fe7763"
+  }
+}

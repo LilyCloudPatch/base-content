@@ -1,0 +1,49 @@
+{
+  "schema": "lilypatch.th09.network-text.v1",
+  "target_id": "th09_150a",
+  "executable_sha256": "10350095BCF95EDB59E03BEE9849A2DC8A7714B4927AD5909C569C550FCE6822",
+  "source": "LilyPatch",
+  "license": "CC-BY-SA-4.0",
+  "derivation": "Translate Japanese network state labels only; keep the original literal, immediate PUSH operand and centered-formatter CALL as compiled identities. No network actions or state changes.",
+  "entries": [
+    {
+      "key": "th09-network-interrupted",
+      "asset": "lilypatch/th09/hardcoded/th09-network-interrupted.json",
+      "rva": 592520,
+      "original_hex": "976489f682a982e782cc92ca904d82aa937290e282a682c482a282dc82b7",
+      "original_length": 30,
+      "original_sha256": "C58B34D560DBB0B807B48550B8B033A66C888A0D11941EF5C3002841DAC07F0E",
+      "table_rva": 0,
+      "literal_operand_rva": 200719,
+      "outer_return": 200752,
+      "route": 5,
+      "translated_utf8_sha256": "87A7B71B5293E22B55E5210D8431471C05B7DCAB658062254012BD21B9282C39"
+    },
+    {
+      "key": "th09-network-wait",
+      "asset": "lilypatch/th09/hardcoded/th09-network-wait.json",
+      "rva": 592552,
+      "original_hex": "976489f682cc90da91b182f091d282c182c482a282dc82b7",
+      "original_length": 24,
+      "original_sha256": "1822F99971254EA0F3F96E67DF664F36751C250D7420AF34C8B2EFA524E62773",
+      "table_rva": 0,
+      "literal_operand_rva": 199681,
+      "outer_return": 199699,
+      "route": 5,
+      "translated_utf8_sha256": "43F9D764AAD8963E2559817910B9C74062E6F1904423197483DD6EADD3E5BFA6"
+    },
+    {
+      "key": "th09-network-search",
+      "asset": "lilypatch/th09/hardcoded/th09-network-search.json",
+      "rva": 592580,
+      "original_hex": "90da91b189c2945c82c8976489f682f0925482b582c482a282dc82b7",
+      "original_length": 28,
+      "original_sha256": "A0F8FE0EE2783C910D2796CBA1C1FA97F894C072647DE3C592907FCBA60476C8",
+      "table_rva": 0,
+      "literal_operand_rva": 199451,
+      "outer_return": 199497,
+      "route": 5,
+      "translated_utf8_sha256": "DB37ABDAF956C7E6AE3FDF76F268A83752DA078B753D1FE3AEA6C09057A9549E"
+    }
+  ]
+}

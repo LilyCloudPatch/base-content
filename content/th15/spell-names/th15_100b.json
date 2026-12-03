@@ -1,0 +1,317 @@
+{
+  "schema": "lilypatch.th15.spell-names.v1",
+  "target_id": "th15_100b",
+  "resource_path": "lilypatch/spell-names/th15_100b/ecl-spell-cards.txt",
+  "source_sha256": "73D61745C7667E298EE715772D71A9C64EBAEBD0A5B79CE2FB1A88C3D6388753",
+  "game_archive_sha256": "F3802E71DB30F99B86D61B6E98B8325716C5CBAE892547C563DDED7837862AE7",
+  "archives": [
+    {
+      "resource_path": "data/st01bs.ecl",
+      "bytes": 17680,
+      "sha256": "A153CD61FE3477771A80742C69E942797C307DB5ECB0BAD7C369D2E1F4CCBF80",
+      "slots": 4
+    },
+    {
+      "resource_path": "data/st01mbs2.ecl",
+      "bytes": 9680,
+      "sha256": "CBEF80C6E4BA4A500C73D21413C371C1A16185AAC97F059DB31BCA2462F0913C",
+      "slots": 1
+    },
+    {
+      "resource_path": "data/st02bs.ecl",
+      "bytes": 25636,
+      "sha256": "A2E03BAEF8A29E8D77C5F49D0D49333812A5D5B32E93699C2BE2ED65BC0F8C23",
+      "slots": 5
+    },
+    {
+      "resource_path": "data/st03bs.ecl",
+      "bytes": 39144,
+      "sha256": "AD835C65B2278EC74217492C41A11D7F5C1D5F18462B962BCD5AF4332DEEC0F3",
+      "slots": 9
+    },
+    {
+      "resource_path": "data/st03mbs.ecl",
+      "bytes": 10808,
+      "sha256": "D162760097FBE7738967D5118EB9CA29C1C91921D104F7EEB993058E11CD1B48",
+      "slots": 2
+    },
+    {
+      "resource_path": "data/st04bs.ecl",
+      "bytes": 43380,
+      "sha256": "8BF49680644B71EF54801EEAA9189958543A84AECF7AED1CBDC86884015CB83C",
+      "slots": 9
+    },
+    {
+      "resource_path": "data/st05bs.ecl",
+      "bytes": 43900,
+      "sha256": "860F7742A9F5AF237314AF437A99DF26DEC096ADA4615EBDE253A68F7B539B43",
+      "slots": 12
+    },
+    {
+      "resource_path": "data/st06bs.ecl",
+      "bytes": 55120,
+      "sha256": "81BF0F6F7F06A8059305F773468F3BC851B8D29CEFBCF9758104B80211DDE159",
+      "slots": 18
+    },
+    {
+      "resource_path": "data/st07bs.ecl",
+      "bytes": 75556,
+      "sha256": "8A3E06662DA05ECEB739EB8DC792968BA7FC17C5960AB1BC5407DB9EE737D5DD",
+      "slots": 10
+    },
+    {
+      "resource_path": "data/st07mbs.ecl",
+      "bytes": 14244,
+      "sha256": "259AE55C7CA703D82F93C946C5B3EB3FFBD9EE8FA7DEE2FA71CE8CB4BBE35C31",
+      "slots": 3
+    }
+  ],
+  "unmapped_names": [
+    {
+      "resource_path": "data/st01mbs.ecl",
+      "japanese": "氷符「アルティメットブリザード」"
+    }
+  ],
+  "entries": [
+    {
+      "japanese": "「アポロ捏造説」",
+      "chinese": "「阿波罗捏造说」"
+    },
+    {
+      "japanese": "「トリニタリアンラプソディ」",
+      "chinese": "「三位一体论狂想曲」"
+    },
+    {
+      "japanese": "「フェイクアポロ」",
+      "chinese": "「伪阿波罗」"
+    },
+    {
+      "japanese": "「人を殺める為の純粋な弾幕」",
+      "chinese": "「用于杀人的纯粹弹幕」"
+    },
+    {
+      "japanese": "「原始の神霊界」",
+      "chinese": "「原始的神灵界」"
+    },
+    {
+      "japanese": "「地上穢の純化」",
+      "chinese": "「地上秽的纯化」"
+    },
+    {
+      "japanese": "「掌の純光」",
+      "chinese": "「掌上的纯光」"
+    },
+    {
+      "japanese": "「最初で最後の無名の弾幕」",
+      "chinese": "「最初与最后的无名弹幕」"
+    },
+    {
+      "japanese": "「殺意の百合」",
+      "chinese": "「杀意的百合」"
+    },
+    {
+      "japanese": "「溢れ出る瑕穢」",
+      "chinese": "「溢出的瑕秽」"
+    },
+    {
+      "japanese": "「片翼の白鷺」",
+      "chinese": "「孤翼的白鹭」"
+    },
+    {
+      "japanese": "「現代の神霊界」",
+      "chinese": "「现代的神灵界」"
+    },
+    {
+      "japanese": "「純粋なる狂気」",
+      "chinese": "「纯粹的疯狂」"
+    },
+    {
+      "japanese": "「袋の鼠を追い詰める為の単純な弾幕」",
+      "chinese": "「用于逼死瓮中鼠的单纯弹幕」"
+    },
+    {
+      "japanese": "「震え凍える星」",
+      "chinese": "「战栗的寒冷之星」"
+    },
+    {
+      "japanese": "兎符「ストロベリーダンゴ」",
+      "chinese": "兔符「草莓团子」"
+    },
+    {
+      "japanese": "兎符「ダンゴインフリューエンス」",
+      "chinese": "兔符「团子影响力」"
+    },
+    {
+      "japanese": "兎符「ベリーベリーダンゴ」",
+      "chinese": "兔符「浆果浆果团子」"
+    },
+    {
+      "japanese": "凶弾「スピードストライク」",
+      "chinese": "凶弹「高速撞击」"
+    },
+    {
+      "japanese": "地獄「ストライプドアビス」",
+      "chinese": "地狱「条纹状的深渊」"
+    },
+    {
+      "japanese": "地球「地獄に降る雨」",
+      "chinese": "地球「落向地狱的雨」"
+    },
+    {
+      "japanese": "地球「邪穢在身」",
+      "chinese": "地球「邪秽在身」"
+    },
+    {
+      "japanese": "夢符「ドリームキャッチャー」",
+      "chinese": "梦符「捕梦网」"
+    },
+    {
+      "japanese": "夢符「刈安色の迷夢」",
+      "chinese": "梦符「刈安色的迷梦」"
+    },
+    {
+      "japanese": "夢符「刈安色の錯綜迷夢」",
+      "chinese": "梦符「刈安色的错综迷梦」"
+    },
+    {
+      "japanese": "夢符「夢我夢中」",
+      "chinese": "梦符「梦我梦中」"
+    },
+    {
+      "japanese": "夢符「愁永遠の夢」",
+      "chinese": "梦符「愁永远之梦」"
+    },
+    {
+      "japanese": "夢符「緋色の圧迫悪夢」",
+      "chinese": "梦符「绯红色的压迫噩梦」"
+    },
+    {
+      "japanese": "夢符「緋色の悪夢」",
+      "chinese": "梦符「绯红色的噩梦」"
+    },
+    {
+      "japanese": "夢符「蒼色のドリームキャッチャー」",
+      "chinese": "梦符「苍蓝色的捕梦网」"
+    },
+    {
+      "japanese": "夢符「藍色の愁三重夢」",
+      "chinese": "梦符「蔚蓝色的愁三重梦」"
+    },
+    {
+      "japanese": "夢符「藍色の愁夢」",
+      "chinese": "梦符「蔚蓝色的愁梦」"
+    },
+    {
+      "japanese": "弾符「イーグルシューティング」",
+      "chinese": "弹符「射鹰」"
+    },
+    {
+      "japanese": "弾符「鷹は撃ち抜いた」",
+      "chinese": "弹符「鹰已击中」"
+    },
+    {
+      "japanese": "月「アポロ反射鏡」",
+      "chinese": "月「阿波罗反射镜」"
+    },
+    {
+      "japanese": "月「ルナティックインパクト」",
+      "chinese": "月「月狂冲击」"
+    },
+    {
+      "japanese": "月符「紺色の狂夢」",
+      "chinese": "月符「绀色的狂梦」"
+    },
+    {
+      "japanese": "月見「セプテンバーフルムーン」",
+      "chinese": "赏月「九月的满月」"
+    },
+    {
+      "japanese": "月見酒「ルナティックセプテンバー」",
+      "chinese": "赏月酒「月狂的九月」"
+    },
+    {
+      "japanese": "獄炎「かすりの獄意」",
+      "chinese": "狱炎「擦弹的狱意」"
+    },
+    {
+      "japanese": "獄炎「グレイズインフェルノ」",
+      "chinese": "狱炎「擦弹地狱火」"
+    },
+    {
+      "japanese": "獄符「スターアンドストライプ」",
+      "chinese": "狱符「星与条纹」"
+    },
+    {
+      "japanese": "獄符「フラッシュアンドストライプ」",
+      "chinese": "狱符「闪光与条纹」"
+    },
+    {
+      "japanese": "獄符「ヘルエクリプス」",
+      "chinese": "狱符「地狱月食」"
+    },
+    {
+      "japanese": "獄符「地獄の蝕」",
+      "chinese": "狱符「地狱之蚀」"
+    },
+    {
+      "japanese": "玉符「烏合の二重呪」",
+      "chinese": "玉符「乌合的二重咒」"
+    },
+    {
+      "japanese": "玉符「烏合の呪」",
+      "chinese": "玉符「乌合之咒」"
+    },
+    {
+      "japanese": "玉符「烏合の逆呪」",
+      "chinese": "玉符「乌合的逆咒」"
+    },
+    {
+      "japanese": "玉符「神々の光り輝く弾冠」",
+      "chinese": "玉符「众神的光辉弹冠」"
+    },
+    {
+      "japanese": "玉符「神々の弾冠」",
+      "chinese": "玉符「众神的弹冠」"
+    },
+    {
+      "japanese": "玉符「穢身探知型機雷　改」",
+      "chinese": "玉符「秽身探知型水雷　改」"
+    },
+    {
+      "japanese": "玉符「穢身探知型機雷」",
+      "chinese": "玉符「秽身探知型水雷」"
+    },
+    {
+      "japanese": "異界「地獄のノンイデアル弾幕」",
+      "chinese": "异界「地狱的非理想弹幕」"
+    },
+    {
+      "japanese": "異界「逢魔ガ刻」",
+      "chinese": "异界「逢魔之刻」"
+    },
+    {
+      "japanese": "純符「ピュアリーバレットヘル」",
+      "chinese": "纯符「单纯的子弹地狱」"
+    },
+    {
+      "japanese": "純符「純粋な弾幕地獄」",
+      "chinese": "纯符「纯粹的弹幕地狱」"
+    },
+    {
+      "japanese": "胡蝶「バタフライサプランテーション」",
+      "chinese": "蝴蝶「取而代之的蝴蝶」"
+    },
+    {
+      "japanese": "超特急「ドリームエクスプレス」",
+      "chinese": "超特急「梦幻快车」"
+    },
+    {
+      "japanese": "這夢「クリーピングバレット」",
+      "chinese": "爬梦「爬行的子弹」"
+    },
+    {
+      "japanese": "銃符「ルナティックガン」",
+      "chinese": "铳符「月狂之枪」"
+    }
+  ]
+}

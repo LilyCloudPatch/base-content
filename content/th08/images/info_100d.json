@@ -1,0 +1,39 @@
+{
+  "schema": "lilypatch.th08.info-jpeg.v1",
+  "game_id": "th08",
+  "target_id": "th08_100d",
+  "provenance": "Approved thpatch 93-file snapshot; original JPEGs from exact read-only TH08 DAT, build/staff-info/original.",
+  "resolver_call": "0x4667FD",
+  "resolver_return": "0x466802",
+  "decode_call": "0x4668B4",
+  "decode": "0x47AAF3",
+  "resources": [
+    {
+      "path": "data/title/info00.jpg",
+      "source": "info00.jpg",
+      "source_sha256": "D25C44A6218AC8497978826DFD5F34EF90AE9588AE836CC8E7B26CE2869AE76E",
+      "original_length": 172227,
+      "original_sha256": "45606291AB5032736A74D456E2DDA08690F776DA0339A2FC001C45C5B3695CA0",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "data/title/info01.jpg",
+      "source": "info01.jpg",
+      "source_sha256": "3D2535DE49F7B056D20BF444977D7ADED845066CCD8E1D0727F9C65DBC888601",
+      "original_length": 169375,
+      "original_sha256": "C5E53E4FE0FDF25846D3D9439230E37A0490B375ADE067CDDF11186F4B951F24",
+      "width": 640,
+      "height": 480
+    },
+    {
+      "path": "data/title/info02.jpg",
+      "source": "info02.jpg",
+      "source_sha256": "001A1A6612C0225A8503BFDBA2C064EC69EA23ED057791F10379BA8E94EC1177",
+      "original_length": 172296,
+      "original_sha256": "09100E7599435EBD5B73C261005ECEE1AAD7B08EEF31CC6393075A6C549DD8E1",
+      "width": 640,
+      "height": 480
+    }
+  ]
+}

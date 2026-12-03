@@ -1,0 +1,57 @@
+{
+  "schema": "lilypatch.th14.direct-image-guards.v1",
+  "target_id": "th14_100b",
+  "game_archive_file": "th14.dat",
+  "game_archive_sha256": "57D84A5CBE82460931CCA26F090A0FDE7AEF180889CE5BFE8315851FC97B0233",
+  "direct_resources": [
+    {
+      "resource_path": "data/help_01.png",
+      "original_sha256": "559649CCFA36D4A4C79F23530CE228F5CBD3FDBE37A8AC8EB08191A090D794FB",
+      "original_bytes": 113871,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_02.png",
+      "original_sha256": "0F6937BB6C3C6AA5BB3AFFC34135AAAB31DC17B5C06382F49D8FDEF0CE3700F0",
+      "original_bytes": 299457,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_03.png",
+      "original_sha256": "8FA9579DDCB17D99C46AF9A623315ACCCC5EEC909A1FEE773619DF3D1C76E4C1",
+      "original_bytes": 184961,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_04.png",
+      "original_sha256": "22B376CE572940997708EC10888260D467BC23B1F7296ACE8358C0FD1B1248BD",
+      "original_bytes": 170339,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_05.png",
+      "original_sha256": "C3314B85C7647E08864B3E85592D8C4399FEC8FD1F3AFCFFBC554EEE3BBEAC4E",
+      "original_bytes": 187528,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_06.png",
+      "original_sha256": "6EA8553DBDDDFE6ECCAAA0B001E1E364794547BCBB8E4682B299D7D42E611482",
+      "original_bytes": 286075,
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "resource_path": "data/help_07.png",
+      "original_sha256": "B29B302992BD8BD21A60415CC1CF552CAAFD73E09ED6634B59C78A8DD78D5F53",
+      "original_bytes": 384882,
+      "width": 1024,
+      "height": 1024
+    }
+  ]
+}

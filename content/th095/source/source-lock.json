@@ -1,0 +1,958 @@
+{
+  "schema": "lilypatch.th095.source.v1",
+  "source": "Local thpatch lang_zh-hans mirror, as identified by patch.js",
+  "source_identity_status": "local_snapshot_locked; indexed CRCs checked locally; remote bytes not independently verified",
+  "patch_id": "lang_zh-hans",
+  "patch_title": "Simplified Chinese language pack",
+  "server": "https://srv.thpatch.net/lang_zh-hans/",
+  "license": "CC-BY-SA-4.0",
+  "authorization": "Existing cross-game thpatch authorization reaffirmed 2026-10-31.",
+  "patch_manifest": {
+    "path": "upstream/lang_zh-hans/patch.js",
+    "byte_length": 280,
+    "sha256": "ABDB2515F3C4ADB8B730097E41228BCF05A2BAFAE82CFC9C1D61CEA34E367C93"
+  },
+  "file_index": {
+    "path": "upstream/lang_zh-hans/files.js",
+    "byte_length": 22123,
+    "sha256": "84D3334B5D4590F7F040D8C65B8A61AEE43F52292820EB7B93CEB927E1FB33F8",
+    "th095_entries": 64,
+    "th095_files": 64
+  },
+  "remote_verification": false,
+  "verification_note": "Local lengths, SHA-256, JSON syntax, PNG structure and indexed CRCs are checked. The local index has not been independently authenticated against the remote server.",
+  "files": [
+    {
+      "path": "data/ascii/ascii.png",
+      "owned_path": "images/data/ascii/ascii.png",
+      "kind": "png",
+      "byte_length": 3979,
+      "sha256": "E3DC88E508DC91B6CF0CD62C6CB04B3881806109648A674B498F58CB314A9397",
+      "upstream_crc32": 1040903057,
+      "image": {
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/ascii/pause.png",
+      "owned_path": "images/data/ascii/pause.png",
+      "kind": "png",
+      "byte_length": 59257,
+      "sha256": "61180F38986EEF344BDD380635A1160F633D30FDBBCE3FE119F96B323A1C1F66",
+      "upstream_crc32": 1396929789,
+      "image": {
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/front/frontdisp.png",
+      "owned_path": "images/data/front/frontdisp.png",
+      "kind": "png",
+      "byte_length": 35056,
+      "sha256": "7A7296017E863987B6862F75EDF837B5A6667B6E272D3C026471DD5D99E33AF6",
+      "upstream_crc32": 1741148505,
+      "image": {
+        "width": 512,
+        "height": 288,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_00.png",
+      "owned_path": "images/data/title/help_00.png",
+      "kind": "png",
+      "byte_length": 106719,
+      "sha256": "BE05600BC55A820E24071A37A502604641C21C588BEF1DA34391E4BACB45C5A2",
+      "upstream_crc32": 1962012681,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_01.png",
+      "owned_path": "images/data/title/help_01.png",
+      "kind": "png",
+      "byte_length": 99762,
+      "sha256": "3BAB085D0292289BD5466CBA1901B5F2DA490FEB547110CAA55F42DCEEEFB958",
+      "upstream_crc32": 2211800633,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_02.png",
+      "owned_path": "images/data/title/help_02.png",
+      "kind": "png",
+      "byte_length": 149970,
+      "sha256": "9E0CB29CB3A4F5C95E8B6847242798D69D29B97AD425CE9A6A7E4335F1C2CE53",
+      "upstream_crc32": 385476925,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_03.png",
+      "owned_path": "images/data/title/help_03.png",
+      "kind": "png",
+      "byte_length": 121466,
+      "sha256": "2316D8D323DF5DA1901475B9AB42A7F4AA194C14E6095B069949EA302896FC6F",
+      "upstream_crc32": 1368241738,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_04.png",
+      "owned_path": "images/data/title/help_04.png",
+      "kind": "png",
+      "byte_length": 134612,
+      "sha256": "D740168D95764E53CF487732ADD3DE1837480E09825E1F2574DD580EECF8882D",
+      "upstream_crc32": 2418603482,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_05.png",
+      "owned_path": "images/data/title/help_05.png",
+      "kind": "png",
+      "byte_length": 151429,
+      "sha256": "99E30B11098EC692A50C2880AD381881AEAC86F5C064DCFA4D1BBC4F4F5D1CE1",
+      "upstream_crc32": 3843774244,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_06.png",
+      "owned_path": "images/data/title/help_06.png",
+      "kind": "png",
+      "byte_length": 150185,
+      "sha256": "3190461D0274CD5838CCDA26276AB9582FBA14029D2F6D848B199E88209D61DC",
+      "upstream_crc32": 1936292259,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_07.png",
+      "owned_path": "images/data/title/help_07.png",
+      "kind": "png",
+      "byte_length": 123820,
+      "sha256": "97981D9FF62A94793D4A78DF6F100CBA644461B063D3166222F9BBAF355AD4D0",
+      "upstream_crc32": 2669090456,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/help_08.png",
+      "owned_path": "images/data/title/help_08.png",
+      "kind": "png",
+      "byte_length": 197981,
+      "sha256": "CFA618591239CE3F23B226B19D8E54EC84458D5C6E9268308363ECE5EB8476D5",
+      "upstream_crc32": 4036194638,
+      "image": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission001.png",
+      "owned_path": "images/data/title/mission/mission001.png",
+      "kind": "png",
+      "byte_length": 5967,
+      "sha256": "B20DE4ABB748ECB57C48A01E3485EA82EA48F80F90865885D887B8A49BD5EE5D",
+      "upstream_crc32": 1706520102,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission002.png",
+      "owned_path": "images/data/title/mission/mission002.png",
+      "kind": "png",
+      "byte_length": 8339,
+      "sha256": "0F26D54E97CDB45CADB876E6A91B0D020780ED848A80B7B45A5DB69D9C8CFBF3",
+      "upstream_crc32": 1710812250,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission003.png",
+      "owned_path": "images/data/title/mission/mission003.png",
+      "kind": "png",
+      "byte_length": 6353,
+      "sha256": "E31BE40FD91DD926EB4A232277691FF4265C85E0D9BBB0C045AB7E92242D74CB",
+      "upstream_crc32": 187900634,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission004.png",
+      "owned_path": "images/data/title/mission/mission004.png",
+      "kind": "png",
+      "byte_length": 7125,
+      "sha256": "955B5D292BA8CFFFCF27CBD8537BF5BFB662E459B2DEF919EFF8AC160A2C2D71",
+      "upstream_crc32": 2330624467,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission005.png",
+      "owned_path": "images/data/title/mission/mission005.png",
+      "kind": "png",
+      "byte_length": 7274,
+      "sha256": "89983DA78CEDF1BEBBDD6D1B8893550E30F2B05C07B31985D6328E5CA1CE40EC",
+      "upstream_crc32": 224644978,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission006.png",
+      "owned_path": "images/data/title/mission/mission006.png",
+      "kind": "png",
+      "byte_length": 9810,
+      "sha256": "5D79A94D86612AA06A849A351A6D51BB5FB3DA2AE3B014DC1DF3C1D7FD572C28",
+      "upstream_crc32": 631090228,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission007.png",
+      "owned_path": "images/data/title/mission/mission007.png",
+      "kind": "png",
+      "byte_length": 8374,
+      "sha256": "B6A4F4BE8035DB0F7615E9C499B463F7924C728011967446166B4B2A6E6FDC73",
+      "upstream_crc32": 3529176444,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission008.png",
+      "owned_path": "images/data/title/mission/mission008.png",
+      "kind": "png",
+      "byte_length": 6308,
+      "sha256": "29B398FC44FD094932A5EC904D65444C22C57AAF4B599DC44B5CC51CC172F6C4",
+      "upstream_crc32": 4240508487,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission009.png",
+      "owned_path": "images/data/title/mission/mission009.png",
+      "kind": "png",
+      "byte_length": 4373,
+      "sha256": "79C54DD5DDAF2E9C0F72C7CC29C0105DF25C1747883DFE2A1DE531BFC5A201E4",
+      "upstream_crc32": 1917398497,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission010.png",
+      "owned_path": "images/data/title/mission/mission010.png",
+      "kind": "png",
+      "byte_length": 4606,
+      "sha256": "86DEAC6EACBBA9965EB080E5C22FDD270E6C5E8439DAA88EAE6A679C285C9948",
+      "upstream_crc32": 2759806107,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission011.png",
+      "owned_path": "images/data/title/mission/mission011.png",
+      "kind": "png",
+      "byte_length": 7043,
+      "sha256": "AFF3E5F04D25B9D292D26269CD00CF42CD79C4ADA748950D23EA6D6389AF822E",
+      "upstream_crc32": 1721143013,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission012.png",
+      "owned_path": "images/data/title/mission/mission012.png",
+      "kind": "png",
+      "byte_length": 9315,
+      "sha256": "5329CA1D945E98E6F59C8472CB0720E8E9247D4CCD97B012E945DC313AC7F460",
+      "upstream_crc32": 2153518125,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission013.png",
+      "owned_path": "images/data/title/mission/mission013.png",
+      "kind": "png",
+      "byte_length": 5391,
+      "sha256": "1BCF45BFC5E6BF1164799F1E4BE55C64D611C9DFB96BBD6B6F51A48FA6ACC7BA",
+      "upstream_crc32": 1986880680,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission014.png",
+      "owned_path": "images/data/title/mission/mission014.png",
+      "kind": "png",
+      "byte_length": 6929,
+      "sha256": "2F6AF3792190F327532B62282B55671E14D1EFB8F48098D0ED1CE347A2955991",
+      "upstream_crc32": 52521126,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission015.png",
+      "owned_path": "images/data/title/mission/mission015.png",
+      "kind": "png",
+      "byte_length": 3296,
+      "sha256": "01860C5164E57EE7E2033FA21F8CA37CB47CA965AF1683F03606A8E2AC02E759",
+      "upstream_crc32": 321242035,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission016.png",
+      "owned_path": "images/data/title/mission/mission016.png",
+      "kind": "png",
+      "byte_length": 6250,
+      "sha256": "290DB196B63BB4A45AB457F8DACE405366D26BC0EB00A5781F35E7C43AC5392C",
+      "upstream_crc32": 1327717032,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission017.png",
+      "owned_path": "images/data/title/mission/mission017.png",
+      "kind": "png",
+      "byte_length": 6948,
+      "sha256": "2573DFA8EF334E065DBF70ABEE390467291EE058B7A734F40865428138F3E569",
+      "upstream_crc32": 45208188,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission018.png",
+      "owned_path": "images/data/title/mission/mission018.png",
+      "kind": "png",
+      "byte_length": 6067,
+      "sha256": "0C3BDD8116EA65F3F60193F8D9A1549C35DC33EDF0E9E145FCED40F30C7DB23A",
+      "upstream_crc32": 3859682011,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission019.png",
+      "owned_path": "images/data/title/mission/mission019.png",
+      "kind": "png",
+      "byte_length": 7819,
+      "sha256": "A5FD8F76EDF7B680BA9E2A9B0CED1D529CC4E69AFBFF96EA8608346314BE337C",
+      "upstream_crc32": 967846017,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission020.png",
+      "owned_path": "images/data/title/mission/mission020.png",
+      "kind": "png",
+      "byte_length": 7146,
+      "sha256": "84DCBFEDD69D69326D81C8DCE677A42829AC6553B8BC70FE13ED450BAA79DC8D",
+      "upstream_crc32": 1436263912,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission021.png",
+      "owned_path": "images/data/title/mission/mission021.png",
+      "kind": "png",
+      "byte_length": 7208,
+      "sha256": "0F06A9374E9630764F6559FE340BE85A86F0FCB911D6F7E125047F73964B369D",
+      "upstream_crc32": 1048936794,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission022.png",
+      "owned_path": "images/data/title/mission/mission022.png",
+      "kind": "png",
+      "byte_length": 5841,
+      "sha256": "1CD454DC8B9C51FD73005725BE88B3247E3F00271D9CAD228396B2DDC8482CE2",
+      "upstream_crc32": 2142101032,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission023.png",
+      "owned_path": "images/data/title/mission/mission023.png",
+      "kind": "png",
+      "byte_length": 7103,
+      "sha256": "38532169E6F5DDCD126A2C419BBD23702922319E2E9ED6B3819C4FDE9AB1D245",
+      "upstream_crc32": 2012942022,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission024.png",
+      "owned_path": "images/data/title/mission/mission024.png",
+      "kind": "png",
+      "byte_length": 6478,
+      "sha256": "126F76849F7ABB2FF96C613D662404ACCE99E558989783C86E33D7D66117C82B",
+      "upstream_crc32": 862986344,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission025.png",
+      "owned_path": "images/data/title/mission/mission025.png",
+      "kind": "png",
+      "byte_length": 5654,
+      "sha256": "3DC7F7EDE0E52692F474321DD76AB39C10430BCDFFB0AE7F893A71ED381D2404",
+      "upstream_crc32": 1394708841,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission103.png",
+      "owned_path": "images/data/title/mission/mission103.png",
+      "kind": "png",
+      "byte_length": 6425,
+      "sha256": "673EFD17604162C9AA7818BA140E884E66395185A7BF08BE76F38565A2F54543",
+      "upstream_crc32": 1163400705,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission104.png",
+      "owned_path": "images/data/title/mission/mission104.png",
+      "kind": "png",
+      "byte_length": 6353,
+      "sha256": "2297F28ED5140C361958EE11D9EC4A63BB9D441C63421EC35281B4D11E692264",
+      "upstream_crc32": 3539976691,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission105.png",
+      "owned_path": "images/data/title/mission/mission105.png",
+      "kind": "png",
+      "byte_length": 6406,
+      "sha256": "E2C7239900CF694EDE8E1A3488FB5555B962E336240EEE24441FB486FDAF8573",
+      "upstream_crc32": 537127156,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission106.png",
+      "owned_path": "images/data/title/mission/mission106.png",
+      "kind": "png",
+      "byte_length": 6434,
+      "sha256": "36C5747C4A1E9B8710AA578656A7FC426C721D2E8AE858151722E05A509F33A6",
+      "upstream_crc32": 2202516443,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission107.png",
+      "owned_path": "images/data/title/mission/mission107.png",
+      "kind": "png",
+      "byte_length": 6294,
+      "sha256": "67ED66FECAA63AAF872E3F8DC27B0406DAA64351D2185F04A61FBF93EC03C8ED",
+      "upstream_crc32": 3229170051,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission108.png",
+      "owned_path": "images/data/title/mission/mission108.png",
+      "kind": "png",
+      "byte_length": 6434,
+      "sha256": "CACAA39722475AB44EC5867A6A319B6C85EEC1F9F5BAD633672B1CD0220243E7",
+      "upstream_crc32": 1625460140,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission109.png",
+      "owned_path": "images/data/title/mission/mission109.png",
+      "kind": "png",
+      "byte_length": 6436,
+      "sha256": "555D638F8285AE50BBDA4ADC79F8F76A8EC54807A4B03BF236B6185D54050128",
+      "upstream_crc32": 1438707526,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission110.png",
+      "owned_path": "images/data/title/mission/mission110.png",
+      "kind": "png",
+      "byte_length": 6427,
+      "sha256": "669464CC18B1A8F687BBB4F649C3739898433F5F4DDA629199D393AA5A8CAD21",
+      "upstream_crc32": 1765817406,
+      "image": {
+        "width": 256,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_02.png",
+      "owned_path": "images/data/title/mission/mission_02.png",
+      "kind": "png",
+      "byte_length": 8015,
+      "sha256": "88A4DF0B66840FE420CC3121A4C95275E3F1AD09A1D16E1C8FA8DC74FBF89965",
+      "upstream_crc32": 3992680841,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_03.png",
+      "owned_path": "images/data/title/mission/mission_03.png",
+      "kind": "png",
+      "byte_length": 13381,
+      "sha256": "DB91C686B8D06165BA9A24BB055E0B1EB10ECCAFC7C04CBC7323C8289A715BB5",
+      "upstream_crc32": 2507392652,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_04.png",
+      "owned_path": "images/data/title/mission/mission_04.png",
+      "kind": "png",
+      "byte_length": 13567,
+      "sha256": "501921F9A7F9C5A4050CAF5B9D14CB57F3032B35696C4F82046D8164EF194CD3",
+      "upstream_crc32": 1667939203,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_05.png",
+      "owned_path": "images/data/title/mission/mission_05.png",
+      "kind": "png",
+      "byte_length": 13819,
+      "sha256": "2BDFCDE693D02D34EE7A244AA2C83C7D53C14C85C928AE4635C02B124E18FB94",
+      "upstream_crc32": 2753664985,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_06.png",
+      "owned_path": "images/data/title/mission/mission_06.png",
+      "kind": "png",
+      "byte_length": 13848,
+      "sha256": "3568F30FAFABD5367B5975AD2FDF494BECADBCD0DFE8BF8344E650F0FE182952",
+      "upstream_crc32": 864289364,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_07.png",
+      "owned_path": "images/data/title/mission/mission_07.png",
+      "kind": "png",
+      "byte_length": 13888,
+      "sha256": "D3515EE3D9352E74341C7D6FECC475528C01DEC3158C5809E592E6E26C36A3B6",
+      "upstream_crc32": 960492972,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_08.png",
+      "owned_path": "images/data/title/mission/mission_08.png",
+      "kind": "png",
+      "byte_length": 13802,
+      "sha256": "3AC470EC9602792489891E0BD7249A160DBF006681C4B7B008AF6A35349902EB",
+      "upstream_crc32": 3143801075,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_09.png",
+      "owned_path": "images/data/title/mission/mission_09.png",
+      "kind": "png",
+      "byte_length": 13834,
+      "sha256": "7B40552CB83DEE8447362872C465C0DA3AC48A41698AF58BE5859DE534361765",
+      "upstream_crc32": 2205862696,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_10.png",
+      "owned_path": "images/data/title/mission/mission_10.png",
+      "kind": "png",
+      "byte_length": 13805,
+      "sha256": "19970D8007A2A93DBCC6CCF5345BE49BEEA5478E70DD1FAC96464CCE18738F74",
+      "upstream_crc32": 1912941968,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_11.png",
+      "owned_path": "images/data/title/mission/mission_11.png",
+      "kind": "png",
+      "byte_length": 7851,
+      "sha256": "54ABC171CB8819F4FE442F4254FD1889DFF10648A0A35EDA086914093F1B7EB9",
+      "upstream_crc32": 400842303,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/mission/mission_12.png",
+      "owned_path": "images/data/title/mission/mission_12.png",
+      "kind": "png",
+      "byte_length": 7610,
+      "sha256": "A8088608746D9844176842486CA00E543DDD13A64F94C0F8ACD12A11169FBEF8",
+      "upstream_crc32": 3827554213,
+      "image": {
+        "width": 256,
+        "height": 64,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/title02.png",
+      "owned_path": "images/data/title/title02.png",
+      "kind": "png",
+      "byte_length": 33141,
+      "sha256": "AF7F7BAA9B076CEDB9FEF8FDBCB4F7D4EAE9A4C0289BFCE62D0F8099C85B2BB7",
+      "upstream_crc32": 3756183578,
+      "image": {
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/title04.png",
+      "owned_path": "images/data/title/title04.png",
+      "kind": "png",
+      "byte_length": 51577,
+      "sha256": "D66AB5AE9914E63CEEABDFEB80273A09BC3C60CA4159D6DA615EB7E10D1D1D93",
+      "upstream_crc32": 1010440122,
+      "image": {
+        "width": 512,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/title05.png",
+      "owned_path": "images/data/title/title05.png",
+      "kind": "png",
+      "byte_length": 22284,
+      "sha256": "59BA04AD4BACAC6F162F7CDC920173C6CF677B244D24657F0D526C45B511ED77",
+      "upstream_crc32": 1289902451,
+      "image": {
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "data/title/title06.png",
+      "owned_path": "images/data/title/title06.png",
+      "kind": "png",
+      "byte_length": 37504,
+      "sha256": "849A3C8028E22791254D422A4F14428894D2EA6508934D9BB6767902F5BBD793",
+      "upstream_crc32": 3119978169,
+      "image": {
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "interlace": 0
+      }
+    },
+    {
+      "path": "help.js",
+      "owned_path": "text/help.json",
+      "kind": "static-json",
+      "byte_length": 2824,
+      "sha256": "C3D8FA47ABAA7B29FE1789B5EA8C5ABDB053984F1D86F584201CFBAC1AAD2471",
+      "upstream_crc32": 2414424955
+    },
+    {
+      "path": "missions.js",
+      "owned_path": "text/missions.json",
+      "kind": "static-json",
+      "byte_length": 20684,
+      "sha256": "9D5DDB73ACD0DDDC32008536BC47B0223DB0FBA13923AE5C285BB773C71CD701",
+      "upstream_crc32": 1311264159
+    },
+    {
+      "path": "musiccmt.js",
+      "owned_path": "text/musiccmt.json",
+      "kind": "static-json",
+      "byte_length": 2190,
+      "sha256": "F3FD73C57673CD568CA191DC255D07866F31E81E1F0A6BCF548519CE88747509",
+      "upstream_crc32": 2513535568
+    },
+    {
+      "path": "spells.js",
+      "owned_path": "text/spells.json",
+      "kind": "static-json",
+      "byte_length": 3545,
+      "sha256": "5F28690A1D1ABDA62647AEBD5DB608607B03E4E46C380B6403F24B5C86F89058",
+      "upstream_crc32": 1206025678
+    }
+  ]
+}

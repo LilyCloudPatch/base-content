@@ -1,0 +1,10 @@
+{
+  "source": "https://srv.thpatch.net/lang_zh-hans/themes.js",
+  "license": "CC-BY-SA-4.0",
+  "upstream_byte_length": 36440,
+  "upstream_sha256": "3077808DDA4763A905B23399A5D7BC1E72A794DE0D47C889A3AE1523324492A6",
+  "upstream_crc32": 3984292379,
+  "upstream_keys": ["th095_01", "th095_02", "th095_03", "th095_04", "th095_05", "th095_06"],
+  "owned_byte_length": 214,
+  "owned_sha256": "335B8313EA01F6D74C2DE48BDF03DE7D1CE219F619029FE1A6968CD264563806"
+}

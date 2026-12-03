@@ -1,0 +1,15 @@
+{
+  "schema": "lilypatch.text.v1",
+  "target_id": "th095_0102a",
+  "resource": "hardcoded",
+  "entries": {
+    "window-title": {
+      "original_lines": [
+        "東方文花帖　～ Shoot the Bullet. ver 1.02a"
+      ],
+      "translated_lines": [
+        "东方文花帖　～ Shoot the Bullet. ver 1.02a"
+      ]
+    }
+  }
+}

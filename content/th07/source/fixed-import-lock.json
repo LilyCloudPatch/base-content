@@ -1,0 +1,4445 @@
+{
+  "schema": "lilypatch.th07.fixed-import.v1",
+  "target_id": "th07_100b",
+  "redistribution_basis": "CC BY-SA 4.0; Touhou Patch Center official server translation policy; see ../ATTRIBUTION.md",
+  "source": {
+    "url": "https://srv.thpatch.net/lang_zh-hans/th07/spells.js",
+    "byte_length": 7055,
+    "sha256": "0618B8E401E0A15DA1EBAEEFB6B8C3C43D0215AE5685F5673A26F4D057382B07"
+  },
+  "files": [
+    {
+      "path": "spells.json",
+      "asset": "lilypatch/th07/spells.json",
+      "resource": "lilypatch/th07/spells",
+      "byte_length": 29573,
+      "sha256": "97E6DDA46FB6CA280A582624041F6E7CAEC7BA87B3266518AAAC7B398CA8F8EF",
+      "fields": [
+        {
+          "id": 0,
+          "key": "name-000",
+          "asset": "lilypatch/th07/spells/name-000.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "2E23A2B179B41504A1864BD0E2DD6B5DC47A97502191D2B3B8AF341A2824C8CC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 29,
+              "offset": 13712,
+              "instruction_sha256": "2AF10E3F5EB27B6A033E5812D61719684C7DCF8DEF288F223F1866467F25054B"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 29,
+              "offset": 13712,
+              "instruction_sha256": "2AF10E3F5EB27B6A033E5812D61719684C7DCF8DEF288F223F1866467F25054B"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "key": "name-001",
+          "asset": "lilypatch/th07/spells/name-001.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "BC7AE188C2B0FFE34B3B075AE4117944B681BD28243D0533D3D0DFFB72AB0B77"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 29,
+              "offset": 14012,
+              "instruction_sha256": "E2ADFBAC44EF9471006CA81FB530002566C645362C4D7B0957F03A24F7E52361"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 29,
+              "offset": 14012,
+              "instruction_sha256": "E2ADFBAC44EF9471006CA81FB530002566C645362C4D7B0957F03A24F7E52361"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "key": "name-002",
+          "asset": "lilypatch/th07/spells/name-002.json",
+          "original_guard": {
+            "byte_length": 35,
+            "sha256": "CB246EEB059E340048C71B564DCEF9DF0D2E496BE2C2B657710DA5946455AC2A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 21976,
+              "instruction_sha256": "D17DA9EA9E6B31F2A3750396F96A671B6B87D1037B16617DE41BC1912E16B1D7"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 21976,
+              "instruction_sha256": "D17DA9EA9E6B31F2A3750396F96A671B6B87D1037B16617DE41BC1912E16B1D7"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "key": "name-003",
+          "asset": "lilypatch/th07/spells/name-003.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "C8017D55AE64C4265793C7CBB25677830F3F33DA268D4773C56E13F4576459FF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 22304,
+              "instruction_sha256": "29771831F3652B57F85B1220CDD2DD3BED1A088019EBE0FEB11FAC5A5AA72B52"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 22304,
+              "instruction_sha256": "29771831F3652B57F85B1220CDD2DD3BED1A088019EBE0FEB11FAC5A5AA72B52"
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "key": "name-004",
+          "asset": "lilypatch/th07/spells/name-004.json",
+          "original_guard": {
+            "byte_length": 35,
+            "sha256": "AF08295F67AEAAC9A3F91D84C234D64F7EA219BCBB7F4F81CB605A76AF05481C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 22632,
+              "instruction_sha256": "190348DDDB54A7B2AE8950137C206CF164BB9413B0091A552DCDD89BDF453EC4"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 22632,
+              "instruction_sha256": "190348DDDB54A7B2AE8950137C206CF164BB9413B0091A552DCDD89BDF453EC4"
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "key": "name-005",
+          "asset": "lilypatch/th07/spells/name-005.json",
+          "original_guard": {
+            "byte_length": 38,
+            "sha256": "0375DB46FB00B71123B98F959D348AD2ECDB926FE14939B1D0AC474A22CE6E42"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 22960,
+              "instruction_sha256": "48E92A1C6044659FD2DCFB6997B684F71E69D84404C18686375B433C8FED25D4"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 22960,
+              "instruction_sha256": "48E92A1C6044659FD2DCFB6997B684F71E69D84404C18686375B433C8FED25D4"
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "key": "name-006",
+          "asset": "lilypatch/th07/spells/name-006.json",
+          "original_guard": {
+            "byte_length": 37,
+            "sha256": "C8C56A313E1CF0F6F0B23665CA4D7BE712DFE98DDF97A98BF43D3483054383FC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 48,
+              "offset": 27864,
+              "instruction_sha256": "E629F6B9ABDAB596E772A0A5D314B99232C4E4D3B8C2A652110B5A026EC038E2"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 48,
+              "offset": 27864,
+              "instruction_sha256": "E629F6B9ABDAB596E772A0A5D314B99232C4E4D3B8C2A652110B5A026EC038E2"
+            }
+          ]
+        },
+        {
+          "id": 7,
+          "key": "name-007",
+          "asset": "lilypatch/th07/spells/name-007.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "A688F01BD57918698F1B147B69B763A7B283807958250EEC74F25676B20BB03B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 48,
+              "offset": 28192,
+              "instruction_sha256": "E63CA9022D4D753C9A256EC1F8BECE725C901626790C31B4F73D9B223B644450"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 48,
+              "offset": 28192,
+              "instruction_sha256": "E63CA9022D4D753C9A256EC1F8BECE725C901626790C31B4F73D9B223B644450"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "key": "name-008",
+          "asset": "lilypatch/th07/spells/name-008.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "38CFB716C9B140042F0B96F14B14ECBBE8125A67F01653CC95757001CD5BD3AA"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 31504,
+              "instruction_sha256": "6E0177E0E0E33086B8C97798CD156B4DA8A8884984E805BA8B35BB903FEF1F21"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 31504,
+              "instruction_sha256": "6E0177E0E0E33086B8C97798CD156B4DA8A8884984E805BA8B35BB903FEF1F21"
+            }
+          ]
+        },
+        {
+          "id": 9,
+          "key": "name-009",
+          "asset": "lilypatch/th07/spells/name-009.json",
+          "original_guard": {
+            "byte_length": 26,
+            "sha256": "F1CC45577CF9995DCC90EA55E684A797F775EF7A11445DAA0F248EA2EF63AC3E"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "original",
+              "stream": 55,
+              "offset": 33580,
+              "instruction_sha256": "8663709EADA40966367C1399B58EF0A8C27373E5D9494C867DA82FFFCDC67D13"
+            },
+            {
+              "resource": "data/ecldata1.ecl",
+              "role": "skipgame",
+              "stream": 55,
+              "offset": 33580,
+              "instruction_sha256": "8663709EADA40966367C1399B58EF0A8C27373E5D9494C867DA82FFFCDC67D13"
+            }
+          ]
+        },
+        {
+          "id": 10,
+          "key": "name-010",
+          "asset": "lilypatch/th07/spells/name-010.json",
+          "original_guard": {
+            "byte_length": 21,
+            "sha256": "DA282F14579B080CD3CE28FB2850F29A14BD720AAF04673295D4868733AF1A50"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 44,
+              "offset": 24276,
+              "instruction_sha256": "E605172947AC633DC320696B70D5D15389F6E484F3D12032AA160E1202B04A40"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 44,
+              "offset": 24260,
+              "instruction_sha256": "E605172947AC633DC320696B70D5D15389F6E484F3D12032AA160E1202B04A40"
+            }
+          ]
+        },
+        {
+          "id": 11,
+          "key": "name-011",
+          "asset": "lilypatch/th07/spells/name-011.json",
+          "original_guard": {
+            "byte_length": 14,
+            "sha256": "C435F9543A9036928FB34B53E77134E9218A78F769BC4A09BA02341B161C0358"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 44,
+              "offset": 24576,
+              "instruction_sha256": "73785093A32FBF6F3A45A9E057340AEEC3D5D79CFBD02C5811B533DCF6A3ABA4"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 44,
+              "offset": 24560,
+              "instruction_sha256": "73785093A32FBF6F3A45A9E057340AEEC3D5D79CFBD02C5811B533DCF6A3ABA4"
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "key": "name-012",
+          "asset": "lilypatch/th07/spells/name-012.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "CCE66AFB013060DA986EDC6783CF6612B9191090F341DF90B5CA01A581DD2EC5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 45,
+              "offset": 25508,
+              "instruction_sha256": "529CBFDAD2BDE4107932A21378845F11D5F61A0EB4C010B86975D49ADD542E61"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 45,
+              "offset": 25492,
+              "instruction_sha256": "529CBFDAD2BDE4107932A21378845F11D5F61A0EB4C010B86975D49ADD542E61"
+            }
+          ]
+        },
+        {
+          "id": 13,
+          "key": "name-013",
+          "asset": "lilypatch/th07/spells/name-013.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "6F4CD45CE5EAFF7EE5A8C6E8106AD6A352544FB735D34F371C2BEC3E2E8CF93B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 45,
+              "offset": 25808,
+              "instruction_sha256": "930F35944C9A6EF81A25652D34D844ED8E730A9F392B35C02A309DC4DB727BC8"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 45,
+              "offset": 25792,
+              "instruction_sha256": "930F35944C9A6EF81A25652D34D844ED8E730A9F392B35C02A309DC4DB727BC8"
+            }
+          ]
+        },
+        {
+          "id": 14,
+          "key": "name-014",
+          "asset": "lilypatch/th07/spells/name-014.json",
+          "original_guard": {
+            "byte_length": 23,
+            "sha256": "AD3856875282E03FACE0CD482CBF96E973EC46328628CFCBB13682E17E0A93A3"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 35380,
+              "instruction_sha256": "44D7AB1C275C8B9B388FD2F4B0C9F89D74E56250A7F0E9F5BC0947F62DACB373"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 35364,
+              "instruction_sha256": "44D7AB1C275C8B9B388FD2F4B0C9F89D74E56250A7F0E9F5BC0947F62DACB373"
+            }
+          ]
+        },
+        {
+          "id": 15,
+          "key": "name-015",
+          "asset": "lilypatch/th07/spells/name-015.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "C53707091C96B753BB804CC31209052BB09E1BCA51C318C804E19D114E01EC90"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 35680,
+              "instruction_sha256": "F453C8B538063276D2ADB08C22FD7122DFECBF4A36E341D73C49682456DC8660"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 35664,
+              "instruction_sha256": "F453C8B538063276D2ADB08C22FD7122DFECBF4A36E341D73C49682456DC8660"
+            }
+          ]
+        },
+        {
+          "id": 16,
+          "key": "name-016",
+          "asset": "lilypatch/th07/spells/name-016.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "490A67858B710F0B35BBC64788353E400D070432F8E90E231C7A54AA8712613B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 37996,
+              "instruction_sha256": "17F083F6510D78C288D15E652AD79A41787B582DD562A98172F2D951CDBCB79C"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 37980,
+              "instruction_sha256": "17F083F6510D78C288D15E652AD79A41787B582DD562A98172F2D951CDBCB79C"
+            }
+          ]
+        },
+        {
+          "id": 17,
+          "key": "name-017",
+          "asset": "lilypatch/th07/spells/name-017.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "5529A7A0790FDC94A648BE14C9379F6FA835E9294146617990429663A720674D"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 38296,
+              "instruction_sha256": "31ACA4C0ABDBADABA61F664CB45152601FB461976DD3E67C6869AB404A4EF25C"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 38280,
+              "instruction_sha256": "31ACA4C0ABDBADABA61F664CB45152601FB461976DD3E67C6869AB404A4EF25C"
+            }
+          ]
+        },
+        {
+          "id": 18,
+          "key": "name-018",
+          "asset": "lilypatch/th07/spells/name-018.json",
+          "original_guard": {
+            "byte_length": 23,
+            "sha256": "0B89FCBBBAFCFA7CDC4E8AE377B4CA777775437531FCFF02498E1A38F4426071"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 64,
+              "offset": 42160,
+              "instruction_sha256": "226F83B428A87166743EB0A5B45B73D21AA8B16D41FD343743AEDF8F7F50C874"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 64,
+              "offset": 42144,
+              "instruction_sha256": "226F83B428A87166743EB0A5B45B73D21AA8B16D41FD343743AEDF8F7F50C874"
+            }
+          ]
+        },
+        {
+          "id": 19,
+          "key": "name-019",
+          "asset": "lilypatch/th07/spells/name-019.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "DC75B0E074E9FC3A96802E1EBA18CDE1BF541C7AA8A3A115ED028220475F744F"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 64,
+              "offset": 42460,
+              "instruction_sha256": "485E8D4A26810EC659600E262EE01DEC24820AEAE087B2ABB5E36D5C92733418"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 64,
+              "offset": 42444,
+              "instruction_sha256": "485E8D4A26810EC659600E262EE01DEC24820AEAE087B2ABB5E36D5C92733418"
+            }
+          ]
+        },
+        {
+          "id": 20,
+          "key": "name-020",
+          "asset": "lilypatch/th07/spells/name-020.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "EDF72547D68BA1898EF2FAD3BEBA8034141C17AEDEABA23160659B0697CF808B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 66,
+              "offset": 45372,
+              "instruction_sha256": "AECBA5EC6396B2E9C5DF4522B6C8F6AC871520829C3B3265745173D4039F7C8F"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 66,
+              "offset": 45356,
+              "instruction_sha256": "AECBA5EC6396B2E9C5DF4522B6C8F6AC871520829C3B3265745173D4039F7C8F"
+            }
+          ]
+        },
+        {
+          "id": 21,
+          "key": "name-021",
+          "asset": "lilypatch/th07/spells/name-021.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "079416204D152C8828E212A9B1FAD9DCC1C56C55C6E39BF6307FFE2132B4319D"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 66,
+              "offset": 45672,
+              "instruction_sha256": "6A6B6FD7D87D29788D8739775D2C1110E2BE94EAAC8A6897BB4C152EE5895CD7"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 66,
+              "offset": 45656,
+              "instruction_sha256": "6A6B6FD7D87D29788D8739775D2C1110E2BE94EAAC8A6897BB4C152EE5895CD7"
+            }
+          ]
+        },
+        {
+          "id": 22,
+          "key": "name-022",
+          "asset": "lilypatch/th07/spells/name-022.json",
+          "original_guard": {
+            "byte_length": 23,
+            "sha256": "2244D3047AC391FDB9DA0E95F197F552B083D46A2704EA6FBC65FA2E13FCE0DC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 68,
+              "offset": 51120,
+              "instruction_sha256": "3E4C1BF8059AF7B5469ADBAB829076FF023040FF21A4FA664DC1EB1FC0D4CFD8"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 68,
+              "offset": 51104,
+              "instruction_sha256": "3E4C1BF8059AF7B5469ADBAB829076FF023040FF21A4FA664DC1EB1FC0D4CFD8"
+            }
+          ]
+        },
+        {
+          "id": 23,
+          "key": "name-023",
+          "asset": "lilypatch/th07/spells/name-023.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "7CE00C256C12B88DB17F29CB29B8098DDC1536D540ED5ACFAC5FA9BACF0F1553"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 68,
+              "offset": 51420,
+              "instruction_sha256": "E2224884D6574FBA9DBA6BF33F0766411F2AD331D0EE1EB86641AEBE87286ACD"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 68,
+              "offset": 51404,
+              "instruction_sha256": "E2224884D6574FBA9DBA6BF33F0766411F2AD331D0EE1EB86641AEBE87286ACD"
+            }
+          ]
+        },
+        {
+          "id": 24,
+          "key": "name-024",
+          "asset": "lilypatch/th07/spells/name-024.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "A21E993211B3A3374F39AC6728B7872C24873C54DC74FC763F1B6622E5B33F82"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 70,
+              "offset": 52940,
+              "instruction_sha256": "CD207DCD387A733A577FA56F746DE45AEF83DD3DF6506BD361DA68EEEC1DE51C"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 70,
+              "offset": 52924,
+              "instruction_sha256": "CD207DCD387A733A577FA56F746DE45AEF83DD3DF6506BD361DA68EEEC1DE51C"
+            }
+          ]
+        },
+        {
+          "id": 25,
+          "key": "name-025",
+          "asset": "lilypatch/th07/spells/name-025.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "26ABE6C4EFD7D618F02BE7538620A0ACD767D3AE730218BFBBE738CD65A961FC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "original",
+              "stream": 75,
+              "offset": 54776,
+              "instruction_sha256": "3E1A4B2EEDA0BA42633D6F10B30BEC9957742F3178818EBEFE5903315844A623"
+            },
+            {
+              "resource": "data/ecldata2.ecl",
+              "role": "skipgame",
+              "stream": 75,
+              "offset": 54760,
+              "instruction_sha256": "3E1A4B2EEDA0BA42633D6F10B30BEC9957742F3178818EBEFE5903315844A623"
+            }
+          ]
+        },
+        {
+          "id": 26,
+          "key": "name-026",
+          "asset": "lilypatch/th07/spells/name-026.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "6A9182A69497F0DF8F1A204FAF9B88760F7B63303E69A9897A14C4B45381B11B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 27,
+              "offset": 14788,
+              "instruction_sha256": "245C69557FC8D1D1C37D1E57218FB950CEA39EB29D4523C15F260C6A09D2EAD9"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 27,
+              "offset": 14004,
+              "instruction_sha256": "245C69557FC8D1D1C37D1E57218FB950CEA39EB29D4523C15F260C6A09D2EAD9"
+            }
+          ]
+        },
+        {
+          "id": 27,
+          "key": "name-027",
+          "asset": "lilypatch/th07/spells/name-027.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "654C166EA216DF5E164FE97789C4E7F93DBEB48D299076E0559A35764BFEA162"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 27,
+              "offset": 15088,
+              "instruction_sha256": "FB835F9CB87E287CA8DD769D2BEF3873E77AD224029D0C5BB06B76CC5A5BCAC8"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 27,
+              "offset": 14304,
+              "instruction_sha256": "FB835F9CB87E287CA8DD769D2BEF3873E77AD224029D0C5BB06B76CC5A5BCAC8"
+            }
+          ]
+        },
+        {
+          "id": 28,
+          "key": "name-028",
+          "asset": "lilypatch/th07/spells/name-028.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "9FFBFDC2FE8C8CC805CC54CF6AD8B478D6FB98EA065C425E80CE7D78DFF1513D"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 25136,
+              "instruction_sha256": "FD9BC244012F2099AB74BB2616FE703C6BD9DCD481FE51E9B9F8B2E1076BEC28"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 24384,
+              "instruction_sha256": "FD9BC244012F2099AB74BB2616FE703C6BD9DCD481FE51E9B9F8B2E1076BEC28"
+            }
+          ]
+        },
+        {
+          "id": 29,
+          "key": "name-029",
+          "asset": "lilypatch/th07/spells/name-029.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "7679ED9ADA8634EBB3F8C038562F53952634915CCE68ED0B8F3E533225DADB00"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 25464,
+              "instruction_sha256": "B0C9799CFAE74984ADD58826C99D11FF582B271137E4187F32E2C972435E65A8"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 24712,
+              "instruction_sha256": "B0C9799CFAE74984ADD58826C99D11FF582B271137E4187F32E2C972435E65A8"
+            }
+          ]
+        },
+        {
+          "id": 30,
+          "key": "name-030",
+          "asset": "lilypatch/th07/spells/name-030.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "1AFB2EB8C4418318E7663A395967B60658ED88969F5A28020E84EA31E6A48C20"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 25792,
+              "instruction_sha256": "5CF57E7410296CB2F5D9C543ECEA240724C70BE9BA169DF98D465603D63606EC"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 25040,
+              "instruction_sha256": "5CF57E7410296CB2F5D9C543ECEA240724C70BE9BA169DF98D465603D63606EC"
+            }
+          ]
+        },
+        {
+          "id": 31,
+          "key": "name-031",
+          "asset": "lilypatch/th07/spells/name-031.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "9B83640DB6FFA51BA76F1C18BF678D903E5F17767828DB8080868AD385D7A6FF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 26120,
+              "instruction_sha256": "93616315902A2FF3604FC754FE81C604E297A4130C8EBC222B58BADBD03E7162"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 25368,
+              "instruction_sha256": "93616315902A2FF3604FC754FE81C604E297A4130C8EBC222B58BADBD03E7162"
+            }
+          ]
+        },
+        {
+          "id": 32,
+          "key": "name-032",
+          "asset": "lilypatch/th07/spells/name-032.json",
+          "original_guard": {
+            "byte_length": 29,
+            "sha256": "13C043EC33BF87957BE19DF1AC59160915CFBE3D741DA249249880E630890350"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 46,
+              "offset": 28800,
+              "instruction_sha256": "F36E426E64DD9D1F1B22DEEC59B507FB6D0771BCA225F2ECEFD3E6B3A0579D43"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 46,
+              "offset": 28048,
+              "instruction_sha256": "F36E426E64DD9D1F1B22DEEC59B507FB6D0771BCA225F2ECEFD3E6B3A0579D43"
+            }
+          ]
+        },
+        {
+          "id": 33,
+          "key": "name-033",
+          "asset": "lilypatch/th07/spells/name-033.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "7C8FE31E89566B5BBBA93245C1CB81C06CBEE66D2EDFAA24343D5B79584C9C57"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 46,
+              "offset": 29100,
+              "instruction_sha256": "4696A9C6FAC1A014620D84B7A61435CD4456FD6DD4AA10335884DCB6B0B64BBF"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 46,
+              "offset": 28348,
+              "instruction_sha256": "4696A9C6FAC1A014620D84B7A61435CD4456FD6DD4AA10335884DCB6B0B64BBF"
+            }
+          ]
+        },
+        {
+          "id": 34,
+          "key": "name-034",
+          "asset": "lilypatch/th07/spells/name-034.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "B9910A2E7535535D11F5914339F4C5C132A8729C14AED28BDEB7F694F27CDD9B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 48,
+              "offset": 30504,
+              "instruction_sha256": "56AE2DBCC468C7494B21E3362CB2162A885D688C82600BBEB0B584D87CFB57B5"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 48,
+              "offset": 29752,
+              "instruction_sha256": "56AE2DBCC468C7494B21E3362CB2162A885D688C82600BBEB0B584D87CFB57B5"
+            }
+          ]
+        },
+        {
+          "id": 35,
+          "key": "name-035",
+          "asset": "lilypatch/th07/spells/name-035.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "1D58CBD4010420525ADA5C350A8AA7F002DAD6D5F5BADA57B525D216F598C7F1"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 48,
+              "offset": 30804,
+              "instruction_sha256": "D3D9A75631070574D133BB4F9C444B33C544FC6A698775D7482573DE2EA98386"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 48,
+              "offset": 30052,
+              "instruction_sha256": "D3D9A75631070574D133BB4F9C444B33C544FC6A698775D7482573DE2EA98386"
+            }
+          ]
+        },
+        {
+          "id": 36,
+          "key": "name-036",
+          "asset": "lilypatch/th07/spells/name-036.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "4E763B630546E866F0C1E50BA82738CF824D5D3EE46362B26A2A2A32579A14EE"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 32660,
+              "instruction_sha256": "C8BB89E17551116D88233BD6BA4857309C3DAC960C716B3899F12FA10B80F04D"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 31908,
+              "instruction_sha256": "C8BB89E17551116D88233BD6BA4857309C3DAC960C716B3899F12FA10B80F04D"
+            }
+          ]
+        },
+        {
+          "id": 37,
+          "key": "name-037",
+          "asset": "lilypatch/th07/spells/name-037.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "2467710BB4DACC0185CAFD45D0721FA3080C8671ECBFA26A4AC84C8B599BEE9B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 32960,
+              "instruction_sha256": "D05A8FFA8302842DED898D2982E6767ADCE19C622C6C4C593A1A58311F42B848"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 32208,
+              "instruction_sha256": "D05A8FFA8302842DED898D2982E6767ADCE19C622C6C4C593A1A58311F42B848"
+            }
+          ]
+        },
+        {
+          "id": 38,
+          "key": "name-038",
+          "asset": "lilypatch/th07/spells/name-038.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "9FD00236AD4C5837C65589FED7738C6E6040F7F4450C0A15D54772050125A311"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 35368,
+              "instruction_sha256": "5F4831F223770C7A1F43192419E86D34764C01DF6D12818888AE88A0962BF15E"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 34616,
+              "instruction_sha256": "5F4831F223770C7A1F43192419E86D34764C01DF6D12818888AE88A0962BF15E"
+            }
+          ]
+        },
+        {
+          "id": 39,
+          "key": "name-039",
+          "asset": "lilypatch/th07/spells/name-039.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "3FF56B411AC2A750F974DDBDF316BEC8D6590EE9C0B42F695FFE79B52CAB671B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 54,
+              "offset": 37820,
+              "instruction_sha256": "D8DAD2571E8C3C9901105D1174B7574AE13D357032198F122E107136D34E6E3C"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 54,
+              "offset": 37068,
+              "instruction_sha256": "D8DAD2571E8C3C9901105D1174B7574AE13D357032198F122E107136D34E6E3C"
+            }
+          ]
+        },
+        {
+          "id": 40,
+          "key": "name-040",
+          "asset": "lilypatch/th07/spells/name-040.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "301F8758E5C220631E6A84323CE9D6B822B966AA83FA4BFC1BB58EF4E7987BB2"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 40416,
+              "instruction_sha256": "122E2CCA97A77B630409370F745D614DB88D297B7175D2CC9A31294B704971EF"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 39664,
+              "instruction_sha256": "122E2CCA97A77B630409370F745D614DB88D297B7175D2CC9A31294B704971EF"
+            }
+          ]
+        },
+        {
+          "id": 41,
+          "key": "name-041",
+          "asset": "lilypatch/th07/spells/name-041.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "40C828FEE4A487B4AB708734790A18A66EFD7F22C406DD2553AA72422A770D9F"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 40744,
+              "instruction_sha256": "8ECB10AAC68F561EC2E0EF349702A4309415676BA3DD76EB0C7EE1A9F8074C9F"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 39992,
+              "instruction_sha256": "8ECB10AAC68F561EC2E0EF349702A4309415676BA3DD76EB0C7EE1A9F8074C9F"
+            }
+          ]
+        },
+        {
+          "id": 42,
+          "key": "name-042",
+          "asset": "lilypatch/th07/spells/name-042.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "3CDE57430585673F654F09F61EAF10D356A27361627C3AE985E50A56CDA7E2C0"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 41072,
+              "instruction_sha256": "4FF21BECC0A8FA069875D5742F865BDB4F3885E97CAC102876557F2D777FC5EF"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 40320,
+              "instruction_sha256": "4FF21BECC0A8FA069875D5742F865BDB4F3885E97CAC102876557F2D777FC5EF"
+            }
+          ]
+        },
+        {
+          "id": 43,
+          "key": "name-043",
+          "asset": "lilypatch/th07/spells/name-043.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "5FD47FDE393F45AFD8B176A4137C94A971EEFA1DE767C4CCAA72907DD9832D78"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "original",
+              "stream": 56,
+              "offset": 41400,
+              "instruction_sha256": "A6F51F62A76E4A53F4E6582802BE36583CAA2B0399511D306A4F3D5C2BEA2901"
+            },
+            {
+              "resource": "data/ecldata3.ecl",
+              "role": "skipgame",
+              "stream": 56,
+              "offset": 40648,
+              "instruction_sha256": "A6F51F62A76E4A53F4E6582802BE36583CAA2B0399511D306A4F3D5C2BEA2901"
+            }
+          ]
+        },
+        {
+          "id": 44,
+          "key": "name-044",
+          "asset": "lilypatch/th07/spells/name-044.json",
+          "original_guard": {
+            "byte_length": 35,
+            "sha256": "AAE3F25BFDA0C6846AC832C03F56EC7B0C8DDEEBDA232613568A3578665B2A47"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 121,
+              "offset": 75432,
+              "instruction_sha256": "3E9433B178548D6E49F2F9C35A39221DEA6C830F879F8BC12C4B75AB3CAC6ACB"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 121,
+              "offset": 75432,
+              "instruction_sha256": "3E9433B178548D6E49F2F9C35A39221DEA6C830F879F8BC12C4B75AB3CAC6ACB"
+            }
+          ]
+        },
+        {
+          "id": 45,
+          "key": "name-045",
+          "asset": "lilypatch/th07/spells/name-045.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "D921938DE928A25919BEF0E1A192110FB9DE107B8E5E703AF2F02F4FE69A564C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 121,
+              "offset": 75496,
+              "instruction_sha256": "6332D30B757640D797CDA5E54EF8780926F91E0D020719D30ADFE5ACDA736E27"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 121,
+              "offset": 75496,
+              "instruction_sha256": "6332D30B757640D797CDA5E54EF8780926F91E0D020719D30ADFE5ACDA736E27"
+            }
+          ]
+        },
+        {
+          "id": 46,
+          "key": "name-046",
+          "asset": "lilypatch/th07/spells/name-046.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "0B389D456725E7FBA560ED59175EEFB22A1315BE3536F7AD20357B563AE268BC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 121,
+              "offset": 75560,
+              "instruction_sha256": "141B4BC716FB1D9E09428F80880F2F4DDA172BE582F79292D7B86EAFACD442F4"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 121,
+              "offset": 75560,
+              "instruction_sha256": "141B4BC716FB1D9E09428F80880F2F4DDA172BE582F79292D7B86EAFACD442F4"
+            }
+          ]
+        },
+        {
+          "id": 47,
+          "key": "name-047",
+          "asset": "lilypatch/th07/spells/name-047.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "B718910A59EB783CB9A59B87434610BC7A75416FEFD6A91733E40E07C03D841C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 121,
+              "offset": 75624,
+              "instruction_sha256": "45F4D03F5713FD2B3320FC251977F3DCDA54FB0C97F920ABC6F1B7B6E027B033"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 121,
+              "offset": 75624,
+              "instruction_sha256": "45F4D03F5713FD2B3320FC251977F3DCDA54FB0C97F920ABC6F1B7B6E027B033"
+            }
+          ]
+        },
+        {
+          "id": 48,
+          "key": "name-048",
+          "asset": "lilypatch/th07/spells/name-048.json",
+          "original_guard": {
+            "byte_length": 39,
+            "sha256": "DB4E35806304B82FDCE2CA900FABD8675F7BC1FE196ABE2ECC0E892BD0012FC6"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 127,
+              "offset": 81656,
+              "instruction_sha256": "E6FF46B32C0846F3C20EEC1CDA725719B412070AA8B7DCF0FA445E8EE2C19DC4"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 127,
+              "offset": 81656,
+              "instruction_sha256": "E6FF46B32C0846F3C20EEC1CDA725719B412070AA8B7DCF0FA445E8EE2C19DC4"
+            }
+          ]
+        },
+        {
+          "id": 49,
+          "key": "name-049",
+          "asset": "lilypatch/th07/spells/name-049.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "E8CC97E534C51FE6FD9DE63A29749DF03D6AD491E1FCB8F8019B54E5FB786336"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 127,
+              "offset": 81720,
+              "instruction_sha256": "89C15EB9F55F1608900BB42D1EBFF94944BBA7E1325C93DE7390FFF434F21DD5"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 127,
+              "offset": 81720,
+              "instruction_sha256": "89C15EB9F55F1608900BB42D1EBFF94944BBA7E1325C93DE7390FFF434F21DD5"
+            }
+          ]
+        },
+        {
+          "id": 50,
+          "key": "name-050",
+          "asset": "lilypatch/th07/spells/name-050.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "8D9E69B755D8403321A2DB6E6126B6808E37C86F4A0F56D607DA9F7AAA44EAC1"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 128,
+              "offset": 84160,
+              "instruction_sha256": "4C49C5CC4422754FA169A1544B3FF50A82DB189F005254561C16AD6487EA46BA"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 128,
+              "offset": 84160,
+              "instruction_sha256": "4C49C5CC4422754FA169A1544B3FF50A82DB189F005254561C16AD6487EA46BA"
+            }
+          ]
+        },
+        {
+          "id": 51,
+          "key": "name-051",
+          "asset": "lilypatch/th07/spells/name-051.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "E82037477F61A7511D6C5F52A6A652F4730F0611AA52DC787E263CFE3E09B1F3"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 128,
+              "offset": 84224,
+              "instruction_sha256": "C74E7C11B8B72CFB4E851E6EF959B94CBCF9BEBD80FFF783C2C7C7B0481F428C"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 128,
+              "offset": 84224,
+              "instruction_sha256": "C74E7C11B8B72CFB4E851E6EF959B94CBCF9BEBD80FFF783C2C7C7B0481F428C"
+            }
+          ]
+        },
+        {
+          "id": 52,
+          "key": "name-052",
+          "asset": "lilypatch/th07/spells/name-052.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "CFDA1DAAB8685EB7ECC955CF2CA57FB709787D6FA0EA53D9707C0ED9AE3361E5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 138,
+              "offset": 95220,
+              "instruction_sha256": "038DA04A1811F676F0F8DB1177B8E6B6EB857AA3847D433642ABBC55F08E030B"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 138,
+              "offset": 95220,
+              "instruction_sha256": "038DA04A1811F676F0F8DB1177B8E6B6EB857AA3847D433642ABBC55F08E030B"
+            }
+          ]
+        },
+        {
+          "id": 53,
+          "key": "name-053",
+          "asset": "lilypatch/th07/spells/name-053.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "A9696D2F2AFBFA2FAEFA7BC5E5340AEFC9F4610DF03709A55EFFFB6DA77436AE"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 138,
+              "offset": 95284,
+              "instruction_sha256": "46657733E0A758DF8330FA5B369C44A07A3F560723AFAEDF6F1713C3148DDEC1"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 138,
+              "offset": 95284,
+              "instruction_sha256": "46657733E0A758DF8330FA5B369C44A07A3F560723AFAEDF6F1713C3148DDEC1"
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "key": "name-054",
+          "asset": "lilypatch/th07/spells/name-054.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "2BE7B4D29EE732F84F5E30E3A9C9AB8EE0136C6342C24A676FE0C7BB19F18876"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 138,
+              "offset": 95348,
+              "instruction_sha256": "E93420049B78C04BE6C8993399BD63BE40C2B504CC7E9DBD0FD0D46EC0349496"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 138,
+              "offset": 95348,
+              "instruction_sha256": "E93420049B78C04BE6C8993399BD63BE40C2B504CC7E9DBD0FD0D46EC0349496"
+            }
+          ]
+        },
+        {
+          "id": 55,
+          "key": "name-055",
+          "asset": "lilypatch/th07/spells/name-055.json",
+          "original_guard": {
+            "byte_length": 38,
+            "sha256": "B2E5C6CCC770BFFC3BE898DF93F4C6745F6C10ED74CF74F918F1B4926911369B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 138,
+              "offset": 95412,
+              "instruction_sha256": "9A3E502AA27E910C6F60A4B0E6ABF967862CBD81F51AA7DAB3E593770EAFD78A"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 138,
+              "offset": 95412,
+              "instruction_sha256": "9A3E502AA27E910C6F60A4B0E6ABF967862CBD81F51AA7DAB3E593770EAFD78A"
+            }
+          ]
+        },
+        {
+          "id": 56,
+          "key": "name-056",
+          "asset": "lilypatch/th07/spells/name-056.json",
+          "original_guard": {
+            "byte_length": 33,
+            "sha256": "A755930E2D1C25E7C5445BAF97A1D4521D547F2745D2B9734CDFD80817D60CFB"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 145,
+              "offset": 103472,
+              "instruction_sha256": "9FDED42C390CDDD04EAEFCD281DD1F24D56D16DC83D86D376679E47BFD83B9D0"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 145,
+              "offset": 103472,
+              "instruction_sha256": "9FDED42C390CDDD04EAEFCD281DD1F24D56D16DC83D86D376679E47BFD83B9D0"
+            }
+          ]
+        },
+        {
+          "id": 57,
+          "key": "name-057",
+          "asset": "lilypatch/th07/spells/name-057.json",
+          "original_guard": {
+            "byte_length": 26,
+            "sha256": "7341A8DE671F512B09EF0FBE2360559FB850DBF7EC7E5377DDED626F52D43CE4"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 145,
+              "offset": 103536,
+              "instruction_sha256": "B2B0A1A75B2DEC8D1ACFC682411082598D1E3273AD5EEA2000150148C4F1A9A8"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 145,
+              "offset": 103536,
+              "instruction_sha256": "B2B0A1A75B2DEC8D1ACFC682411082598D1E3273AD5EEA2000150148C4F1A9A8"
+            }
+          ]
+        },
+        {
+          "id": 58,
+          "key": "name-058",
+          "asset": "lilypatch/th07/spells/name-058.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "2843B1A57E18BDA683BDCED9329ECC950F8F16EBCC125E99C37D5FC6EF5751FF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 145,
+              "offset": 103600,
+              "instruction_sha256": "53991BBFAC08C6F374F07C00217E9FEFB332E018FD7EE20C67392B7F045C3DA3"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 145,
+              "offset": 103600,
+              "instruction_sha256": "53991BBFAC08C6F374F07C00217E9FEFB332E018FD7EE20C67392B7F045C3DA3"
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "key": "name-059",
+          "asset": "lilypatch/th07/spells/name-059.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "0E50A8534BE37089DED91089B0E5E548ABD9149C9C3838FD8D7D0FB56CFD9E4E"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 145,
+              "offset": 103664,
+              "instruction_sha256": "F12367319F4160C5E53F1B1AB6400832F301084E80E2C736E9EBBBDD66978458"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 145,
+              "offset": 103664,
+              "instruction_sha256": "F12367319F4160C5E53F1B1AB6400832F301084E80E2C736E9EBBBDD66978458"
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "key": "name-060",
+          "asset": "lilypatch/th07/spells/name-060.json",
+          "original_guard": {
+            "byte_length": 35,
+            "sha256": "EE8E799059B25DCC26A8CFE2BE65C6B1A3BDC2EA4BE702094FE9C88B08F227EF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 132,
+              "offset": 88708,
+              "instruction_sha256": "D322048FD47E897809639E64B3D47F902A7983C0262132E16A654B55D74C3B9D"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 132,
+              "offset": 88708,
+              "instruction_sha256": "D322048FD47E897809639E64B3D47F902A7983C0262132E16A654B55D74C3B9D"
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "key": "name-061",
+          "asset": "lilypatch/th07/spells/name-061.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "DCBD9D2FFA4FCD2C1BB41630D0AD11380E78181D021228B72D243937E79DDE38"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 132,
+              "offset": 88772,
+              "instruction_sha256": "AEB45194FF9355B20397B485B3844585233E2040C55819A56793CC5A389056BD"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 132,
+              "offset": 88772,
+              "instruction_sha256": "AEB45194FF9355B20397B485B3844585233E2040C55819A56793CC5A389056BD"
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "key": "name-062",
+          "asset": "lilypatch/th07/spells/name-062.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "A909194D5E86704BC47295B92D8D081FBA870547B1EBF2E48E2965486027B82A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 133,
+              "offset": 90808,
+              "instruction_sha256": "1F28C48037272F635CD5FBE8FD991B244D0D4DFDDCBEF8F718D57A730C067093"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 133,
+              "offset": 90808,
+              "instruction_sha256": "1F28C48037272F635CD5FBE8FD991B244D0D4DFDDCBEF8F718D57A730C067093"
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "key": "name-063",
+          "asset": "lilypatch/th07/spells/name-063.json",
+          "original_guard": {
+            "byte_length": 42,
+            "sha256": "E14478255A768885394EFF48A9FE6CE82D6AF631C945D90313D5EFA6BCEDD26C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 133,
+              "offset": 90872,
+              "instruction_sha256": "C9202C043C1F076FFF3736DFE9128E1337DB075D7E5335CB500F8C5CEFE15E8C"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 133,
+              "offset": 90872,
+              "instruction_sha256": "C9202C043C1F076FFF3736DFE9128E1337DB075D7E5335CB500F8C5CEFE15E8C"
+            }
+          ]
+        },
+        {
+          "id": 64,
+          "key": "name-064",
+          "asset": "lilypatch/th07/spells/name-064.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "54010EC63BD792090D6530F91C02001A9EB773BC85C4A506A7EABD5575B23909"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 135,
+              "offset": 92540,
+              "instruction_sha256": "5894B1AD149526B2FEB464B93EBE962695481040EB8634E94DD2ADD094C78CC8"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 135,
+              "offset": 92540,
+              "instruction_sha256": "5894B1AD149526B2FEB464B93EBE962695481040EB8634E94DD2ADD094C78CC8"
+            }
+          ]
+        },
+        {
+          "id": 65,
+          "key": "name-065",
+          "asset": "lilypatch/th07/spells/name-065.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "E7841D1F07172F6E796954F614E817F61D375A73C9F7B869A79E8CDA0CEFDC58"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 135,
+              "offset": 92604,
+              "instruction_sha256": "BFD9920EC4CEF34E7E0E63E37D9ABA2C89847DD269498ED2F54606ECCF739A30"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 135,
+              "offset": 92604,
+              "instruction_sha256": "BFD9920EC4CEF34E7E0E63E37D9ABA2C89847DD269498ED2F54606ECCF739A30"
+            }
+          ]
+        },
+        {
+          "id": 66,
+          "key": "name-066",
+          "asset": "lilypatch/th07/spells/name-066.json",
+          "original_guard": {
+            "byte_length": 36,
+            "sha256": "563F79C5A5904BDB76E40541BD0FB0C1FF0C5B4F3DD4BDD5F6ADAD813CD98C48"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 135,
+              "offset": 92668,
+              "instruction_sha256": "9E2678D46C8E75ECF097FEBF38A2D8657751BC1E992E27AEADDD4A2CF4E8F145"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 135,
+              "offset": 92668,
+              "instruction_sha256": "9E2678D46C8E75ECF097FEBF38A2D8657751BC1E992E27AEADDD4A2CF4E8F145"
+            }
+          ]
+        },
+        {
+          "id": 67,
+          "key": "name-067",
+          "asset": "lilypatch/th07/spells/name-067.json",
+          "original_guard": {
+            "byte_length": 36,
+            "sha256": "5C7E27E7FB33B95666C7114F97440A910DD584F6D7EDA725EE1EC6D90F70E8C7"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "original",
+              "stream": 135,
+              "offset": 92732,
+              "instruction_sha256": "10429A4620A5255FD71DD74BBADBD91DE79BABCC0A048EC9A4347A82D3516353"
+            },
+            {
+              "resource": "data/ecldata4.ecl",
+              "role": "skipgame",
+              "stream": 135,
+              "offset": 92732,
+              "instruction_sha256": "10429A4620A5255FD71DD74BBADBD91DE79BABCC0A048EC9A4347A82D3516353"
+            }
+          ]
+        },
+        {
+          "id": 68,
+          "key": "name-068",
+          "asset": "lilypatch/th07/spells/name-068.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "73A8F193EDEE564E2B0DB9D9F45720BF8701640D10B08C46F6444FAA5C37047B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 17788,
+              "instruction_sha256": "E21F54F53BAEBC70C82B800DCA3E4471C40E139B3E6665B4CA488B91A97E61D2"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 17788,
+              "instruction_sha256": "E21F54F53BAEBC70C82B800DCA3E4471C40E139B3E6665B4CA488B91A97E61D2"
+            }
+          ]
+        },
+        {
+          "id": 69,
+          "key": "name-069",
+          "asset": "lilypatch/th07/spells/name-069.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "C76E65745C3D912FCE8F99C0BF025C13626241C2DA18B54AA6A116929B89D852"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 18116,
+              "instruction_sha256": "E00437AB0C613D205704823F8355C6C91D6CEC485DBCF689A1F85285A373FFB3"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 18116,
+              "instruction_sha256": "E00437AB0C613D205704823F8355C6C91D6CEC485DBCF689A1F85285A373FFB3"
+            }
+          ]
+        },
+        {
+          "id": 70,
+          "key": "name-070",
+          "asset": "lilypatch/th07/spells/name-070.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "071981E4C84DA9A83F5677A19F54AFEB5DA557DD24BCE3126D120C13DFDFEBED"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 18444,
+              "instruction_sha256": "BC67C398EAF7CC6F607903C5ACFCDA0418C0DC94406411F2C6A4942A269DFD67"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 18444,
+              "instruction_sha256": "BC67C398EAF7CC6F607903C5ACFCDA0418C0DC94406411F2C6A4942A269DFD67"
+            }
+          ]
+        },
+        {
+          "id": 71,
+          "key": "name-071",
+          "asset": "lilypatch/th07/spells/name-071.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "F02698201301C9296C5B24B56758C4AFA0DFF63CF2D1A4C8848BB9C4F9E352A3"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 42,
+              "offset": 18744,
+              "instruction_sha256": "E65630AE3856BF3468B8F66EA15EAB42E1D742DECF22B41E3E08F9880DB8330F"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 42,
+              "offset": 18744,
+              "instruction_sha256": "E65630AE3856BF3468B8F66EA15EAB42E1D742DECF22B41E3E08F9880DB8330F"
+            }
+          ]
+        },
+        {
+          "id": 72,
+          "key": "name-072",
+          "asset": "lilypatch/th07/spells/name-072.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "AE9F607805CCD42A89F1CE04A2AA303ABEBA685244D089C7821B8AAC47AAA9E1"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 57,
+              "offset": 30412,
+              "instruction_sha256": "EE00A3B3C9E3186C61044DEF11A0352875871DB3362EAAFA014D73F97245BF47"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 57,
+              "offset": 30412,
+              "instruction_sha256": "EE00A3B3C9E3186C61044DEF11A0352875871DB3362EAAFA014D73F97245BF47"
+            }
+          ]
+        },
+        {
+          "id": 73,
+          "key": "name-073",
+          "asset": "lilypatch/th07/spells/name-073.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "3877F9F85A617AA1C8FF7A8288FB50F8BFACB86104CA560BE17FEA9554A9B9E5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 57,
+              "offset": 30740,
+              "instruction_sha256": "C5368969050D9CBA680FD7DB7CC575FD317CC2556B6D3F5C0C881B8A31022815"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 57,
+              "offset": 30740,
+              "instruction_sha256": "C5368969050D9CBA680FD7DB7CC575FD317CC2556B6D3F5C0C881B8A31022815"
+            }
+          ]
+        },
+        {
+          "id": 74,
+          "key": "name-074",
+          "asset": "lilypatch/th07/spells/name-074.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "B6AF1129A1633E436869164F31685B88166660ED66F1045D2A2BCBEC239D6213"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 57,
+              "offset": 31068,
+              "instruction_sha256": "E155240795FECDF75DE951B1BE701B9539093D69D96F2B5D89606F9C1453B1AA"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 57,
+              "offset": 31068,
+              "instruction_sha256": "E155240795FECDF75DE951B1BE701B9539093D69D96F2B5D89606F9C1453B1AA"
+            }
+          ]
+        },
+        {
+          "id": 75,
+          "key": "name-075",
+          "asset": "lilypatch/th07/spells/name-075.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "EE027FE9295B89BF154B0A0CED9B1F0EAAE9D91D882F67DDC58CE8D2B2207B85"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 57,
+              "offset": 31396,
+              "instruction_sha256": "89A315269650F5B36DC073329528B155160F3031D897251E7795CB48E5898455"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 57,
+              "offset": 31396,
+              "instruction_sha256": "89A315269650F5B36DC073329528B155160F3031D897251E7795CB48E5898455"
+            }
+          ]
+        },
+        {
+          "id": 76,
+          "key": "name-076",
+          "asset": "lilypatch/th07/spells/name-076.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "DC534DFFBC13D198363548EF023C19FAC88C3DB6BC2CF2B0F6F9407CCA47E484"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 66,
+              "offset": 36124,
+              "instruction_sha256": "31A0D9FE961D7D4542FB5D13F4136CB92DAC43853694B5934D2301B7FBF341B8"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 66,
+              "offset": 36124,
+              "instruction_sha256": "31A0D9FE961D7D4542FB5D13F4136CB92DAC43853694B5934D2301B7FBF341B8"
+            }
+          ]
+        },
+        {
+          "id": 77,
+          "key": "name-077",
+          "asset": "lilypatch/th07/spells/name-077.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "78A8EEB4FF460F8817929BCC622DCFD50A703CAA572FB91255C436134ABDAD0D"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 66,
+              "offset": 36452,
+              "instruction_sha256": "385C58E9DE21DE5679299437C5807BA8CF400F1CC88E491DD59882C9ACB64B94"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 66,
+              "offset": 36452,
+              "instruction_sha256": "385C58E9DE21DE5679299437C5807BA8CF400F1CC88E491DD59882C9ACB64B94"
+            }
+          ]
+        },
+        {
+          "id": 78,
+          "key": "name-078",
+          "asset": "lilypatch/th07/spells/name-078.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "30B2B46B41905763C72B5E79E52FEB0D38E7DEAD6823413AE03DD0EF9DC39A12"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 34164,
+              "instruction_sha256": "8B98A3AC8F681D93DCC189FDDABF169B8F12B9DC8567C1B4A2256BE82FE7D548"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 34164,
+              "instruction_sha256": "8B98A3AC8F681D93DCC189FDDABF169B8F12B9DC8567C1B4A2256BE82FE7D548"
+            }
+          ]
+        },
+        {
+          "id": 79,
+          "key": "name-079",
+          "asset": "lilypatch/th07/spells/name-079.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "53C1FFDCCD98E33BD4FC187533D729102EA7BC4944BFCA6E79BCEC4E38E621A9"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 34492,
+              "instruction_sha256": "79A60E19D8DE1C55F0D2569C66683A23DA229741A6BF98E01CE05F22462E5911"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 34492,
+              "instruction_sha256": "79A60E19D8DE1C55F0D2569C66683A23DA229741A6BF98E01CE05F22462E5911"
+            }
+          ]
+        },
+        {
+          "id": 80,
+          "key": "name-080",
+          "asset": "lilypatch/th07/spells/name-080.json",
+          "original_guard": {
+            "byte_length": 25,
+            "sha256": "40013F8701648A20E447F19352EC997C0F11795F16D7F31C3966CA397FE713FF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 70,
+              "offset": 38404,
+              "instruction_sha256": "197388ED51373CE05DD86EF31EEDEAD169EB0153D996679F6459972CC7B52BAD"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 70,
+              "offset": 38404,
+              "instruction_sha256": "197388ED51373CE05DD86EF31EEDEAD169EB0153D996679F6459972CC7B52BAD"
+            }
+          ]
+        },
+        {
+          "id": 81,
+          "key": "name-081",
+          "asset": "lilypatch/th07/spells/name-081.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "99CFDC076863F310739DB2F2CE4AE623E8C41221AA8107B986726B1CF4A3FF9E"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 70,
+              "offset": 38732,
+              "instruction_sha256": "0FB7BDAC63B47392CF57455F4D2C2AD355102C90017F8DFE147B10FC83A88B39"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 70,
+              "offset": 38732,
+              "instruction_sha256": "0FB7BDAC63B47392CF57455F4D2C2AD355102C90017F8DFE147B10FC83A88B39"
+            }
+          ]
+        },
+        {
+          "id": 82,
+          "key": "name-082",
+          "asset": "lilypatch/th07/spells/name-082.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "24E33FFDDAFF035EECA9B8D3753A721DF84B6FE315E7BE067DCF5B9419298FDD"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 70,
+              "offset": 39060,
+              "instruction_sha256": "4A138312BC191555ADFA77568B10C7971081E4E4CE0B46326E343B35B4B8B5A6"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 70,
+              "offset": 39060,
+              "instruction_sha256": "4A138312BC191555ADFA77568B10C7971081E4E4CE0B46326E343B35B4B8B5A6"
+            }
+          ]
+        },
+        {
+          "id": 83,
+          "key": "name-083",
+          "asset": "lilypatch/th07/spells/name-083.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "9CD36105DBE291808DF0C3F6799074C5272449A4B42E8E14B9239273D4FA267F"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 70,
+              "offset": 39388,
+              "instruction_sha256": "624ED8DEB589419660893E65D92BBEBE4913C64E041BE6B9384756B3F8F1A5F8"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 70,
+              "offset": 39388,
+              "instruction_sha256": "624ED8DEB589419660893E65D92BBEBE4913C64E041BE6B9384756B3F8F1A5F8"
+            }
+          ]
+        },
+        {
+          "id": 84,
+          "key": "name-084",
+          "asset": "lilypatch/th07/spells/name-084.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "96FEED5D08FF6AA6CFA6F734322B6D2CFCCA1BF9BB20E0B2CF63DE81E8D94D70"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 75,
+              "offset": 41844,
+              "instruction_sha256": "578354F27AB2A0D1075801F4754C71DEBA23F2325CCA25106FBB174B90436C60"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 75,
+              "offset": 41844,
+              "instruction_sha256": "578354F27AB2A0D1075801F4754C71DEBA23F2325CCA25106FBB174B90436C60"
+            }
+          ]
+        },
+        {
+          "id": 85,
+          "key": "name-085",
+          "asset": "lilypatch/th07/spells/name-085.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "2A182C3A9D1A9257CEDCCB691FCC787A0D088900ED9D8DDA60003C17BA18CF3F"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 75,
+              "offset": 42172,
+              "instruction_sha256": "905BBAB7C83A96B7952E606AA90712749507CD46C836C5521A0A1DB271DEC490"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 75,
+              "offset": 42172,
+              "instruction_sha256": "905BBAB7C83A96B7952E606AA90712749507CD46C836C5521A0A1DB271DEC490"
+            }
+          ]
+        },
+        {
+          "id": 86,
+          "key": "name-086",
+          "asset": "lilypatch/th07/spells/name-086.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "B89A534B2F04BFA2C1F2F43B4152CD77F29F90EF142B59D55D886125052A4A2E"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 75,
+              "offset": 42500,
+              "instruction_sha256": "CC82ADBBFAFA37CA859E3E3AC3AA844073BE80CA5EB52AF52E26D187065158DA"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 75,
+              "offset": 42500,
+              "instruction_sha256": "CC82ADBBFAFA37CA859E3E3AC3AA844073BE80CA5EB52AF52E26D187065158DA"
+            }
+          ]
+        },
+        {
+          "id": 87,
+          "key": "name-087",
+          "asset": "lilypatch/th07/spells/name-087.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "90014B7246749BC23CF7A6B0E815CD3DFF6E1BF4FB014FBA5767ADB8B2064123"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "original",
+              "stream": 75,
+              "offset": 42828,
+              "instruction_sha256": "7664D698D095DF19F0D2B96ECE28669A3CEB6EA3E60AE9C50E1E97AE820874D3"
+            },
+            {
+              "resource": "data/ecldata5.ecl",
+              "role": "skipgame",
+              "stream": 75,
+              "offset": 42828,
+              "instruction_sha256": "7664D698D095DF19F0D2B96ECE28669A3CEB6EA3E60AE9C50E1E97AE820874D3"
+            }
+          ]
+        },
+        {
+          "id": 88,
+          "key": "name-088",
+          "asset": "lilypatch/th07/spells/name-088.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "0DB636E9E84E51F2B1F4D56806823071C9B397B77B57DB8344E7E5B7E1EE3E28"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 23,
+              "offset": 9272,
+              "instruction_sha256": "3EC16939E6D3A4CBBD4D4EE313AB3220665C04600143F2C094DBF1BDABE45787"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 23,
+              "offset": 9272,
+              "instruction_sha256": "3EC16939E6D3A4CBBD4D4EE313AB3220665C04600143F2C094DBF1BDABE45787"
+            }
+          ]
+        },
+        {
+          "id": 89,
+          "key": "name-089",
+          "asset": "lilypatch/th07/spells/name-089.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "6D62A671F1D14CF60E684FE176314F14AD1D3E478CBB5A93C4B812737D775307"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 23,
+              "offset": 9600,
+              "instruction_sha256": "CA5F8299B8FF35F24464FBD9D7AA0E07D1DFC8212659DA3935EA9C1BDA231792"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 23,
+              "offset": 9600,
+              "instruction_sha256": "CA5F8299B8FF35F24464FBD9D7AA0E07D1DFC8212659DA3935EA9C1BDA231792"
+            }
+          ]
+        },
+        {
+          "id": 90,
+          "key": "name-090",
+          "asset": "lilypatch/th07/spells/name-090.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "495E653ADB8E843BD7FFB305F5274F5CFB11E40C67BC3180F4112A7E6485FD4C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 23,
+              "offset": 9928,
+              "instruction_sha256": "E7BD05D503177E6B4887F99F421A13AEB036CD8D311DB3881B42C0174969610A"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 23,
+              "offset": 9928,
+              "instruction_sha256": "E7BD05D503177E6B4887F99F421A13AEB036CD8D311DB3881B42C0174969610A"
+            }
+          ]
+        },
+        {
+          "id": 91,
+          "key": "name-091",
+          "asset": "lilypatch/th07/spells/name-091.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "78DBE89B447A20391D51A4BFA41AA5A5A948512EE2FFB7A587C8FA9E7DDE893A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 23,
+              "offset": 10228,
+              "instruction_sha256": "BEFB8A4341F2A83C8A667EE78F2A45A609EB39A5FDBD675936DE9FDC6D30A1C9"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 23,
+              "offset": 10228,
+              "instruction_sha256": "BEFB8A4341F2A83C8A667EE78F2A45A609EB39A5FDBD675936DE9FDC6D30A1C9"
+            }
+          ]
+        },
+        {
+          "id": 92,
+          "key": "name-092",
+          "asset": "lilypatch/th07/spells/name-092.json",
+          "original_guard": {
+            "byte_length": 29,
+            "sha256": "CCA1B4DC472CCDC22DC781A549E932D1E53A0FC9D3BB647F05810E9A1FBAE9D5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 43,
+              "offset": 24880,
+              "instruction_sha256": "97543A4B4C714828526F8F69341CBEC037C13B18421C466ED5A04EE4275122D8"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 43,
+              "offset": 24880,
+              "instruction_sha256": "97543A4B4C714828526F8F69341CBEC037C13B18421C466ED5A04EE4275122D8"
+            }
+          ]
+        },
+        {
+          "id": 93,
+          "key": "name-093",
+          "asset": "lilypatch/th07/spells/name-093.json",
+          "original_guard": {
+            "byte_length": 21,
+            "sha256": "00154D11BC4D8AF0A632BFCDEAFF3D5999578B22C25C08DF013BCE6E9C0B6D1A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 43,
+              "offset": 25208,
+              "instruction_sha256": "14B66EBC6C82DBC54ACDDA54B377777F41FA46540F98CB3B456264B40DD90A0D"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 43,
+              "offset": 25208,
+              "instruction_sha256": "14B66EBC6C82DBC54ACDDA54B377777F41FA46540F98CB3B456264B40DD90A0D"
+            }
+          ]
+        },
+        {
+          "id": 94,
+          "key": "name-094",
+          "asset": "lilypatch/th07/spells/name-094.json",
+          "original_guard": {
+            "byte_length": 25,
+            "sha256": "9BE8E2C86ADD28529528647F9E79ED52E7E8B2086FBF6D9FEFCCEFC56F090E7A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 43,
+              "offset": 25536,
+              "instruction_sha256": "13D3C7F9F96D709DAF69001A128C644F46EEDF7FF8B82D4E79FB61D4EE313376"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 43,
+              "offset": 25536,
+              "instruction_sha256": "13D3C7F9F96D709DAF69001A128C644F46EEDF7FF8B82D4E79FB61D4EE313376"
+            }
+          ]
+        },
+        {
+          "id": 95,
+          "key": "name-095",
+          "asset": "lilypatch/th07/spells/name-095.json",
+          "original_guard": {
+            "byte_length": 21,
+            "sha256": "0E894271A78DE7AE30C39CF7367C0AEFE27E3C9039ADDDB878BEA352ADD2A6FD"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 43,
+              "offset": 25864,
+              "instruction_sha256": "A32DE7A299C32BC2AD1C9AAC92A9D9F2530B23E69DC058C2D980D59CAF8C7258"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 43,
+              "offset": 25864,
+              "instruction_sha256": "A32DE7A299C32BC2AD1C9AAC92A9D9F2530B23E69DC058C2D980D59CAF8C7258"
+            }
+          ]
+        },
+        {
+          "id": 96,
+          "key": "name-096",
+          "asset": "lilypatch/th07/spells/name-096.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "A02A4570DC0594EC1E7D587CC168A8AF65798CD8DCACB8E2E05713CFB4BE89D9"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 31288,
+              "instruction_sha256": "2FE353F82BABA8307F9D9C25135046FCB86169ED7816190A71C2557DAE118B6A"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 31288,
+              "instruction_sha256": "2FE353F82BABA8307F9D9C25135046FCB86169ED7816190A71C2557DAE118B6A"
+            }
+          ]
+        },
+        {
+          "id": 97,
+          "key": "name-097",
+          "asset": "lilypatch/th07/spells/name-097.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "E4DFDFF9F9754CABC2E3AEDADC6B348B555522821A42D15204140E45791E5AD0"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 31616,
+              "instruction_sha256": "6013B453C21AB19865A42626517D98ACA79F11F4B135B3429EC05FD48322B2B4"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 31616,
+              "instruction_sha256": "6013B453C21AB19865A42626517D98ACA79F11F4B135B3429EC05FD48322B2B4"
+            }
+          ]
+        },
+        {
+          "id": 98,
+          "key": "name-098",
+          "asset": "lilypatch/th07/spells/name-098.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "90802B3EF53836378956E539F8B3C05A60A71F82B4D70CBEEE82AB66900B5F70"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 31944,
+              "instruction_sha256": "0C8F9CE25CC21B80C8CCFAE8624B60FBAA97A3C0B39BC06D73D429639AB7255C"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 31944,
+              "instruction_sha256": "0C8F9CE25CC21B80C8CCFAE8624B60FBAA97A3C0B39BC06D73D429639AB7255C"
+            }
+          ]
+        },
+        {
+          "id": 99,
+          "key": "name-099",
+          "asset": "lilypatch/th07/spells/name-099.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "9CA15A01403B0CD6A355A74B23CA495AC3086C018A0EC8B7B7B5D222A1EE2C6D"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 50,
+              "offset": 32272,
+              "instruction_sha256": "22F862DA64807B2DD6C8856BD625DB0E3B245F9C77952E10E8CEB6CD41EC44D2"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 50,
+              "offset": 32272,
+              "instruction_sha256": "22F862DA64807B2DD6C8856BD625DB0E3B245F9C77952E10E8CEB6CD41EC44D2"
+            }
+          ]
+        },
+        {
+          "id": 100,
+          "key": "name-100",
+          "asset": "lilypatch/th07/spells/name-100.json",
+          "original_guard": {
+            "byte_length": 26,
+            "sha256": "6181FD942FA99DB5E7C75BA5DE1A69645625D2966E2590D17E39C59558B09BE7"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 34352,
+              "instruction_sha256": "58D202AC68F552A4FCFDE1F4B5B2F1E2525A1E904CE460F118C57AA740D08C47"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 34352,
+              "instruction_sha256": "58D202AC68F552A4FCFDE1F4B5B2F1E2525A1E904CE460F118C57AA740D08C47"
+            }
+          ]
+        },
+        {
+          "id": 101,
+          "key": "name-101",
+          "asset": "lilypatch/th07/spells/name-101.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "F134B74F515D3A637F8BAC2D64BB2853C0C91EB6056AD96EDD603978FBA62771"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 34680,
+              "instruction_sha256": "BC080CACFD3E696F9A7E97C4367849BEB98267F3B645A233208E175CDFA74A65"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 34680,
+              "instruction_sha256": "BC080CACFD3E696F9A7E97C4367849BEB98267F3B645A233208E175CDFA74A65"
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "key": "name-102",
+          "asset": "lilypatch/th07/spells/name-102.json",
+          "original_guard": {
+            "byte_length": 36,
+            "sha256": "26F8EE6AC84C2606650A854D0BB2D7948817A65C990C9735D7F78E090CC95104"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 35008,
+              "instruction_sha256": "B6EADFE697C0E09CC1F56BB8AB72EDB6079AD1FCEA0671629A52E38C38B31412"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 35008,
+              "instruction_sha256": "B6EADFE697C0E09CC1F56BB8AB72EDB6079AD1FCEA0671629A52E38C38B31412"
+            }
+          ]
+        },
+        {
+          "id": 103,
+          "key": "name-103",
+          "asset": "lilypatch/th07/spells/name-103.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "2B1817D471499D20D4DD0260E0BFCF1959CB79092B9B2399D462143DB311AB83"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 52,
+              "offset": 35336,
+              "instruction_sha256": "14FBF75C05B68376FA94F69B1369207941887A360DD24F1F76CA70B3E47B2C00"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 52,
+              "offset": 35336,
+              "instruction_sha256": "14FBF75C05B68376FA94F69B1369207941887A360DD24F1F76CA70B3E47B2C00"
+            }
+          ]
+        },
+        {
+          "id": 104,
+          "key": "name-104",
+          "asset": "lilypatch/th07/spells/name-104.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "DF59C943D402BE0D9EA6AA6CAFF72A53DF5D78214EB6973057E9B26162AAB58E"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 55,
+              "offset": 37852,
+              "instruction_sha256": "CF3189FD6A1F3C0D7757C8C477D2A89AFD2A95F4EE85727464444242C6C63CA1"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 55,
+              "offset": 37852,
+              "instruction_sha256": "CF3189FD6A1F3C0D7757C8C477D2A89AFD2A95F4EE85727464444242C6C63CA1"
+            }
+          ]
+        },
+        {
+          "id": 105,
+          "key": "name-105",
+          "asset": "lilypatch/th07/spells/name-105.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "BB851C0B496BF35039839BA883873B1F688B00D15AEC4348258E6BD4B5B2E0F4"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 55,
+              "offset": 38180,
+              "instruction_sha256": "10229189A8A7B8F83F67B8EB51E688076EC664A2146EFFDC441C9B65D851AE43"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 55,
+              "offset": 38180,
+              "instruction_sha256": "10229189A8A7B8F83F67B8EB51E688076EC664A2146EFFDC441C9B65D851AE43"
+            }
+          ]
+        },
+        {
+          "id": 106,
+          "key": "name-106",
+          "asset": "lilypatch/th07/spells/name-106.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "4F54C0FE6684CFFCD0057D4E60E3C2C6A3816D44890F224F63669E08F4C3B836"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 55,
+              "offset": 38508,
+              "instruction_sha256": "5E304B5EADB75465060B44EE3978D5FC233C256B2F6527508890CA8DB7CFB135"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 55,
+              "offset": 38508,
+              "instruction_sha256": "5E304B5EADB75465060B44EE3978D5FC233C256B2F6527508890CA8DB7CFB135"
+            }
+          ]
+        },
+        {
+          "id": 107,
+          "key": "name-107",
+          "asset": "lilypatch/th07/spells/name-107.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "08B9952278C78A4C52E8AA7ACAC8CA61435E443D63FCDCA96A575307763448E5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 55,
+              "offset": 38836,
+              "instruction_sha256": "43A49FBFD88E2F67A1EB2B612BFEF32773FA05611F7A831BFD693C5A2050F982"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 55,
+              "offset": 38836,
+              "instruction_sha256": "43A49FBFD88E2F67A1EB2B612BFEF32773FA05611F7A831BFD693C5A2050F982"
+            }
+          ]
+        },
+        {
+          "id": 108,
+          "key": "name-108",
+          "asset": "lilypatch/th07/spells/name-108.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "05A93034A68635987B789D139D24985889787F87B1B14B3D4713888D11E64E6A"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 42552,
+              "instruction_sha256": "28E2297AAEAD788B284F603F9FC6CCD04B80D773C6539C78FAE0294DB36FEF19"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 42552,
+              "instruction_sha256": "28E2297AAEAD788B284F603F9FC6CCD04B80D773C6539C78FAE0294DB36FEF19"
+            }
+          ]
+        },
+        {
+          "id": 109,
+          "key": "name-109",
+          "asset": "lilypatch/th07/spells/name-109.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "04CA247DD72B906F8DE17C8754D20314663AD7657E9575FABACDD0AAB80721BC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 42880,
+              "instruction_sha256": "9E1550EA06330FB230C6C4F897BB089CFBCCBA3B439AA372C4DC1E0C1D07620D"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 42880,
+              "instruction_sha256": "9E1550EA06330FB230C6C4F897BB089CFBCCBA3B439AA372C4DC1E0C1D07620D"
+            }
+          ]
+        },
+        {
+          "id": 110,
+          "key": "name-110",
+          "asset": "lilypatch/th07/spells/name-110.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "F590AAC00B38E8E14A112817F3D8680F7D18B33AB6F73EC986BA9C05D61026FA"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 43208,
+              "instruction_sha256": "538CCE7BC6846F9A652BD0E45AB153D464C0581469CEF900F5736347681D1A0F"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 43208,
+              "instruction_sha256": "538CCE7BC6846F9A652BD0E45AB153D464C0581469CEF900F5736347681D1A0F"
+            }
+          ]
+        },
+        {
+          "id": 111,
+          "key": "name-111",
+          "asset": "lilypatch/th07/spells/name-111.json",
+          "original_guard": {
+            "byte_length": 31,
+            "sha256": "22AA0E51378F6539509ADCE5A99B23C64CCF8594C7A40141E958FDA9C52BDEF1"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 43536,
+              "instruction_sha256": "A6560B2BECC07C45895F7DB7198F19BB42A1FC3DD67BE01665F6D5E4E22205A4"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 43536,
+              "instruction_sha256": "A6560B2BECC07C45895F7DB7198F19BB42A1FC3DD67BE01665F6D5E4E22205A4"
+            }
+          ]
+        },
+        {
+          "id": 112,
+          "key": "name-112",
+          "asset": "lilypatch/th07/spells/name-112.json",
+          "original_guard": {
+            "byte_length": 19,
+            "sha256": "E99515467BD9414562CF6FF313BCF1B8DC5195013BA93DD4F3FED070ED33D6F7"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 48104,
+              "instruction_sha256": "BBC0497791A4852E941297650006FBBDAAF070970CAED0A9448B17FAB3499200"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 48104,
+              "instruction_sha256": "BBC0497791A4852E941297650006FBBDAAF070970CAED0A9448B17FAB3499200"
+            }
+          ]
+        },
+        {
+          "id": 113,
+          "key": "name-113",
+          "asset": "lilypatch/th07/spells/name-113.json",
+          "original_guard": {
+            "byte_length": 19,
+            "sha256": "431FEC9A3AC1373CEEB653A94914DDE058F0D81277408FE6DB3C505ACC7BC002"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 48416,
+              "instruction_sha256": "11AEACCC20FB954BC8EA0603169113928ED593260281F263034898008F1865A2"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 48416,
+              "instruction_sha256": "11AEACCC20FB954BC8EA0603169113928ED593260281F263034898008F1865A2"
+            }
+          ]
+        },
+        {
+          "id": 114,
+          "key": "name-114",
+          "asset": "lilypatch/th07/spells/name-114.json",
+          "original_guard": {
+            "byte_length": 19,
+            "sha256": "C11B18BEFBAA7362215703524F2A7094033F3268357B74E4E6177BDFD47C77D4"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 48728,
+              "instruction_sha256": "D8F7261C79DC72742A3E42912FB6A4B19EC325EAC9A0561B7674E653BC652931"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 48728,
+              "instruction_sha256": "D8F7261C79DC72742A3E42912FB6A4B19EC325EAC9A0561B7674E653BC652931"
+            }
+          ]
+        },
+        {
+          "id": 115,
+          "key": "name-115",
+          "asset": "lilypatch/th07/spells/name-115.json",
+          "original_guard": {
+            "byte_length": 19,
+            "sha256": "4AFEF3BAA50FE7B5B45FA0A2ECF48865A7ABD048ED56B11CD7DEB31BFBF522DF"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "original",
+              "stream": 62,
+              "offset": 49040,
+              "instruction_sha256": "7E847E6D27238F2BAF6CDB9DBEB71B6E9F8F9E212102C5ED0DBE6F7961434DF2"
+            },
+            {
+              "resource": "data/ecldata6.ecl",
+              "role": "skipgame",
+              "stream": 62,
+              "offset": 49040,
+              "instruction_sha256": "7E847E6D27238F2BAF6CDB9DBEB71B6E9F8F9E212102C5ED0DBE6F7961434DF2"
+            }
+          ]
+        },
+        {
+          "id": 116,
+          "key": "name-116",
+          "asset": "lilypatch/th07/spells/name-116.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "E6984826706C3C0BFABE478FC33DEB9C5F0D4585A4EE2C831C7B38E9239EC3FC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 58,
+              "offset": 15948,
+              "instruction_sha256": "93F6FB5A3C4A97B2172DD5CD7B8CDF0FD6B9E11B18E7EA1A58ADA100F0622B2E"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 58,
+              "offset": 15948,
+              "instruction_sha256": "93F6FB5A3C4A97B2172DD5CD7B8CDF0FD6B9E11B18E7EA1A58ADA100F0622B2E"
+            }
+          ]
+        },
+        {
+          "id": 117,
+          "key": "name-117",
+          "asset": "lilypatch/th07/spells/name-117.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "097F7A312AA7BC849E71B9278716319C4A7652AE5A01A4420F10EA2446DC143B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 61,
+              "offset": 17328,
+              "instruction_sha256": "AD35421BBFE850C620738E80B67C3E7F887E373988134D779659C9A562851B26"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 61,
+              "offset": 17328,
+              "instruction_sha256": "AD35421BBFE850C620738E80B67C3E7F887E373988134D779659C9A562851B26"
+            }
+          ]
+        },
+        {
+          "id": 118,
+          "key": "name-118",
+          "asset": "lilypatch/th07/spells/name-118.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "F7372D6C2C1344F6296A6B2270E6988F6D06E6AF1E2F142430D145BBFF63EA01"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 85,
+              "offset": 25216,
+              "instruction_sha256": "7E0E9B1BAC58406B051731934618E6350BB06DFF741AE76007FCE10D0E5303A6"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 85,
+              "offset": 25216,
+              "instruction_sha256": "7E0E9B1BAC58406B051731934618E6350BB06DFF741AE76007FCE10D0E5303A6"
+            }
+          ]
+        },
+        {
+          "id": 119,
+          "key": "name-119",
+          "asset": "lilypatch/th07/spells/name-119.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "AF172EE713409EB0F55DC1E7890C2E1807453C612976C6CABCF879C44F0FC12C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 88,
+              "offset": 29712,
+              "instruction_sha256": "97C3742DB8C3F6E3F1656A46A064838B222148C7F194F3950CAD6EA991F503ED"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 88,
+              "offset": 29712,
+              "instruction_sha256": "97C3742DB8C3F6E3F1656A46A064838B222148C7F194F3950CAD6EA991F503ED"
+            }
+          ]
+        },
+        {
+          "id": 120,
+          "key": "name-120",
+          "asset": "lilypatch/th07/spells/name-120.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "77A7F0709A8BDE4BC69A9AB9B7129E09E24C38702D52511C0B912EA9DD0EE25C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 94,
+              "offset": 32848,
+              "instruction_sha256": "D3A6433EE3B9EE6771AFAA94608A8F2CA5CD6767935AAD7B9D53FEF4756760E1"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 94,
+              "offset": 32848,
+              "instruction_sha256": "D3A6433EE3B9EE6771AFAA94608A8F2CA5CD6767935AAD7B9D53FEF4756760E1"
+            }
+          ]
+        },
+        {
+          "id": 121,
+          "key": "name-121",
+          "asset": "lilypatch/th07/spells/name-121.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "3D0EBA2EA56DBC65B1646313227BB6B7BAA21364B4C940A6A9474BC65F111BA3"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 97,
+              "offset": 35696,
+              "instruction_sha256": "FFC36F7228F31ED48ECC38347673B76B3AD7CF4B8DC091CE3280C14A45324786"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 97,
+              "offset": 35696,
+              "instruction_sha256": "FFC36F7228F31ED48ECC38347673B76B3AD7CF4B8DC091CE3280C14A45324786"
+            }
+          ]
+        },
+        {
+          "id": 122,
+          "key": "name-122",
+          "asset": "lilypatch/th07/spells/name-122.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "E6CED6189864959AA1BA5992ADA5383015704ABCD9B2CD498EC30BBB76D37088"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 99,
+              "offset": 37512,
+              "instruction_sha256": "EA181990AF6F6FF11B4B4378266CB80958F1B9331458B76378C537C88E843550"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 99,
+              "offset": 37512,
+              "instruction_sha256": "EA181990AF6F6FF11B4B4378266CB80958F1B9331458B76378C537C88E843550"
+            }
+          ]
+        },
+        {
+          "id": 123,
+          "key": "name-123",
+          "asset": "lilypatch/th07/spells/name-123.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "31E890709C5FBAB5F3E4AD620AA6773BFE758580A270C65027236B64BD519D02"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 101,
+              "offset": 38812,
+              "instruction_sha256": "37B38D0046799B3A652F2D866C9584A28D36ABE693759D9E6673840904BCAB8E"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 101,
+              "offset": 38812,
+              "instruction_sha256": "37B38D0046799B3A652F2D866C9584A28D36ABE693759D9E6673840904BCAB8E"
+            }
+          ]
+        },
+        {
+          "id": 124,
+          "key": "name-124",
+          "asset": "lilypatch/th07/spells/name-124.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "50A32BF4853B179C4FCF62494883ABB4E919531E1DF1F83C0D4C944E26A7FF04"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 106,
+              "offset": 43228,
+              "instruction_sha256": "AB0457BF4C8A367D7AA383B5E6B633A9661FFFBA48A46C678A1F41C0EE7FA4BB"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 106,
+              "offset": 43228,
+              "instruction_sha256": "AB0457BF4C8A367D7AA383B5E6B633A9661FFFBA48A46C678A1F41C0EE7FA4BB"
+            }
+          ]
+        },
+        {
+          "id": 125,
+          "key": "name-125",
+          "asset": "lilypatch/th07/spells/name-125.json",
+          "original_guard": {
+            "byte_length": 10,
+            "sha256": "106AF3EFC0940B33AE238A00598B32B2BBFE62CA58120FF397F77C44C466E697"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 110,
+              "offset": 45176,
+              "instruction_sha256": "57FDC44D11590B45B6E33FE6CF6BCE4A23695E2A6E0584B2595CCC39AC7792DB"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 110,
+              "offset": 45176,
+              "instruction_sha256": "57FDC44D11590B45B6E33FE6CF6BCE4A23695E2A6E0584B2595CCC39AC7792DB"
+            }
+          ]
+        },
+        {
+          "id": 126,
+          "key": "name-126",
+          "asset": "lilypatch/th07/spells/name-126.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "E1E9BE7CA794603F45E8DA69C6CA48121D4BABFB27D1F2DB88D1A82993070183"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 115,
+              "offset": 47464,
+              "instruction_sha256": "5B3C24E752BE539C062495BE47FA98CFCC72019596D1EE6E2B4482B228BE7FDB"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 115,
+              "offset": 47464,
+              "instruction_sha256": "5B3C24E752BE539C062495BE47FA98CFCC72019596D1EE6E2B4482B228BE7FDB"
+            }
+          ]
+        },
+        {
+          "id": 127,
+          "key": "name-127",
+          "asset": "lilypatch/th07/spells/name-127.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "5ECF3D37AF37D0551252E56AFB200F30671AE9F9883349A08C85F494BC0A679B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "original",
+              "stream": 123,
+              "offset": 53512,
+              "instruction_sha256": "AE0C59B3EA58F19FF2B005515EE682C74B3E056CA0845F8AFE3F516C44DE8FC8"
+            },
+            {
+              "resource": "data/ecldata7.ecl",
+              "role": "skipgame",
+              "stream": 123,
+              "offset": 53512,
+              "instruction_sha256": "AE0C59B3EA58F19FF2B005515EE682C74B3E056CA0845F8AFE3F516C44DE8FC8"
+            }
+          ]
+        },
+        {
+          "id": 128,
+          "key": "name-128",
+          "asset": "lilypatch/th07/spells/name-128.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "03CA55252D40CD9E8831973A1BE9B85BB8321E7FCA5E59D86D79F87236AE98D5"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 60,
+              "offset": 18220,
+              "instruction_sha256": "E1F4B0A1F9464C29A29C3D4C8F081827879F0B866B9543F26D4AB80D8D87B077"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 60,
+              "offset": 18220,
+              "instruction_sha256": "E1F4B0A1F9464C29A29C3D4C8F081827879F0B866B9543F26D4AB80D8D87B077"
+            }
+          ]
+        },
+        {
+          "id": 129,
+          "key": "name-129",
+          "asset": "lilypatch/th07/spells/name-129.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "01AF5287F27FC01FE61A46B1FE3BD00CB2FE4736CDBE10299AD3997326792DB8"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 63,
+              "offset": 19560,
+              "instruction_sha256": "2CF3A975C59CB6B1F3F7C0891209A8BB2260276046A39CF617D97C206DC1E7E8"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 63,
+              "offset": 19560,
+              "instruction_sha256": "2CF3A975C59CB6B1F3F7C0891209A8BB2260276046A39CF617D97C206DC1E7E8"
+            }
+          ]
+        },
+        {
+          "id": 130,
+          "key": "name-130",
+          "asset": "lilypatch/th07/spells/name-130.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "02FDD91812F8909572172BB54EB3AFBFCEBCB766210ECBA1577DEE5CE36405D6"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 88,
+              "offset": 27916,
+              "instruction_sha256": "F9406D8BA67B1F82A0876B222110667A9170349C2F87AFE4099A0B2C14FE0F80"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 88,
+              "offset": 27916,
+              "instruction_sha256": "F9406D8BA67B1F82A0876B222110667A9170349C2F87AFE4099A0B2C14FE0F80"
+            }
+          ]
+        },
+        {
+          "id": 131,
+          "key": "name-131",
+          "asset": "lilypatch/th07/spells/name-131.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "7DFDA98067155448346675574D4A155157BF1818893E57BFEAFECED2D65E7E8C"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 93,
+              "offset": 31920,
+              "instruction_sha256": "A55B8ED9C3F7C141E21E59F643B3C62FE91E69343211517404E4314E9514BD32"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 93,
+              "offset": 31920,
+              "instruction_sha256": "A55B8ED9C3F7C141E21E59F643B3C62FE91E69343211517404E4314E9514BD32"
+            }
+          ]
+        },
+        {
+          "id": 132,
+          "key": "name-132",
+          "asset": "lilypatch/th07/spells/name-132.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "8664486E5BE0A9BCF5B42F248FEE78515CEC07B366D9B88D02D249E88CB0BEEC"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 97,
+              "offset": 33376,
+              "instruction_sha256": "B597BBA5561FACAFAD75B24A14F0F68F2AD25B8365DDF96F257E2E254ED0533A"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 97,
+              "offset": 33376,
+              "instruction_sha256": "B597BBA5561FACAFAD75B24A14F0F68F2AD25B8365DDF96F257E2E254ED0533A"
+            }
+          ]
+        },
+        {
+          "id": 133,
+          "key": "name-133",
+          "asset": "lilypatch/th07/spells/name-133.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "BA3D2D81EDE281CFFE51BF6187B71BFE939234F76FAFA0A34F21945D5807F594"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 100,
+              "offset": 37260,
+              "instruction_sha256": "F5E931D5A46F9981BD3DDC40E0612371B615B342BA874E13E6695501BB5691CB"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 100,
+              "offset": 37260,
+              "instruction_sha256": "F5E931D5A46F9981BD3DDC40E0612371B615B342BA874E13E6695501BB5691CB"
+            }
+          ]
+        },
+        {
+          "id": 134,
+          "key": "name-134",
+          "asset": "lilypatch/th07/spells/name-134.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "FC441597CE08A229DBB0BE129989F52FC9FF63C50F6A910E277098038D2FE4CB"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 102,
+              "offset": 39392,
+              "instruction_sha256": "EA4BA32FD9585E1186BD50390224B0AE3A5D02EED14E637D45386D9B30BAE754"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 102,
+              "offset": 39392,
+              "instruction_sha256": "EA4BA32FD9585E1186BD50390224B0AE3A5D02EED14E637D45386D9B30BAE754"
+            }
+          ]
+        },
+        {
+          "id": 135,
+          "key": "name-135",
+          "asset": "lilypatch/th07/spells/name-135.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "F3E52381118454F823B9D5781EFFD8083AA80C765A1DAB0437122434B4387112"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 104,
+              "offset": 41052,
+              "instruction_sha256": "60696C30501EEA49914A70C0BE01A69F5F4ABA9A75B36D61AF4B4A0DB2196B77"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 104,
+              "offset": 41052,
+              "instruction_sha256": "60696C30501EEA49914A70C0BE01A69F5F4ABA9A75B36D61AF4B4A0DB2196B77"
+            }
+          ]
+        },
+        {
+          "id": 136,
+          "key": "name-136",
+          "asset": "lilypatch/th07/spells/name-136.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "A313DC19926719380AC9ACFF7BE9F580EA0F9034B5BE28C11143EAE96B6FD3C4"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 109,
+              "offset": 45796,
+              "instruction_sha256": "528FA8195049BF572D1432F47F1F82359B75FCE9C6CB9141E4C6A290BACEC732"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 109,
+              "offset": 45796,
+              "instruction_sha256": "528FA8195049BF572D1432F47F1F82359B75FCE9C6CB9141E4C6A290BACEC732"
+            }
+          ]
+        },
+        {
+          "id": 137,
+          "key": "name-137",
+          "asset": "lilypatch/th07/spells/name-137.json",
+          "original_guard": {
+            "byte_length": 14,
+            "sha256": "13276F7C05A0996C0EAD4A9D876E7272CCA5E23D3E5BD0BFCD1EA1434C538982"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 114,
+              "offset": 48224,
+              "instruction_sha256": "C72C452614CD3D35F7EB707D36826AC34511833CF33EDD54912989FEF2CEA94D"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 114,
+              "offset": 48224,
+              "instruction_sha256": "C72C452614CD3D35F7EB707D36826AC34511833CF33EDD54912989FEF2CEA94D"
+            }
+          ]
+        },
+        {
+          "id": 138,
+          "key": "name-138",
+          "asset": "lilypatch/th07/spells/name-138.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "C3DD1B0775C513AE22E09C4AAE4CC2E814C187A533F206A66C1A4018989076D9"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 119,
+              "offset": 50868,
+              "instruction_sha256": "FE86622D057411EE0008DAF4F5118EBD3146BBF718690FE404D18BCBDF7449DC"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 119,
+              "offset": 50868,
+              "instruction_sha256": "FE86622D057411EE0008DAF4F5118EBD3146BBF718690FE404D18BCBDF7449DC"
+            }
+          ]
+        },
+        {
+          "id": 139,
+          "key": "name-139",
+          "asset": "lilypatch/th07/spells/name-139.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "27648C8EEF8C322363BA03B085EC10FFECDC93683E6D635429E57F04C19DCA71"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 127,
+              "offset": 57008,
+              "instruction_sha256": "C11A4C46AE712B2B14D8F9FE369A0F2BED32E8E98639CC0CDF75E85218113EC0"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 127,
+              "offset": 57008,
+              "instruction_sha256": "C11A4C46AE712B2B14D8F9FE369A0F2BED32E8E98639CC0CDF75E85218113EC0"
+            }
+          ]
+        },
+        {
+          "id": 140,
+          "key": "name-140",
+          "asset": "lilypatch/th07/spells/name-140.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "24FCF9F4F985661FF396CC0805AD52BA7C19CDB206727D1CDE6591E2C54FBD3B"
+          },
+          "origins": [
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "original",
+              "stream": 129,
+              "offset": 59796,
+              "instruction_sha256": "B543632F7E375A011258EC44FC9F74D4B5D4E43FF98DBFE2A76B48A811B31EF2"
+            },
+            {
+              "resource": "data/ecldata8.ecl",
+              "role": "skipgame",
+              "stream": 129,
+              "offset": 59796,
+              "instruction_sha256": "B543632F7E375A011258EC44FC9F74D4B5D4E43FF98DBFE2A76B48A811B31EF2"
+            }
+          ]
+        },
+        {
+          "id": 141,
+          "key": "player-reimu-a-unfocused",
+          "asset": "lilypatch/th07/spells/player-reimu-a-unfocused.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "B2EA408FEE5484B1B316C49BD84D7881A57EBC6D06E77726D4151ACCED18ECF6"
+          },
+          "rva": 624756,
+          "caller_return_rva": 34724,
+          "source_key": "th07 Bomb Reimu A unfocused"
+        },
+        {
+          "id": 142,
+          "key": "player-reimu-a-focused",
+          "asset": "lilypatch/th07/spells/player-reimu-a-focused.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "CF3CD9B3748B940DDF19B0DCD0B2671592BAC3CC0104B46C70956EF56F5D4A4D"
+          },
+          "rva": 624732,
+          "caller_return_rva": 37475,
+          "source_key": "th07 Bomb Reimu A focused"
+        },
+        {
+          "id": 143,
+          "key": "player-reimu-b-unfocused",
+          "asset": "lilypatch/th07/spells/player-reimu-b-unfocused.json",
+          "original_guard": {
+            "byte_length": 14,
+            "sha256": "3A87A148A74B1FFBC70C3540916B32AFF9CA1C3A0A187EF9792A744ABE6068A9"
+          },
+          "rva": 624716,
+          "caller_return_rva": 40554,
+          "source_key": "th06 Bomb Reimu B"
+        },
+        {
+          "id": 144,
+          "key": "player-reimu-b-focused",
+          "asset": "lilypatch/th07/spells/player-reimu-b-focused.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "2BB2F7116D9541BD7C59F54B9F30DB921C4B1A6D6C6A4C437B3801750F6E3553"
+          },
+          "rva": 624696,
+          "caller_return_rva": 42067,
+          "source_key": "th07 Bomb Reimu B focused"
+        },
+        {
+          "id": 145,
+          "key": "player-marisa-a-unfocused",
+          "asset": "lilypatch/th07/spells/player-marisa-a-unfocused.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "2B525350047CB727068F8A2FC1706C9B9A49A91C5B45A175269E80B6E6A18E7E"
+          },
+          "rva": 624664,
+          "caller_return_rva": 43097,
+          "source_key": "th06 Bomb Marisa A"
+        },
+        {
+          "id": 146,
+          "key": "player-marisa-a-focused",
+          "asset": "lilypatch/th07/spells/player-marisa-a-focused.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "3A8FE1A8F40D5CA51C9A635FA8AF8D0B7D36C8A612824C41BFB042D3E31C15B2"
+          },
+          "rva": 624640,
+          "caller_return_rva": 45022,
+          "source_key": "th07 Bomb Marisa A focused"
+        },
+        {
+          "id": 147,
+          "key": "player-marisa-b-unfocused",
+          "asset": "lilypatch/th07/spells/player-marisa-b-unfocused.json",
+          "original_guard": {
+            "byte_length": 36,
+            "sha256": "660DA49A8AF12A9DB6BE68E4E108F988353BECC77E36FBA42B88E9F948C6C1CE"
+          },
+          "rva": 624600,
+          "caller_return_rva": 47268,
+          "source_key": "th07 Bomb Marisa B unfocused"
+        },
+        {
+          "id": 148,
+          "key": "player-marisa-b-focused",
+          "asset": "lilypatch/th07/spells/player-marisa-b-focused.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "01A809C71325A5B6590A62214A562A9702CB01DCA6B896F679FFAF7D605D1014"
+          },
+          "rva": 624572,
+          "caller_return_rva": 48851,
+          "source_key": "th06 Bomb Marisa B"
+        },
+        {
+          "id": 149,
+          "key": "player-sakuya-a-unfocused",
+          "asset": "lilypatch/th07/spells/player-sakuya-a-unfocused.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "7EE41402D9D066617A01C582534AE5F9E6EF4853BF7B63184E5D9886E19D563E"
+          },
+          "rva": 624540,
+          "caller_return_rva": 50069,
+          "source_key": "th07 Bomb Sakuya A unfocused"
+        },
+        {
+          "id": 150,
+          "key": "player-sakuya-a-focused",
+          "asset": "lilypatch/th07/spells/player-sakuya-a-focused.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "8B94C1223A1C0EDFAA22A328B872E4D9FEC4485F4B7EB362B39837196B669D78"
+          },
+          "rva": 624520,
+          "caller_return_rva": 52005,
+          "source_key": "th07 Bomb Sakuya A focused"
+        },
+        {
+          "id": 151,
+          "key": "player-sakuya-b-unfocused",
+          "asset": "lilypatch/th07/spells/player-sakuya-b-unfocused.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "AB65916542B76E0AD13AB5E383CEC4D037C050EB1BEDD0B8D8A708EA01603BA1"
+          },
+          "rva": 624488,
+          "caller_return_rva": 54673,
+          "source_key": "th07 Bomb Sakuya B unfocused"
+        },
+        {
+          "id": 152,
+          "key": "player-sakuya-b-focused",
+          "asset": "lilypatch/th07/spells/player-sakuya-b-focused.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "F03B9E6DD35AB06DBC5C942296FE45AABF1DDBE141F47AF3A973C455068B8752"
+          },
+          "rva": 624456,
+          "caller_return_rva": 56251,
+          "source_key": "th07 Bomb Sakuya B focused"
+        }
+      ]
+    },
+    {
+      "path": "hardcoded.json",
+      "asset": "lilypatch/th07/hardcoded.json",
+      "resource": "lilypatch/th07/hardcoded",
+      "byte_length": 38087,
+      "sha256": "3A68908788818B1010F456FE8B0CB4F41101BAE778A3F7FFD866A08661A3015B",
+      "fields": [
+        {
+          "id": 0,
+          "key": "menu-start",
+          "asset": "lilypatch/th07/hardcoded/menu-start.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "A52FD067B0A67821D2FAD5872636854138FD96390F3F261952EDCFB6D0C1B4FC"
+          },
+          "rva": 613028,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 0,
+          "source_key": "th07 Menu Start"
+        },
+        {
+          "id": 1,
+          "key": "menu-extra-start",
+          "asset": "lilypatch/th07/hardcoded/menu-extra-start.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "A2EC3C52C04B3B37CAF50A331BECB90EA0D94B826E23AC433E6AD0D2AB4E7382"
+          },
+          "rva": 612996,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 1,
+          "source_key": "th07 Menu Extra Start"
+        },
+        {
+          "id": 2,
+          "key": "menu-practice-start",
+          "asset": "lilypatch/th07/hardcoded/menu-practice-start.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "B388D2B595113F3E19B62AA88703CA5B472C2ACEC6FDF78EE5C3F85FF59404B9"
+          },
+          "rva": 612960,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 2,
+          "source_key": "th07 Menu Practice Start"
+        },
+        {
+          "id": 3,
+          "key": "menu-replay",
+          "asset": "lilypatch/th07/hardcoded/menu-replay.json",
+          "original_guard": {
+            "byte_length": 22,
+            "sha256": "329C52BAD210180EBFC09AFFF180D41E866855569C867D3C08140FCDC8C1A1BB"
+          },
+          "rva": 612936,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 3,
+          "source_key": "th07 Menu Replay"
+        },
+        {
+          "id": 4,
+          "key": "menu-result",
+          "asset": "lilypatch/th07/hardcoded/menu-result.json",
+          "original_guard": {
+            "byte_length": 46,
+            "sha256": "20493DBEB659F154BCEFF02406090C0151E8E42D41A1EA535AB61CFA1E180B0F"
+          },
+          "rva": 612888,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 4,
+          "source_key": "th07 Menu Result"
+        },
+        {
+          "id": 5,
+          "key": "menu-music-room",
+          "asset": "lilypatch/th07/hardcoded/menu-music-room.json",
+          "original_guard": {
+            "byte_length": 14,
+            "sha256": "3B08EA243EC58F0FD6CEA6A62E34C6DED79175443B55C25B32FAF656AE188E42"
+          },
+          "rva": 612872,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 5,
+          "source_key": "th07 Menu Music Room"
+        },
+        {
+          "id": 6,
+          "key": "menu-option",
+          "asset": "lilypatch/th07/hardcoded/menu-option.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "80E7AFBCCA0A6232711513B245576BCDF8446B246E9693322A29293BD89C790D"
+          },
+          "rva": 612852,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 6,
+          "source_key": "th07 Menu Option"
+        },
+        {
+          "id": 7,
+          "key": "menu-quit",
+          "asset": "lilypatch/th07/hardcoded/menu-quit.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "372361044586B10E07DBF2635DE9014B37C53940C2586BF9FAA4D47EBF5C8428"
+          },
+          "rva": 612828,
+          "caller_return_rva": 350616,
+          "table_rva": 652492,
+          "table_index": 7,
+          "source_key": "th07 Menu Quit"
+        },
+        {
+          "id": 8,
+          "key": "option-player",
+          "asset": "lilypatch/th07/hardcoded/option-player.json",
+          "original_guard": {
+            "byte_length": 48,
+            "sha256": "D2AAC147131D0F238675ED4F036267524B81752DE34411DA18E8BB5724D539C3"
+          },
+          "rva": 612716,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 0,
+          "source_key": "th07 Option Player"
+        },
+        {
+          "id": 9,
+          "key": "option-graphic",
+          "asset": "lilypatch/th07/hardcoded/option-graphic.json",
+          "original_guard": {
+            "byte_length": 62,
+            "sha256": "5C287533C5EAC8470803A3A6461B8B9F6CCA8A1B07D78C2A5E32D464E05580B9"
+          },
+          "rva": 612652,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 1,
+          "source_key": "th07 Option Graphic"
+        },
+        {
+          "id": 10,
+          "key": "option-bgm",
+          "asset": "lilypatch/th07/hardcoded/option-bgm.json",
+          "original_guard": {
+            "byte_length": 50,
+            "sha256": "1D514DC91589736022202D68950114DC40AE00F9092835E24641CD850DB352C5"
+          },
+          "rva": 612600,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 2,
+          "source_key": "th07 Option BGM"
+        },
+        {
+          "id": 11,
+          "key": "option-sound",
+          "asset": "lilypatch/th07/hardcoded/option-sound.json",
+          "original_guard": {
+            "byte_length": 28,
+            "sha256": "CEC1707B1E8905410856528581669AFA5CB73CAE1332504C3561484AFD23A620"
+          },
+          "rva": 612568,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 3,
+          "source_key": "th07 Option Sound"
+        },
+        {
+          "id": 12,
+          "key": "option-window-mode",
+          "asset": "lilypatch/th07/hardcoded/option-window-mode.json",
+          "original_guard": {
+            "byte_length": 38,
+            "sha256": "7074AB1F95A4B180FE25FC51DEA8929D539ABF6ACC2EC5DAFC8384A629AE69A2"
+          },
+          "rva": 612528,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 4,
+          "source_key": "th07 Option Window Mode"
+        },
+        {
+          "id": 13,
+          "key": "option-slow-mode",
+          "asset": "lilypatch/th07/hardcoded/option-slow-mode.json",
+          "original_guard": {
+            "byte_length": 62,
+            "sha256": "EABE0729E6274E1254EE6852A28C3F402817F7B21E6A607BE173D0CE5D4435B5"
+          },
+          "rva": 612464,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 5,
+          "source_key": "th07 Option Slow Mode"
+        },
+        {
+          "id": 14,
+          "key": "option-reset",
+          "asset": "lilypatch/th07/hardcoded/option-reset.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "F6B0F08C6D7B3837A077B9F1759161A5C4A8D34567EB6994F568B8FDCAF93D08"
+          },
+          "rva": 612440,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 6,
+          "source_key": "th07 Option Reset"
+        },
+        {
+          "id": 15,
+          "key": "option-key-config",
+          "asset": "lilypatch/th07/hardcoded/option-key-config.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "7A046BCE5E3EA763E988CEE925FB95A15A23806250C6D627D2814B089805A553"
+          },
+          "rva": 612404,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 7,
+          "source_key": "th07 Option Key Config"
+        },
+        {
+          "id": 16,
+          "key": "option-quit",
+          "asset": "lilypatch/th07/hardcoded/option-quit.json",
+          "original_guard": {
+            "byte_length": 20,
+            "sha256": "38D80B69330E7F3CE2CA8788D716A1EFCEAB0CFD299DA533975689FFA52C1D78"
+          },
+          "rva": 612380,
+          "caller_return_rva": 353184,
+          "table_rva": 652456,
+          "table_index": 8,
+          "source_key": "th07 Option Quit"
+        },
+        {
+          "id": 17,
+          "key": "key-shot",
+          "asset": "lilypatch/th07/hardcoded/key-shot.json",
+          "original_guard": {
+            "byte_length": 32,
+            "sha256": "2EC0A8B4FE7F5007643C01962B96BD4570DB8B8071F92850C01E1CA6C28DDD00"
+          },
+          "rva": 612328,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 0,
+          "source_key": "th07 Key Shot"
+        },
+        {
+          "id": 18,
+          "key": "key-bomb",
+          "asset": "lilypatch/th07/hardcoded/key-bomb.json",
+          "original_guard": {
+            "byte_length": 34,
+            "sha256": "8C5183E686760B6354BCCCDB18A3164A20BEBB4055F0BE64C7CB8842EAB1D068"
+          },
+          "rva": 612292,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 1,
+          "source_key": "th07 Key Bomb"
+        },
+        {
+          "id": 19,
+          "key": "key-slow",
+          "asset": "lilypatch/th07/hardcoded/key-slow.json",
+          "original_guard": {
+            "byte_length": 26,
+            "sha256": "14E86E0CCF276ECB8EDE335020DDAC4887A7F3F99D0D9F72E55BC7EC5C69BA51"
+          },
+          "rva": 612264,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 2,
+          "source_key": "th07 Key Slow"
+        },
+        {
+          "id": 20,
+          "key": "key-skip",
+          "asset": "lilypatch/th07/hardcoded/key-skip.json",
+          "original_guard": {
+            "byte_length": 36,
+            "sha256": "15CA89AD6EB14DE9CC07499796232067CD3209A78D2050FDBB56B6BACDB7DF48"
+          },
+          "rva": 612224,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 3,
+          "source_key": "th07 Key Skip"
+        },
+        {
+          "id": 21,
+          "key": "key-pause",
+          "asset": "lilypatch/th07/hardcoded/key-pause.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "2210208419DAD3D75BC8AD9FC83A0DB593EE251772ED352CEEFD4283053D10C4"
+          },
+          "rva": 612196,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 4,
+          "source_key": "th07 Key Pause"
+        },
+        {
+          "id": 22,
+          "key": "key-up",
+          "asset": "lilypatch/th07/hardcoded/key-up.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "8F67CA9A20BAB835A368C21C9812E658D868B66C1FED4C606FD6F808039F98B7"
+          },
+          "rva": 612168,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 5,
+          "source_key": "th07 Key Up"
+        },
+        {
+          "id": 23,
+          "key": "key-down",
+          "asset": "lilypatch/th07/hardcoded/key-down.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "FF73A0B6D90A81E6B90A826EBEC54F6A8A380681CAAEF544AE1A90B241AB2E27"
+          },
+          "rva": 612140,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 6,
+          "source_key": "th07 Key Down"
+        },
+        {
+          "id": 24,
+          "key": "key-left",
+          "asset": "lilypatch/th07/hardcoded/key-left.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "7C59ECBC744DA6D2857AAE6F778D0BB9209EFF8F1C53DD3E5A51662A6CC7ABC6"
+          },
+          "rva": 612112,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 7,
+          "source_key": "th07 Key Left"
+        },
+        {
+          "id": 25,
+          "key": "key-right",
+          "asset": "lilypatch/th07/hardcoded/key-right.json",
+          "original_guard": {
+            "byte_length": 24,
+            "sha256": "C033DB499882FD739E085EB93B8D1E4C9E8C769A6DCF41E07C09844C13B128EE"
+          },
+          "rva": 612084,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 8,
+          "source_key": "th07 Key Right"
+        },
+        {
+          "id": 26,
+          "key": "key-shotslow",
+          "asset": "lilypatch/th07/hardcoded/key-shotslow.json",
+          "original_guard": {
+            "byte_length": 48,
+            "sha256": "4F5912FD05D807F316CBC22BCF2898F3320E2B0A236A354EC47E6CC921A792AC"
+          },
+          "rva": 612032,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 9,
+          "source_key": "th07 Key ShotSlow"
+        },
+        {
+          "id": 27,
+          "key": "key-reset",
+          "asset": "lilypatch/th07/hardcoded/key-reset.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "4ECA4F11A59A45BD707B8BDDBBFC7322FF4571C28FC5C41ED1ED4E8D37F47DED"
+          },
+          "rva": 612012,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 10,
+          "source_key": "th07 Key Reset"
+        },
+        {
+          "id": 28,
+          "key": "key-quit",
+          "asset": "lilypatch/th07/hardcoded/key-quit.json",
+          "original_guard": {
+            "byte_length": 18,
+            "sha256": "AE29FD0CDF46D181314AC7EE64440F58C43F5C149F891B74E2CF925F74909F13"
+          },
+          "rva": 611992,
+          "caller_return_rva": 356883,
+          "table_rva": 652408,
+          "table_index": 11,
+          "source_key": "th07 Key Quit"
+        },
+        {
+          "id": 29,
+          "key": "stats-name-0",
+          "asset": "lilypatch/th07/hardcoded/stats-name-0.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "06831785D8ED2D3D8452666D1E9C84408D4B0F7F97BB9417EEEE00C58501311B"
+          },
+          "rva": 616880,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 30,
+          "key": "stats-name-1",
+          "asset": "lilypatch/th07/hardcoded/stats-name-1.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "67C523C1DE70D947CD585A33A88F5E4EA0C8085D078C5F13D7E9D88A12BBE745"
+          },
+          "rva": 616860,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 31,
+          "key": "stats-name-2",
+          "asset": "lilypatch/th07/hardcoded/stats-name-2.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "17F2269C2ED4B005E0BE504E58056C98F561DBADEFA4F0437CBF2BE7F71363DF"
+          },
+          "rva": 616840,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 32,
+          "key": "stats-name-3",
+          "asset": "lilypatch/th07/hardcoded/stats-name-3.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "D425C6337413D2576B65FE94668D7ED66CD45B8DED656A1C0D67F36C8B4A94E5"
+          },
+          "rva": 616820,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 33,
+          "key": "stats-name-4",
+          "asset": "lilypatch/th07/hardcoded/stats-name-4.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "5C84BD71FEEEEBA59CE09679580A49BBFAA08A072704890A7E3CBE5C04A516B5"
+          },
+          "rva": 616800,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 34,
+          "key": "stats-name-5",
+          "asset": "lilypatch/th07/hardcoded/stats-name-5.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "4DBB36A229E7CE84A2163E9462CD9CA95C0A53520728EEFA01D50DB19B5EAC19"
+          },
+          "rva": 616780,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 35,
+          "key": "stats-name-6",
+          "asset": "lilypatch/th07/hardcoded/stats-name-6.json",
+          "original_guard": {
+            "byte_length": 16,
+            "sha256": "55425720EB45B2F198E1385B883B031431D9EB6D64859292B76E720E29CDCEE7"
+          },
+          "rva": 616760,
+          "mode": 2,
+          "callers": [
+            288284,
+            289615
+          ]
+        },
+        {
+          "id": 36,
+          "key": "stats-time-since-startup",
+          "asset": "lilypatch/th07/hardcoded/stats-time-since-startup.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "EB9EA8EA428AC24E8C2E187BBEC7A6AC665C85D92905ACD5952FFCE6440DF684"
+          },
+          "rva": 616352,
+          "mode": 1,
+          "callers": [
+            295231,
+            296937
+          ]
+        },
+        {
+          "id": 37,
+          "key": "stats-total-playtime",
+          "asset": "lilypatch/th07/hardcoded/stats-total-playtime.json",
+          "original_guard": {
+            "byte_length": 27,
+            "sha256": "DC91DF172E133A68EC6BAFE2C817C726B7FBDC52CA35DBE0FF8F3A6944CBA748"
+          },
+          "rva": 616324,
+          "mode": 1,
+          "callers": [
+            295338
+          ]
+        },
+        {
+          "id": 38,
+          "key": "stats-clear-count",
+          "asset": "lilypatch/th07/hardcoded/stats-clear-count.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "6EE171E7626AB6F1E7D78A4DDF52EDD2741C2D4815F574CED9EC7BCAB644AEA4"
+          },
+          "rva": 616040,
+          "mode": 1,
+          "callers": [
+            296172
+          ]
+        },
+        {
+          "id": 39,
+          "key": "stats-clear-count-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-clear-count-phantasm.json",
+          "original_guard": {
+            "byte_length": 44,
+            "sha256": "0493A42F05B5FFB1ACC256E213CB7018348E39DBBDB1FA0F3064E7B0BB0FA065"
+          },
+          "rva": 616084,
+          "mode": 1,
+          "callers": [
+            296105
+          ]
+        },
+        {
+          "id": 40,
+          "key": "stats-continue",
+          "asset": "lilypatch/th07/hardcoded/stats-continue.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "659EB6C65082E7C41BB7CA1B9DBA5421B9C4E606DBAA6297C65CD3E6B69DF625"
+          },
+          "rva": 615948,
+          "mode": 1,
+          "callers": [
+            296362
+          ]
+        },
+        {
+          "id": 41,
+          "key": "stats-continue-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-continue-phantasm.json",
+          "original_guard": {
+            "byte_length": 44,
+            "sha256": "439059D6BD669B0CF156D3A5816FF30929BCB3DC0CE5DD79446A4BAA5C2B9D2F"
+          },
+          "rva": 615992,
+          "mode": 1,
+          "callers": [
+            296295
+          ]
+        },
+        {
+          "id": 42,
+          "key": "stats-practice",
+          "asset": "lilypatch/th07/hardcoded/stats-practice.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "4567BD21B0624BE24DF1D0603543714C9613AB2D126402F4860F4D2695582CAA"
+          },
+          "rva": 615856,
+          "mode": 1,
+          "callers": [
+            296552
+          ]
+        },
+        {
+          "id": 43,
+          "key": "stats-practice-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-practice-phantasm.json",
+          "original_guard": {
+            "byte_length": 44,
+            "sha256": "BE699734A0A1AFF18FDCEE1E8CD2E42760C7118870B43B49E0F04A259A17A48E"
+          },
+          "rva": 615900,
+          "mode": 1,
+          "callers": [
+            296485
+          ]
+        },
+        {
+          "id": 44,
+          "key": "stats-retries",
+          "asset": "lilypatch/th07/hardcoded/stats-retries.json",
+          "original_guard": {
+            "byte_length": 40,
+            "sha256": "3375291F174DA8BDA64A4FBDAAEC5673F3A7BCFFE1302840507E460C58232F6E"
+          },
+          "rva": 615764,
+          "mode": 1,
+          "callers": [
+            296742
+          ]
+        },
+        {
+          "id": 45,
+          "key": "stats-retries-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-retries-phantasm.json",
+          "original_guard": {
+            "byte_length": 44,
+            "sha256": "FF5C127E79EC23BCBB6E63E7350824B4B8B653C44D6DD7A4DFB24E0003D5F5FF"
+          },
+          "rva": 615808,
+          "mode": 1,
+          "callers": [
+            296675
+          ]
+        },
+        {
+          "id": 46,
+          "key": "stats-header",
+          "asset": "lilypatch/th07/hardcoded/stats-header.json",
+          "original_guard": {
+            "byte_length": 58,
+            "sha256": "9DF5AAC50CA6FD8D2DB6D508B0EDA64EC4D39A15F71AA4A9EF6BB9A0A7116FD9"
+          },
+          "rva": 616192,
+          "mode": 0,
+          "callers": [
+            295450
+          ],
+          "derivation": "Translated label padded to original first-column byte position; original difficulty header spacing retained using locked Header keys."
+        },
+        {
+          "id": 47,
+          "key": "stats-header-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-header-phantasm.json",
+          "original_guard": {
+            "byte_length": 65,
+            "sha256": "B7F25CF2AF6C8765E9509F03170BD5A354FF6BC93225DE276E26720838BC7DDD"
+          },
+          "rva": 616256,
+          "mode": 0,
+          "callers": [
+            295419
+          ],
+          "derivation": "Translated label padded to original first-column byte position; original difficulty header spacing retained using locked Header keys."
+        },
+        {
+          "id": 48,
+          "key": "stats-character-row",
+          "asset": "lilypatch/th07/hardcoded/stats-character-row.json",
+          "original_guard": {
+            "byte_length": 26,
+            "sha256": "7E7F1835026276DF10F83B837741E255DF1D7A99212694BA30DF200374E5612F"
+          },
+          "rva": 616132,
+          "mode": 1,
+          "callers": [
+            295735,
+            295942
+          ],
+          "derivation": "Original numeric row template retained; first string argument receives independently guarded translated character name."
+        },
+        {
+          "id": 49,
+          "key": "stats-character-row-phantasm",
+          "asset": "lilypatch/th07/hardcoded/stats-character-row-phantasm.json",
+          "original_guard": {
+            "byte_length": 30,
+            "sha256": "06FB310E5B69B9D72CDC2781B73BA7C477C1D7EB82C77BD909BABB3A90943C23"
+          },
+          "rva": 616160,
+          "mode": 1,
+          "callers": [
+            295634,
+            295869
+          ],
+          "derivation": "Original numeric row template retained; first string argument receives independently guarded translated character name."
+        },
+        {
+          "id": 50,
+          "key": "stats-character-select",
+          "asset": "lilypatch/th07/hardcoded/stats-character-select.json",
+          "original_guard": {
+            "byte_length": 41,
+            "sha256": "665A57971A511CC072319F2CD27CBEA8AB8B23E3195789671CA2F7B4E1E4A9B8"
+          },
+          "rva": 616428,
+          "mode": 1,
+          "callers": [
+            288899
+          ]
+        },
+        {
+          "id": 51,
+          "key": "window-title",
+          "asset": "lilypatch/th07/hardcoded/window-title.json",
+          "original_guard": {
+            "byte_length": 48,
+            "sha256": "358A0C7ACAC293ED7BEDDA8796B860EE99A8E598A871AE46E52814302D05D7E9"
+          },
+          "rva": 621468,
+          "mode": 3,
+          "callers": [],
+          "derivation": "Official th07 title plus exact original English version suffix."
+        }
+      ]
+    }
+  ],
+  "shared_source": {
+    "url": "https://srv.thpatch.net/lang_zh-hans/stringdefs.js",
+    "byte_length": 36533,
+    "sha256": "C4D43A5270306F7BC2B0AC1AFC4C02D7F2FD894D62F1443131E106262E7CD68F"
+  }
+}

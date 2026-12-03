@@ -1,0 +1,742 @@
+{
+  "schema": "lilypatch.content-source.v1",
+  "game_id": "th15",
+  "target_id": "th15_100b",
+  "origin": {
+    "file_name": "th15.sdb",
+    "byte_length": 15809536,
+    "sha256": "048BDD1686BAB1AC6BF666627F18E5B68EAFEE7C06B0053017740246CC22AC6D",
+    "resource_count": 104,
+    "total_blob_bytes": 15715691
+  },
+  "resources": [
+    {
+      "resource_path": "data/ascii/ascii.png",
+      "file": "data/ascii/ascii.png",
+      "bytes": 39571,
+      "sha256": "C40398AF2A72DA059CE5FE4625BD9A47FC9BE8ACA78ECC18D085B2EE3DF07D28",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ascii/ascii_1280.png",
+      "file": "data/ascii/ascii_1280.png",
+      "bytes": 74453,
+      "sha256": "CF6841696C3289BCE9A82E2F176A74370B6DD8FD9EB47421105E769E20828F27",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ascii/ascii_960.png",
+      "file": "data/ascii/ascii_960.png",
+      "bytes": 60299,
+      "sha256": "96D6FB3DEA1B6AD030C11FE26DBDEA96CCCFD38A88EE344AADD28E3698D593E4",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ascii/pause.png",
+      "file": "data/ascii/pause.png",
+      "bytes": 211725,
+      "sha256": "681A26F48183A2AD21191F4C5E655CBD51CE4592F9D8E813B12FAA39EEE7ACE8",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ascii/pause_title.png",
+      "file": "data/ascii/pause_title.png",
+      "bytes": 58084,
+      "sha256": "675A79621C4218B9EB0B10D03CB047DCFF2A160C853A9456C03E384FCCC2FA9F",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/e01.msg",
+      "file": "data/e01.msg",
+      "bytes": 2772,
+      "sha256": "0115A356B3E2231F163482B9702E143CBC9D4FD2C43FB5C5C59D733D63F97038",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e02.msg",
+      "file": "data/e02.msg",
+      "bytes": 2868,
+      "sha256": "C27F844EFBC113A3813D4EFF2F508A9D75D43F8B0836E5A6FB1A6FBED0EF33BE",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e03.msg",
+      "file": "data/e03.msg",
+      "bytes": 2780,
+      "sha256": "0C829DA75592A6F4AFAD0472DDEECF9F1B5385CAA8A7C7DC465D5C7B1F6B5234",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e04.msg",
+      "file": "data/e04.msg",
+      "bytes": 2492,
+      "sha256": "6C685A96D405D8D8CE2AF95CF01B5B969A1D64D412F3BC344D3A4C376969AEDC",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e05.msg",
+      "file": "data/e05.msg",
+      "bytes": 2024,
+      "sha256": "6895362574F320CB86396C53E3E3C42E7217FA7DB49C01B222528E8672622DDB",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e06.msg",
+      "file": "data/e06.msg",
+      "bytes": 2868,
+      "sha256": "609418B49E3DD9094AAE96F91EC76D1FB61ECCE680BE835D9D5B8FA7882ECB5B",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e07.msg",
+      "file": "data/e07.msg",
+      "bytes": 2552,
+      "sha256": "E223E9F53E853841D681E239998BE43348FA638038E42FE3311CCEC43411895D",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/e08.msg",
+      "file": "data/e08.msg",
+      "bytes": 2132,
+      "sha256": "91B2EEE643728542A88C1F7BFFD1965702DE6D8FE3F8E889AB68304DF7B7E618",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/ending/e03b.png",
+      "file": "data/ending/e03b.png",
+      "bytes": 796018,
+      "sha256": "6479167D87BABD6AF45B18CF79FF1DECDB9461B9B70F7E33D05C332164EA3DD1",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e04b.png",
+      "file": "data/ending/e04b.png",
+      "bytes": 642845,
+      "sha256": "D651D4468EA85788A0F933CFDE0C7738EA60AB5C946E3BB522BB7E0DF0691126",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e06a.png",
+      "file": "data/ending/e06a.png",
+      "bytes": 767324,
+      "sha256": "C888BEE6BC813FCFADD25625FD13DE31398D8F5D11560391703E67D7832C8E84",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e06b.png",
+      "file": "data/ending/e06b.png",
+      "bytes": 687959,
+      "sha256": "CB3083A207F3CB811FAF40B3EA6643CEABE92D01B5719BC94FB5E94DDE6ED8C0",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e07b.png",
+      "file": "data/ending/e07b.png",
+      "bytes": 754874,
+      "sha256": "B0967882CABFC88D31655AFB7779324BABA69F2BD19D137478C77F040C5DE4CF",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e08a.png",
+      "file": "data/ending/e08a.png",
+      "bytes": 594734,
+      "sha256": "CAB3540863F54C4B419FBA52BF6F0BB3952F7EEEA3B9DD394B6C046EC3AEF82F",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/e08b.png",
+      "file": "data/ending/e08b.png",
+      "bytes": 757552,
+      "sha256": "D9C4BCF10FCBDA3458482B281F5CEFED8F976296A52F4B2A047388BDCDFC17D9",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/staff.png",
+      "file": "data/ending/staff.png",
+      "bytes": 205977,
+      "sha256": "A673BBFD605572D4175613927AAC21B07AF789B3DDE43976309A6AF97D9269CD",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/ending/staff2.png",
+      "file": "data/ending/staff2.png",
+      "bytes": 411557,
+      "sha256": "DB2ADE227D79C4E044AB2F7D5AD8CAEF0834BF31A8D6D25931C61772B2572A51",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy1/ename01.png",
+      "file": "data/face/enemy1/ename01.png",
+      "bytes": 12680,
+      "sha256": "900BFBD05ABB3AE3D7B9FDD6E4AA16C4D4AE151E00B2CE21363522B1186B13B2",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy2/ename01.png",
+      "file": "data/face/enemy2/ename01.png",
+      "bytes": 27980,
+      "sha256": "032218F050803FFCD072B0B3EB028E1BE0484AE1E7F49CFECAF6D8267284B321",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy3/ename01.png",
+      "file": "data/face/enemy3/ename01.png",
+      "bytes": 14862,
+      "sha256": "9A12A383ED13200A602226F170920EFCAB2825ADB48F3F04B2D29957AE899AE1",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy4/ename01.png",
+      "file": "data/face/enemy4/ename01.png",
+      "bytes": 17336,
+      "sha256": "17C37F05F2CD3AC47EF37A19E8C0D521383DC3EBE3283441A6A7F39ED2FE244B",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy5/ename01.png",
+      "file": "data/face/enemy5/ename01.png",
+      "bytes": 14158,
+      "sha256": "3CE8ED07962449AD0AA6BBA629C2A8F6EE7A8BF7628AA90C6D7A81DE5FAAFF3A",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy6/ename01.png",
+      "file": "data/face/enemy6/ename01.png",
+      "bytes": 8764,
+      "sha256": "49751DDE92F434D05295FC503DC6A131EE88411FDD3138F0A8E1320390CB3A68",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/face/enemy7/ename01.png",
+      "file": "data/face/enemy7/ename01.png",
+      "bytes": 17336,
+      "sha256": "BA2ADE259C1151A3F6012B678D815E29848E7E5A1FCC9546FB596DDEC743CBC7",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/front00.png",
+      "file": "data/front/front00.png",
+      "bytes": 1549016,
+      "sha256": "CB68E3494F955C0BEF1B81BD9B85186EF7C75AF4A5F5BF16E8ED3605E5312A4F",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st01logo.png",
+      "file": "data/front/logo/st01logo.png",
+      "bytes": 67949,
+      "sha256": "63B23EAD12C9BB133FA90840CFB2EF8C04DDEA6124483CDBEFFDED2C21383418",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st02logo.png",
+      "file": "data/front/logo/st02logo.png",
+      "bytes": 72435,
+      "sha256": "7C02442198EAC4C799DCC6492FB456F6166C88C97FAF6FEBEEE7F7EA779B63D8",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st03logo.png",
+      "file": "data/front/logo/st03logo.png",
+      "bytes": 71736,
+      "sha256": "201EDB0B2E6B8F1A124A642B778D0F2D360FB169D8FB3FB9FF8CAB5A9A245630",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st04logo.png",
+      "file": "data/front/logo/st04logo.png",
+      "bytes": 75615,
+      "sha256": "FD4E9210284F249E1FDC37E706C4ECC4D6D360A1086633EDB9CB5BEC1AF08257",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st05logo.png",
+      "file": "data/front/logo/st05logo.png",
+      "bytes": 90756,
+      "sha256": "973E2944959CD7EBE2ED67DBDC75631478991250ED53962BD2D8BB2D87AC0BD0",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st06logo.png",
+      "file": "data/front/logo/st06logo.png",
+      "bytes": 102697,
+      "sha256": "015B041107D0E791BCD9865696CBD579480C1AA7B7B11CF7840533BCDDF0FCB5",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/front/logo/st07logo.png",
+      "file": "data/front/logo/st07logo.png",
+      "bytes": 102491,
+      "sha256": "8A7C9DFE0CA88E6D126DC57D71EFEB6AEF51CF9B1C855C9EFAFC8951E689A429",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help/helpmenu.png",
+      "file": "data/help/helpmenu.png",
+      "bytes": 77315,
+      "sha256": "6D5081C7215F744A21EAF67D3FB8A464D155B75A4B702100F34321D733EBC701",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_01.png",
+      "file": "data/help_01.png",
+      "bytes": 116414,
+      "sha256": "14667BB74827B5C7155F8EF0962F08475FEBD258E4A5184A497733B31CF10EA3",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_02.png",
+      "file": "data/help_02.png",
+      "bytes": 410948,
+      "sha256": "69F75F2DAECEABA6D83B1FD898D7B792E3FEBF7AA2F2E91C9395310B934C3E39",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_03.png",
+      "file": "data/help_03.png",
+      "bytes": 437467,
+      "sha256": "BA4C7B2470BAE28E7CFADA8C072DDEC7303BDE19766B4ACB64F22FD1DCE6DDFA",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_04.png",
+      "file": "data/help_04.png",
+      "bytes": 173999,
+      "sha256": "BC491F672B7C0DDF9A8E6587ADC654146AB3FC046FC8B40B639EA422D6C33A46",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_05.png",
+      "file": "data/help_05.png",
+      "bytes": 331951,
+      "sha256": "BA23F7BBC1E8DA6BA88133858FF2A1ABF0C9588F235835AF6A2BCAE590FB206E",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_06.png",
+      "file": "data/help_06.png",
+      "bytes": 303159,
+      "sha256": "6B7BCEC34F2859D6C854E3F69340EBE790801BCDDB525C91773352EA4E74703B",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_07.png",
+      "file": "data/help_07.png",
+      "bytes": 185273,
+      "sha256": "3CB83E12A3C442850134CB028C143C25183CD95C8F6453D3EAA550D72A9790F3",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_08.png",
+      "file": "data/help_08.png",
+      "bytes": 215960,
+      "sha256": "A986FD076D0CF1B660EE07BF31BB28D5B666839951E87B8C95C413ED48B6C511",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/help_09.png",
+      "file": "data/help_09.png",
+      "bytes": 362347,
+      "sha256": "2041EB3B785883052D6A3863837FFDD3E57BC996C1584CA3C5307F37B8647DE3",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/loading/sig1280.png",
+      "file": "data/loading/sig1280.png",
+      "bytes": 1972127,
+      "sha256": "BB8D337C125F8B01D29ADF2BB8E30294BB6D9CE3C4C96303D9F1E99EA2A6B676",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/musiccmt.txt",
+      "file": "data/musiccmt.txt",
+      "bytes": 3944,
+      "sha256": "0BD41A99D9CE57668F8389E29AC44A9FE5BC3534D15FA663618A3598FE4B4868",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/st01a.msg",
+      "file": "data/st01a.msg",
+      "bytes": 1340,
+      "sha256": "7F78C09B4333664C90265C54A495F1A0719ECA0BA154CB810E2E3EC48A5FEF5C",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st01b.msg",
+      "file": "data/st01b.msg",
+      "bytes": 1212,
+      "sha256": "7C3A8F942C3DCF805E25AF29D3C9DA33CDD345084AB1948670AE7B8C6C4BC2CD",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st01c.msg",
+      "file": "data/st01c.msg",
+      "bytes": 1444,
+      "sha256": "A3E8E1CAE8F2CEBAEDF27E0026F1063F3C0CF0E04FD2E8149F6EDECA136B205F",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st01d.msg",
+      "file": "data/st01d.msg",
+      "bytes": 1188,
+      "sha256": "9CF4E0B1B8F4E24427CE27A5A80FD6324C0675D60F1BF072978138B9F6E058DA",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st02a.msg",
+      "file": "data/st02a.msg",
+      "bytes": 1744,
+      "sha256": "1EAF78C0C101AFD9FABC3F34DF4A19F55B5D7FB216A2D6032644DD80E9209749",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st02b.msg",
+      "file": "data/st02b.msg",
+      "bytes": 1732,
+      "sha256": "2197E4AC7A36FC5085FDA68D864E4A09C9FA99957D70FE6D816AEC991039498E",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st02c.msg",
+      "file": "data/st02c.msg",
+      "bytes": 1904,
+      "sha256": "D3D6BA51E504FD21FCDF91BE06314B09878CBB85D43E8AF83F219E67E09EA41B",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st02d.msg",
+      "file": "data/st02d.msg",
+      "bytes": 1720,
+      "sha256": "76947B763F9B3B8C7F717BF32DAFD4B5781A37A81AEEA9FA492372BE866678BF",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st03a.msg",
+      "file": "data/st03a.msg",
+      "bytes": 1976,
+      "sha256": "A30CA2F29324502A6161AC8A47520157CB09933196A28F3370DAF58DC1524FF0",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st03b.msg",
+      "file": "data/st03b.msg",
+      "bytes": 2276,
+      "sha256": "E893C2FB37A2F549647E958FD1AC664CC3FB8037600453628FB4CAD4E1081895",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st03c.msg",
+      "file": "data/st03c.msg",
+      "bytes": 2308,
+      "sha256": "121D8AD64DCDE70E4156A94F86BB15DDF714FAC6EEFADA5E40A34AB43A7000F0",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st03d.msg",
+      "file": "data/st03d.msg",
+      "bytes": 2668,
+      "sha256": "0924EDDDFEDF62AD061D7F0B4FC80BF104C783D1F0A5F4AA20D6D7660DD894E9",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st04a.msg",
+      "file": "data/st04a.msg",
+      "bytes": 3464,
+      "sha256": "8A356FAA58DE5DCCCC7E9B67E69C5BE0345811DAF0F3138EAD2A30166202ED49",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st04b.msg",
+      "file": "data/st04b.msg",
+      "bytes": 3484,
+      "sha256": "83E4941FD7A44FF57828938D2A448CC8255F10E402A9232D2EDCEFBC014D2683",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st04c.msg",
+      "file": "data/st04c.msg",
+      "bytes": 3556,
+      "sha256": "A4EA1FC86A26B2DED3F6B9AE6554A8D5D9AE083BB1B3EFE90B002D86097A2A35",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st04d.msg",
+      "file": "data/st04d.msg",
+      "bytes": 4284,
+      "sha256": "0790A379D2CAFC4DE36A7631AF6CCD91DCED49EF26CC882EDECDC1F715F65419",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st05a.msg",
+      "file": "data/st05a.msg",
+      "bytes": 3876,
+      "sha256": "B67BCE3B70D84D575397F4E05A04DD3DBD8BC8DF31DC88041200683768BBA025",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st05b.msg",
+      "file": "data/st05b.msg",
+      "bytes": 4008,
+      "sha256": "7903280A180187F401D9CF8241168C1760DF7F19DD75763A7F92EEF197C2D646",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st05c.msg",
+      "file": "data/st05c.msg",
+      "bytes": 3976,
+      "sha256": "6FA383DBB766BF1A43191CA5A5164E4D5A207F6EE81C214B082668CD4DFCC46D",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st05d.msg",
+      "file": "data/st05d.msg",
+      "bytes": 4104,
+      "sha256": "C104F5A966750E63C8DF1E0AE817484278312099BFD67946BADFACF41FB8DAA8",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st06a.msg",
+      "file": "data/st06a.msg",
+      "bytes": 3916,
+      "sha256": "2CE32D3E2C02A6985DF80668FADF7D58533015255EC6F73430ED706FBD36F24C",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st06b.msg",
+      "file": "data/st06b.msg",
+      "bytes": 4416,
+      "sha256": "F39F73F001A384B0E3FBA5FA9E328C622988AD5B67E878338701727772FCDB47",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st06c.msg",
+      "file": "data/st06c.msg",
+      "bytes": 4224,
+      "sha256": "12CC3CF486BA1506F6A5C6A8D3578A3A07CF40559A2F916518CFAD8461BDF08C",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st06d.msg",
+      "file": "data/st06d.msg",
+      "bytes": 3912,
+      "sha256": "59A32BB837C58FB0D3E6FB0EBF730B3D369C134989F0C69822B8A51DD5C5C5F6",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st07a.msg",
+      "file": "data/st07a.msg",
+      "bytes": 6464,
+      "sha256": "B22B23E31DCA205687874D6C55C7D99E6DD01A7CFFED73503BA026F483706DBE",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st07b.msg",
+      "file": "data/st07b.msg",
+      "bytes": 6200,
+      "sha256": "7F9F8B77C53B626AEA096CE061EC99C4061CF8F8A65A6492EC97153276BAC6E8",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st07c.msg",
+      "file": "data/st07c.msg",
+      "bytes": 6640,
+      "sha256": "BEEF718EFB558182D303F81B939F97D42C6516937D1F5C1A92A96467911CB5CA",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/st07d.msg",
+      "file": "data/st07d.msg",
+      "bytes": 6632,
+      "sha256": "F99B51E79AE50986C11934EDBAB603EED1F13624D7A2027F14F7139109285FDC",
+      "source_encoding": "cp936"
+    },
+    {
+      "resource_path": "data/title/modeselect.png",
+      "file": "data/title/modeselect.png",
+      "bytes": 85487,
+      "sha256": "D9CDB7AA3529590773718727D5E943F031EDF872539CCBBAE970BC1F42E955C5",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/modeselect2.png",
+      "file": "data/title/modeselect2.png",
+      "bytes": 57662,
+      "sha256": "1969B764CAED7C7BFEEEEBA494FAD88F597B0B5FCEB83AFDEAEDB75216D24E2B",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_00.png",
+      "file": "data/title/player_00.png",
+      "bytes": 199270,
+      "sha256": "495F53CB2E88C83849469269D59816F56E647B0F6FFBBD1FFDBEB8393F641657",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_00ex.png",
+      "file": "data/title/player_00ex.png",
+      "bytes": 187372,
+      "sha256": "90C8C12B94DD1416A3AD48337FCB3897447E19A5BFCD93C2DD93440109793357",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_01.png",
+      "file": "data/title/player_01.png",
+      "bytes": 174896,
+      "sha256": "CBFC8C44CB7B2B9886A36CF325E8BEF316C9FF92BC258E7227B9A885E96B6DFA",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_01ex.png",
+      "file": "data/title/player_01ex.png",
+      "bytes": 190390,
+      "sha256": "E326B60925198D952A953D86733E1495890B70609CE27E9A52B80368FB829918",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_02.png",
+      "file": "data/title/player_02.png",
+      "bytes": 165558,
+      "sha256": "A21BA44311E4A741330910A87B863D690CB40B5AB4EFFFF0A2DF65FCFC4356E8",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_02ex.png",
+      "file": "data/title/player_02ex.png",
+      "bytes": 185789,
+      "sha256": "52AF0062EE78D1836425495E48393D777893B9A74D5006489AB9854D34D25911",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_03.png",
+      "file": "data/title/player_03.png",
+      "bytes": 173422,
+      "sha256": "CE6B3B62002A5DDE7BAB9BA51C0880ECCB72C3190D344101ABBBA67DED03850B",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/player_03ex.png",
+      "file": "data/title/player_03ex.png",
+      "bytes": 194917,
+      "sha256": "4D75DCBC1F535988173C8D8F4943C25C9116C553C36C86E8FBB52BA0C6051E4C",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/rank00.png",
+      "file": "data/title/rank00.png",
+      "bytes": 154865,
+      "sha256": "82BB7940BAC6CA0E8D7F66815BAEBA589ACA5CFB9270DDBFA64105463201B78C",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/result00.png",
+      "file": "data/title/result00.png",
+      "bytes": 90172,
+      "sha256": "AE436A7700240EE4F0A0D0C7D3D22CB51F2639A5430AC7D683A785510F506148",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_manual.png",
+      "file": "data/title/selecttitle/sl_manual.png",
+      "bytes": 42205,
+      "sha256": "B99E81C0978DCD30E6691B93DC1BA0430E5F5AA8F062F6EE692D325EBFC06D4C",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_mode.png",
+      "file": "data/title/selecttitle/sl_mode.png",
+      "bytes": 53984,
+      "sha256": "CEBE6F24E2AF81296CDEDE2F10E0E2DF6F5CE4D0BC4B381F0A6834A6070312DE",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_music.png",
+      "file": "data/title/selecttitle/sl_music.png",
+      "bytes": 52724,
+      "sha256": "50065DFFFF90FD878161203876652BD6517F40F20C3C1C9731848C55C135E279",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_player.png",
+      "file": "data/title/selecttitle/sl_player.png",
+      "bytes": 50063,
+      "sha256": "9BDB6BCBA7C30EEF0E80C2310B57CC5A4D644B6BC34793529976E4FFF3692309",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_playerdata.png",
+      "file": "data/title/selecttitle/sl_playerdata.png",
+      "bytes": 46150,
+      "sha256": "D1A6D8802CB67B14D384D0D97D951EE66E2295B7A6DD1989B12F543F2D510FE8",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_rank.png",
+      "file": "data/title/selecttitle/sl_rank.png",
+      "bytes": 51212,
+      "sha256": "3E2486FE856F214B49787F575AA1B4A82626DA69A79753BBFC513A0F67387CCB",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_regist.png",
+      "file": "data/title/selecttitle/sl_regist.png",
+      "bytes": 57694,
+      "sha256": "CD1412D621583C9D976A78E00261F2CCED92B60D8A786E89ACCA61F52611ED5B",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_replay.png",
+      "file": "data/title/selecttitle/sl_replay.png",
+      "bytes": 41493,
+      "sha256": "A355962DF44BBA1D35C99F139DFFE55E297314FD89B60FAAAD37D7D819534C5E",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_savereplay.png",
+      "file": "data/title/selecttitle/sl_savereplay.png",
+      "bytes": 49937,
+      "sha256": "706510254C4D6938763F659E68DD11F81E97C9077CBAF37335A309C106D52421",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_spell.png",
+      "file": "data/title/selecttitle/sl_spell.png",
+      "bytes": 61820,
+      "sha256": "2C4D48B88049A066DF5CEB58FA176F46850774C319364E1961E19115FFEEDE82",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_stage.png",
+      "file": "data/title/selecttitle/sl_stage.png",
+      "bytes": 56023,
+      "sha256": "67180D6320084F48003846B41472843C4FB3C959AA3FD3E7A371AF58E290A0FD",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_weapon.png",
+      "file": "data/title/selecttitle/sl_weapon.png",
+      "bytes": 69466,
+      "sha256": "3603EEDB696BDBBFFDD2B6F7345EB67A00EA6723B3834F522D20611FA47A7C30",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "data/title/title_item00.png",
+      "file": "data/title/title_item00.png",
+      "bytes": 197094,
+      "sha256": "EA0A3156508A3CF07C44E5FB3D9BC176DF0977F6056B522BE479B28D9AF484B6",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "nonstd.txt",
+      "file": "nonstd.txt",
+      "bytes": 6814,
+      "sha256": "0142989E6CD4563E84465B16B35A93F442FF8ED6AB2232086F94AE481D2483F4",
+      "source_encoding": "binary"
+    },
+    {
+      "resource_path": "spellCard.txt",
+      "file": "spellCard.txt",
+      "bytes": 4369,
+      "sha256": "73D61745C7667E298EE715772D71A9C64EBAEBD0A5B79CE2FB1A88C3D6388753",
+      "source_encoding": "binary"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "lilypatch.th07.skipgame-import.v1",
+  "game_id": "th07",
+  "target_id": "th07_100b",
+  "package_id": "thpatch-skipgame",
+  "package_version": "0.1.0",
+  "capability": "th07-ecl-v1",
+  "executable": {
+    "file_name": "th07.exe",
+    "architecture": 32,
+    "byte_length": 650752,
+    "sha256": "35467EAF8DC7FC85F024F16FB2037255F151CEFDA33CF4867BC9122AAA2E80CA"
+  },
+  "redistribution_basis": "CC BY-SA 4.0; official TH07 wiki/file listing and eight server objects verified 2026-10-23; see ATTRIBUTION.md.",
+  "files": [
+    {
+      "path": "ecldata1.ecl",
+      "resource_path": "data/ecldata1.ecl",
+      "byte_length": 35496,
+      "sha256": "A91FE93E6B98382F031045360BA480901C39964871C7280613A917E4F9ED77A7",
+      "original_guard": {
+        "byte_length": 44920,
+        "sha256": "C443E28B86CB20EEB7613D786C7FF667C2BD39726BF7FFBB38A3C0E354DB1B40"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata1.ecl",
+      "timeline_counts": [
+        2,
+        2
+      ]
+    },
+    {
+      "path": "ecldata2.ecl",
+      "resource_path": "data/ecldata2.ecl",
+      "byte_length": 56888,
+      "sha256": "565A32FBE0FC668ABE49281B878A7F3F6827197E5B2B446FFFB680EB25DD8239",
+      "original_guard": {
+        "byte_length": 67384,
+        "sha256": "69E69AFBAE924D59E409ACD6CB9604244D159A7F6AF65892AA49CB0C7DD35119"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata2.ecl",
+      "timeline_counts": [
+        3,
+        1
+      ]
+    },
+    {
+      "path": "ecldata3.ecl",
+      "resource_path": "data/ecldata3.ecl",
+      "byte_length": 44052,
+      "sha256": "6C84BB349B85850C25FC329BB889FF0B4490D6132817D2DE6074ABF54A892ADD",
+      "original_guard": {
+        "byte_length": 53356,
+        "sha256": "D6DD7F616DB1313F2A9EAFCF7B5846775EF943E148F3A15DA2FF07B134B4BABE"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata3.ecl",
+      "timeline_counts": [
+        2,
+        2
+      ]
+    },
+    {
+      "path": "ecldata4.ecl",
+      "resource_path": "data/ecldata4.ecl",
+      "byte_length": 109240,
+      "sha256": "038155D3BD572B5075050CDA477402710B569AACD85FA9CB5B0CD0FE8D465EAB",
+      "original_guard": {
+        "byte_length": 131804,
+        "sha256": "C7AD6B6EEFB4E3597991FAF60C99B3354EF91156FCAAB4E725BAA6152CB679C7"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata4.ecl",
+      "timeline_counts": [
+        2,
+        1
+      ]
+    },
+    {
+      "path": "ecldata5.ecl",
+      "resource_path": "data/ecldata5.ecl",
+      "byte_length": 44916,
+      "sha256": "8A614FBB90D196578AD72AC7BAFFB98E7275A0BB7F926C70BDD2FA711BA89247",
+      "original_guard": {
+        "byte_length": 48312,
+        "sha256": "4ABDF06440EF145471DD5390FA29EDF50F80E41B708DB5EE43E5672DB582188A"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata5.ecl",
+      "timeline_counts": [
+        2,
+        1
+      ]
+    },
+    {
+      "path": "ecldata6.ecl",
+      "resource_path": "data/ecldata6.ecl",
+      "byte_length": 57660,
+      "sha256": "7014E03AC798720C07D986F167DFDF57B3B3E7569365938DB9C709581F0EBFD3",
+      "original_guard": {
+        "byte_length": 59232,
+        "sha256": "B5FC1512351D8E357AB4E5784B4D54E42CFA782F70CA78C3F36B81C30B3B9288"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata6.ecl",
+      "timeline_counts": [
+        2,
+        1
+      ]
+    },
+    {
+      "path": "ecldata7.ecl",
+      "resource_path": "data/ecldata7.ecl",
+      "byte_length": 57128,
+      "sha256": "2785F2ACE0439BDFABAAAF54EB998F550410BEE6F33CC78DCECEFC77F711D2F8",
+      "original_guard": {
+        "byte_length": 66152,
+        "sha256": "A55CEC0D1216EDD0132CCD493B355A03531AAB14520889A4887C77489F546747"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata7.ecl",
+      "timeline_counts": [
+        2,
+        2
+      ]
+    },
+    {
+      "path": "ecldata8.ecl",
+      "resource_path": "data/ecldata8.ecl",
+      "byte_length": 70468,
+      "sha256": "EB863ACBEAED80774556C2AE00E1EA714FF16CB7DCE3CB03F11C493222BAB19E",
+      "original_guard": {
+        "byte_length": 82372,
+        "sha256": "AD5E15EE4F268E9D47D1763D3CCEB11FE4022D848946B6FA1C6A4FC33EC16A0B"
+      },
+      "source_url": "https://srv.thpatch.net/skipgame/th07/ecldata8.ecl",
+      "timeline_counts": [
+        2,
+        2
+      ]
+    }
+  ]
+}

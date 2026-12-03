@@ -1,0 +1,638 @@
+{
+  "schema": "lilypatch.th14.image-guards.v1",
+  "target_id": "th14_100b",
+  "game_archive_file": "th14.dat",
+  "game_archive_sha256": "57D84A5CBE82460931CCA26F090A0FDE7AEF180889CE5BFE8315851FC97B0233",
+  "resources": [
+    {
+      "resource_path": "data/ascii/ascii_1280.png",
+      "source_archive": "ascii_1280.anm",
+      "source_archive_sha256": "02E93A4FA3C8A33537340EB076D144BFEC160631F7E557BDFD11C75C13757391",
+      "original_sha256": "EEF76BC4C6DFB7BE955DECD2EF5E81B5083ED7419B27A8A7C9301B5F56C6D71B",
+      "original_bytes": 524288,
+      "width": 512,
+      "height": 512,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/ending/staff.png",
+      "source_archive": "staff.anm",
+      "source_archive_sha256": "3324D8A9CD0A730BE61AA657FE2EC328622C9601826360AB5C59E45E6117CC1D",
+      "original_sha256": "2B7941EDF771EBA1A0824AF4CDE26F57906C0D5D0848F470131BAF6D6E7C9366",
+      "original_bytes": 2097152,
+      "width": 1024,
+      "height": 1024,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/title01.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "A3CE32F019D0C099828A47D5D637A81563670CB69C5994661D716BE1724FEF19",
+      "original_bytes": 1048576,
+      "width": 512,
+      "height": 1024,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_rank.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "60EBFEDA77E1D23844929F59BB523C9B9439E7D429FCB9AB619CD1D7E7E34C9D",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_player.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "8969EA218E79B5FC3AD9455E95DEB38CB62DBDB0CADCA641CE0CB3DC020C8AE8",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_weapon.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "EF02E0E7AA9AEC1F4646D97A6758639F1019A10C2394FB19D91D3AFF34BD92C0",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_stage.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "764D4FBF2D9611E6562061953AA81AC341C20460850C8C97D07CFD4E9118011B",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_spell.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "8A351EC4EE7270EF7C7590FCAC3BFF3794785C433792BD0A94343D8424C19DDE",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_replay.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "631E1B2AA1223E93A7780968EC29C1B869BB8BC29D48B944B8C08EFD76404F11",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_playerdata.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "D034E4E47ED90A3A6AB2FEBE59C0A87917EBF60DC871A18A776BD0EAF68CD8E9",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_music.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "3C332B70A22134F728ABEE8C951E2F455A22352872237EE5AB46AA3DA535A05C",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_manual.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "C18525EFFF012F4010D2DFF112AF6B63458380DDCBCFD5A747B8B9503CA777CD",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_savereplay.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "DA3F99160A7B2FEAFF64F7124ECC04AEFE20CAD6C8683B7A08BD473395E7C84C",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_regist.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "B2EA7249AF07A996C735F08D5D6F3604722A3223EB4DAA40D596C5C7A4780534",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st07logo.png",
+      "source_archive": "st07logo.anm",
+      "source_archive_sha256": "4A9D69F477521A97303BC0DAD3DC43387F27196B695A489D684C0A53F3FC2040",
+      "original_sha256": "399BEF84D7E5D7BB49B8F8DCC04B1D2EDFD5DEED1264DBEE52EED7D333B9B9E3",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_option.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "844B751164F42815C2C7EF27E8196CA47331EFE73D83357C2190E4CAEB29B172",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/rank00.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "8D73A01D5C240111CF76C827ED24E7A1531F81F837B7F7790DDC28781617FAC5",
+      "original_bytes": 2097152,
+      "width": 1024,
+      "height": 1024,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/player_00.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "BBEF48F6F750D8BBA9FFE292184971885C9A89B85B86D08B0666302DBBEA6F24",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/player_01.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "6A171B7EAF7654A7086E8641235D686F0B43303D33508DB1E4D87FC7300D5BDE",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/player_02.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "E74CD049CCF4188E1DDE5A558AF987AB82B30FFBAF4F451279FFE7D0DE6671CE",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/player_00ex.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "D71F419F0F807B9ABE8063EDD879D66673315E29A23DE9F0E4701D66547497F9",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/player_01ex.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "B47682A2930F4141416C62217FBB4F82C12A70BFF8905B4DDE44F24AA484A502",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/player_02ex.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "89B65C47BF4107D86ECAAB20ABC87AABBDEDAE210E20DDFA66DFD3312D42021B",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_00.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "66251B24E108E7296A383274797CF6BE589FACE0DFEEB3664D4420057B1D0DBF",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_00b.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "4F500D2A7920C0F35058AB45E98DD74C2E2BECA72E25BA158C5E3124EAC1A7F8",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_01.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "847C2D3811AAD13B446EF6400EB80204613EFFC608B8B5FDD44D111B6C610BDF",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_01b.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "B08CDFA835A7800AA2F4886437CE56AFE30FDDD07359A6BEABF3176AE8DB60CC",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_02.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "8EE8FC889752A06F09C7410CB27C370FFC707551BF4E8B4830706F00276C6A0A",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/weapon_02b.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "DA9DB53CEBEC12A39881FEC3114CC45D22DD0D7F296E0CCDA6433673A8320DD4",
+      "original_bytes": 1638400,
+      "width": 800,
+      "height": 512,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/title/selecttitle/sl_keyconfig.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "F53BD7B717B07A9E192EE3F21B903ABD3C11D34B144BD4B987B6D099E3D4BCA6",
+      "original_bytes": 131072,
+      "width": 512,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/result00.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "5CDFF892DFB6053DB92776CEACF26C9390F22DC8F1ABE3891ABE334CB4D96DCE",
+      "original_bytes": 524288,
+      "width": 512,
+      "height": 512,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st07logo.png",
+      "source_archive": "st07logo.anm",
+      "source_archive_sha256": "4A9D69F477521A97303BC0DAD3DC43387F27196B695A489D684C0A53F3FC2040",
+      "original_sha256": "96162D540AB7584E5613BC6DDA1545ABE4BD1FBABC961A89943C171F6C6079C6",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy7/face07n2.png",
+      "source_archive": "st07enm.anm",
+      "source_archive_sha256": "777A0FCAF805824E89FD39BAB3C3E933D8843254325C2E183EAF8C97AEA34DD1",
+      "original_sha256": "71E17CF269E80C6B70AEE2828EE2FBA3409CCF00E6AB2E4B8691849C22DBECB5",
+      "original_bytes": 130900,
+      "width": 187,
+      "height": 175,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/ascii/ascii_960.png",
+      "source_archive": "ascii_960.anm",
+      "source_archive_sha256": "D66E96BDEFC07EF0654CE2068CF7A337BAF62A47AEF29473073A7455F17D6FC6",
+      "original_sha256": "9C5CADEFBE4B07FE646DB39096FD8F8FF20B8D134A873AABB8A3FD0F1D8FF6FF",
+      "original_bytes": 294912,
+      "width": 384,
+      "height": 384,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/ascii/ascii.png",
+      "source_archive": "ascii.anm",
+      "source_archive_sha256": "FC1C2295FDA07140B475B2DDD45D221920534E4A011C529E76578609D69A9284",
+      "original_sha256": "EB976BE19CDA8D81ED0E0335453C10EA4CEDF13C6ADFA368465AEEF6E71CDE5F",
+      "original_bytes": 131072,
+      "width": 256,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/front00.png",
+      "source_archive": "front.anm",
+      "source_archive_sha256": "24E963EBC65D78B7E50E85071524F861EBA2E453808E4224358266256F4C9182",
+      "original_sha256": "6B0BD5A31B29712E1A8B17C725B40FEEADA21B9B6A7DDA168EF59D7549B0018C",
+      "original_bytes": 4194304,
+      "width": 1024,
+      "height": 1024,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/ascii/pause_1280.png",
+      "source_archive": "front.anm",
+      "source_archive_sha256": "24E963EBC65D78B7E50E85071524F861EBA2E453808E4224358266256F4C9182",
+      "original_sha256": "9DFDBD31BF85A523FB683E5956031ADC67F1C796199E05B068DF32BA6577BB39",
+      "original_bytes": 524288,
+      "width": 512,
+      "height": 512,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/ascii/pause_1280.png",
+      "source_archive": "front.anm",
+      "source_archive_sha256": "24E963EBC65D78B7E50E85071524F861EBA2E453808E4224358266256F4C9182",
+      "original_sha256": "F3929D947231E703C4F012EE986E01CBAD77F6BF0E08D93F7BE1F1C2E47FDCB9",
+      "original_bytes": 196608,
+      "width": 512,
+      "height": 192,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/help/helpmenu.png",
+      "source_archive": "help.anm",
+      "source_archive_sha256": "8DEFA1532FBF5FE53EDED67ADC118A54A79EFBB1259D2BF1AB6E2326EBD6A104",
+      "original_sha256": "3417E41FED3980824D2F10213FE9F52707EDAB86CEE9A3C40E772F9F772C09C0",
+      "original_bytes": 524288,
+      "width": 512,
+      "height": 512,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/loading/sig1280.png",
+      "source_archive": "sig.anm",
+      "source_archive_sha256": "D24D8F86C2D4926E36FC4D6FEEE7B74ABD3B7A6A1A674928CCAD475D28EEFD99",
+      "original_sha256": "68CC29BAB1EFEF4994893829D1DF92A625C9BAF0278A3BB556C47319E4A72669",
+      "original_bytes": 3932160,
+      "width": 1024,
+      "height": 960,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/loading/sig1280.png",
+      "source_archive": "sig.anm",
+      "source_archive_sha256": "D24D8F86C2D4926E36FC4D6FEEE7B74ABD3B7A6A1A674928CCAD475D28EEFD99",
+      "original_sha256": "6A5942781D6BD312DF7FD617E00B716ECA61EB2C09B8976DB4A3A6FD3D2AE13B",
+      "original_bytes": 983040,
+      "width": 256,
+      "height": 960,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/face/enemy1/ename01.png",
+      "source_archive": "st01enm.anm",
+      "source_archive_sha256": "24CAFB8ED8BC18177905B7913AF3E835F3081433EA85324B6660ACA6BED4E320",
+      "original_sha256": "A7E9658F3C639EAD3CC68E7678923FC0F9200E78B0E0A0CF751E48DBFD06128C",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st01logo.png",
+      "source_archive": "st01logo.anm",
+      "source_archive_sha256": "1289D596B309ACBB52640A04334A611B8F0BA5051CD925570F2DEB2863DCCE3B",
+      "original_sha256": "133C59C294AA8D7CEE3EE8A427E4530AECD6D23A5FF661C8473E863916404382",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st01logo.png",
+      "source_archive": "st01logo.anm",
+      "source_archive_sha256": "1289D596B309ACBB52640A04334A611B8F0BA5051CD925570F2DEB2863DCCE3B",
+      "original_sha256": "B423E6AF26A14823E1C5D8F8A97C0420E0071CA489F327ACD60F0EF361C5DC9C",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy2/ename01.png",
+      "source_archive": "st02enm.anm",
+      "source_archive_sha256": "0A4C10FCA0A4ED65FE8FA65B58364CEEF0A2713A6B2C5B5528170BC51C539D5C",
+      "original_sha256": "474FF4127624E816114F458FB9729691CFF866F6DA4EE4D6A0EE127881175C6E",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st02logo.png",
+      "source_archive": "st02logo.anm",
+      "source_archive_sha256": "4ED48733CE14F094CEF2A9C4F9EB58786FF018B80F3CC70260C72D09413F9607",
+      "original_sha256": "E553750BF7C92762B1F84E69FCD46533E53C3179160ED28D416886EEA2B419A5",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy7/ename01.png",
+      "source_archive": "st07enm.anm",
+      "source_archive_sha256": "777A0FCAF805824E89FD39BAB3C3E933D8843254325C2E183EAF8C97AEA34DD1",
+      "original_sha256": "361EF4811E5612FA1196D5861497385CEB5B0685314E90EB89FE2BBD5664187F",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st02logo.png",
+      "source_archive": "st02logo.anm",
+      "source_archive_sha256": "4ED48733CE14F094CEF2A9C4F9EB58786FF018B80F3CC70260C72D09413F9607",
+      "original_sha256": "6AB463780E43E4805D373E303FFA6A30E685FDE0E13308F9CDE802A6E35535CE",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st03logo.png",
+      "source_archive": "st03logo.anm",
+      "source_archive_sha256": "F8CF227485B25AA7F164B7C93786BD96FF3FF595A7176F7C0BDCC8921A73E15A",
+      "original_sha256": "4AB39544593DE8A3A7E95B01ACD4A068AC0CC2386A3C5142312505D7DB1E27F6",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st03logo.png",
+      "source_archive": "st03logo.anm",
+      "source_archive_sha256": "F8CF227485B25AA7F164B7C93786BD96FF3FF595A7176F7C0BDCC8921A73E15A",
+      "original_sha256": "0C82B3C4B36069CE0A99C30F428AD68C40F60A81F16AEE1E70F5977F87A82318",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy4/ename01.png",
+      "source_archive": "st04enm.anm",
+      "source_archive_sha256": "E021E0FB5927A1E28179740E7879C5DFABD9EB754C1BE51B65ADC253D7FDE6EF",
+      "original_sha256": "F2CC5D6912B0048F14B0A484D63019A266F5E7B1F11E191E8D2F5C02D2A70141",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy4b/ename01.png",
+      "source_archive": "st04enm2.anm",
+      "source_archive_sha256": "799E8CD27EA063756CB2DA7A8CD7E3C57B6D9F4BDF6225A2A2AF81A40BF6FB3C",
+      "original_sha256": "0AD8CBCF64FFA6C5B3244B75E7E8E18D7B4A3AE94FCCAE92963DD57573583D50",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st04logo.png",
+      "source_archive": "st04logo.anm",
+      "source_archive_sha256": "A6277065F3614CEEC28A0C26A59FB37FD02394EE06529960CF0663658491FE17",
+      "original_sha256": "893F8E898125875643F0008219E4F43CBF5C10D6A8FFDE0A18B7FC10D7439364",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st04logo.png",
+      "source_archive": "st04logo.anm",
+      "source_archive_sha256": "A6277065F3614CEEC28A0C26A59FB37FD02394EE06529960CF0663658491FE17",
+      "original_sha256": "CDFDE8401265FF32B1EB5263E50ADCE705D2D98E571CF8D1EA3F42336BE868D9",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy5/ename01.png",
+      "source_archive": "st05enm.anm",
+      "source_archive_sha256": "68E91CA7DE6F559B0BAF11637CDDB351EC719B99132198C7C3F839394A63621E",
+      "original_sha256": "978AB276F12244175676265487B8138D92EF74DD314DE4770FA3854FD915AFE4",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st05logo.png",
+      "source_archive": "st05logo.anm",
+      "source_archive_sha256": "DC1749798B72CB4A1F877C7CA3471D8478C0FE116EDF2735F5AF0ABB0B57DD8D",
+      "original_sha256": "E9A67C843C341B797C63B505BC8BA67C7B5ABD20EA1FD2CD814B21C9D47CAB59",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st05logo.png",
+      "source_archive": "st05logo.anm",
+      "source_archive_sha256": "DC1749798B72CB4A1F877C7CA3471D8478C0FE116EDF2735F5AF0ABB0B57DD8D",
+      "original_sha256": "8E39352A2A293D09ABBD1DC30E0331B232D46A572A9CB2C923955FDB531F72D9",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy6/face06n2.png",
+      "source_archive": "st06enm.anm",
+      "source_archive_sha256": "CC73F38393411F7A1E54003E7074576144B83CC4DE894563AAB7B42925C5E58E",
+      "original_sha256": "E88B9A5EA28D64A98003B8FE3AECAB40DCC195EE215D1E8C91859FC1FD60BFB5",
+      "original_bytes": 79360,
+      "width": 160,
+      "height": 124,
+      "thtx_format": 1
+    },
+    {
+      "resource_path": "data/face/enemy6/ename01.png",
+      "source_archive": "st06enm.anm",
+      "source_archive_sha256": "CC73F38393411F7A1E54003E7074576144B83CC4DE894563AAB7B42925C5E58E",
+      "original_sha256": "D75495A1B8D00296A58F7237D5593372ED90D765745CEDFDDF721A89C8042A45",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st06logo.png",
+      "source_archive": "st06logo.anm",
+      "source_archive_sha256": "35F04058FA4C9178D5009029462D8A4FC4EC9EDAEDBCDFC2A954647E8765C8B2",
+      "original_sha256": "BC968664BA9452F9729DA77C1CAF48BED1E6F75688781C40EE4112C9B7789329",
+      "original_bytes": 262144,
+      "width": 512,
+      "height": 256,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/front/logo/st06logo.png",
+      "source_archive": "st06logo.anm",
+      "source_archive_sha256": "35F04058FA4C9178D5009029462D8A4FC4EC9EDAEDBCDFC2A954647E8765C8B2",
+      "original_sha256": "EFE36CDAD83FCA476CD5D1FE31320284C76C93BA2C63D5A379C84B7B907FB2F1",
+      "original_bytes": 98304,
+      "width": 768,
+      "height": 64,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/face/enemy3/ename01.png",
+      "source_archive": "st03enm.anm",
+      "source_archive_sha256": "39797EAC61278BDF98BEB62D60A60BAF1AEB1EA20BD1C1A8C58FA8EEA6BB6F3B",
+      "original_sha256": "A63B0D417923F7A6C71FF9D3F00E16440240AAA5C274A280D9D745E73D022233",
+      "original_bytes": 65536,
+      "width": 256,
+      "height": 128,
+      "thtx_format": 5
+    },
+    {
+      "resource_path": "data/title/spell.png",
+      "source_archive": "title.anm",
+      "source_archive_sha256": "016458E75B8246EEDAA41CE74AD8F2D45514785904BDF2ADB50D615F5C200DBB",
+      "original_sha256": "5C18131D4C5FE23485B58BEFDC995738ECBBC9D4FD8304F306D45F083D98AC62",
+      "original_bytes": 1048576,
+      "width": 1024,
+      "height": 512,
+      "thtx_format": 5
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Preserve all imported source and lock bytes, including their reviewed line endings.
+content/** -text
+contracts/*.json text eol=lf
+*.py text eol=lf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.sql text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

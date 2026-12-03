@@ -1,0 +1,18 @@
+{
+  "schema": "lilypatch.sdb-import-lock.v1",
+  "game_id": "th15",
+  "target_id": "th15_100b",
+  "executable": {
+    "file_name": "th15.exe",
+    "architecture": 32,
+    "sha256": "67A642357C8777089F468AAB9C7A0AE346EBDB62849D842A7B7B18D1E6910364"
+  },
+  "sdb": {
+    "file_name": "th15.sdb",
+    "byte_length": 15809536,
+    "sha256": "048BDD1686BAB1AC6BF666627F18E5B68EAFEE7C06B0053017740246CC22AC6D",
+    "resource_count": 104,
+    "total_blob_bytes": 15715691
+  },
+  "provenance": "工作区既有 THWiki／喵玉汉化组译文 SDB；按工作区 AGENTS.md 的首次自有源引导规则只读导出。保存原始翻译 Blob，不引入第三方可执行代码。"
+}

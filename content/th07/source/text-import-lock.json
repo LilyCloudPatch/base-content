@@ -1,0 +1,322 @@
+{
+  "schema": "lilypatch.th07.text-import.v1",
+  "target_id": "th07_100b",
+  "imported_on": "2026-10-24",
+  "redistribution_basis": "CC BY-SA 4.0; Touhou Patch Center wiki and main translation server policy",
+  "license_url": "https://www.thpatch.net/wiki/Touhou_Patch_Center%3AServers",
+  "source_project": "https://www.thpatch.net/wiki/Patch%3ALang_zh-hans",
+  "derivation": "Original-position guarded lilypatch.text.v1 UTF-8 MSG1-8; translation wording unchanged, reviewed line reflows recorded per document. Shortened boxes blank remaining original rows. A single line0 body may append line1 at the same time and side before the next original record; all original control records retained.",
+  "files": [
+    {
+      "path": "data/msg1.dat.json",
+      "resource_path": "data/msg1.dat",
+      "byte_length": 9254,
+      "sha256": "9413581AB38CF64AC7691C0599062A85511FC5EF987AFF8D4549EECC566E345C",
+      "original_guard": {
+        "byte_length": 3564,
+        "sha256": "3076FB3B5EC9ABB9A8399177B8EB4B8161EFBA59ED8EB1FE51FA51C46586B356"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg1.dat.jdiff",
+        "byte_length": 5785,
+        "sha256": "56569A1F189C633C6497B2EEDFFBE4E02715FA5FB1A6BE9D58791F079CC5EF9D"
+      },
+      "slots": 41,
+      "line_reflows": [
+        {
+          "entry": "0/119_0",
+          "before": [
+            "闭嘴，像你这种人睡着了，天气就能稍微暖和点了！"
+          ],
+          "after": [
+            "闭嘴，像你这种人睡着了，",
+            "天气就能稍微暖和点了！"
+          ],
+          "approved_on": "2026-11-06",
+          "reason": "User-approved reflow into the two original body lines; preserve every character and avoid the measured 640px source clipping."
+        }
+      ]
+    },
+    {
+      "path": "data/msg2.dat.json",
+      "resource_path": "data/msg2.dat",
+      "byte_length": 10214,
+      "sha256": "EC5FE9732ED6B3842B7962E71E09345D71226E8936E5118E0033D9E8857105FE",
+      "original_guard": {
+        "byte_length": 3948,
+        "sha256": "B0214BBEE402B0E16F873C444AE14C0653EEDA99B043A8DE0979E0B7DC41CFC5"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg2.dat.jdiff",
+        "byte_length": 6517,
+        "sha256": "AE60C58492F8A80C3B424FE63285875817DBD301534407CE5C7014D5ABDEFD2C"
+      },
+      "slots": 52
+    },
+    {
+      "path": "data/msg3.dat.json",
+      "resource_path": "data/msg3.dat",
+      "byte_length": 15207,
+      "sha256": "2AAB44713F5647B6E2D6C24FA0C40104ACB2E8BFC65B4C549B92CAE6417CFD67",
+      "original_guard": {
+        "byte_length": 6000,
+        "sha256": "82856CC328972019E50EA91395536CEFD052F30DF2C75516DC73D75DD75ACD46"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg3.dat.jdiff",
+        "byte_length": 9481,
+        "sha256": "4540D837BBADD2CBA2E3304C0E33FE754C6DA96E53AEC2265D8596D5AC9DCAE9"
+      },
+      "slots": 76
+    },
+    {
+      "path": "data/msg4.dat.json",
+      "resource_path": "data/msg4.dat",
+      "byte_length": 20365,
+      "sha256": "969E9D3CEF81C91879A01B3EB701B96A3FF0781BF049618AE41B044BCF30D842",
+      "original_guard": {
+        "byte_length": 7768,
+        "sha256": "F8184B3687D91B5A3A29A5D6BEFE82FCAF8F5673B09614C681BB00A3F584B307"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg4.dat.jdiff",
+        "byte_length": 12887,
+        "sha256": "BA348D2C244910728EA8E4070D5B0FF27335B2E410E0D389181E45584BE18164"
+      },
+      "slots": 103
+    },
+    {
+      "path": "data/msg5.dat.json",
+      "resource_path": "data/msg5.dat",
+      "byte_length": 23438,
+      "sha256": "23378D2C710595D6CAC69DF3F6B68A3954AD0E5E7DE48F5BB378A31A8335261C",
+      "original_guard": {
+        "byte_length": 8880,
+        "sha256": "7B7693CCDEA6941F343401C30B5B9EC615D6CB78BA2D3ABFD8730E8D23ED7125"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg5.dat.jdiff",
+        "byte_length": 14576,
+        "sha256": "36DC2C43C7BBA2367B38C9F86BE0C0BABDCC0AD65450DF1923617DEC8752B072"
+      },
+      "slots": 117
+    },
+    {
+      "path": "data/msg6.dat.json",
+      "resource_path": "data/msg6.dat",
+      "byte_length": 28333,
+      "sha256": "9473E762EF2032F3EF2CCB8C0640854598D4076D174FA57DFEEDE1922B676A4A",
+      "original_guard": {
+        "byte_length": 10516,
+        "sha256": "C227004D482C5BE30BC9442CD5D570A90479E61C0C4B4A498965783436F1BFD9"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg6.dat.jdiff",
+        "byte_length": 17815,
+        "sha256": "117363D102138578A0C0274C01BE6D85BC8D0473EF142F50C66C1541C0A70995"
+      },
+      "slots": 139
+    },
+    {
+      "path": "data/msg7.dat.json",
+      "resource_path": "data/msg7.dat",
+      "byte_length": 35786,
+      "sha256": "EFF241F3C48B6D6FA729D8D8906198A8827176826E2E80270F0C46BD25968A4D",
+      "original_guard": {
+        "byte_length": 13156,
+        "sha256": "147767A1B0B6FC66C850E77797395046D3A8435F23D8808E1B14677FC8EAABB6"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg7.dat.jdiff",
+        "byte_length": 22700,
+        "sha256": "3D451FB41F131A88FA5A6EE0C42FA56E71C8E6520C6F48D7C9D6C5B4332395BD"
+      },
+      "slots": 180
+    },
+    {
+      "path": "data/msg8.dat.json",
+      "resource_path": "data/msg8.dat",
+      "byte_length": 35320,
+      "sha256": "5CA99CFF9895676414B0F38BC0C1B81C0B4A7DA7F2775441C866BDBE80F84959",
+      "original_guard": {
+        "byte_length": 13024,
+        "sha256": "C361BBA4D23B3CEFC6333FFF0143F4E58CFADB7DFE8EE2C830216FA33B7073B3"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/msg8.dat.jdiff",
+        "byte_length": 22276,
+        "sha256": "E0897F11D6A504E657B3F945C1D32953E6A07E922002A6ED56603F1043C71BCD"
+      },
+      "slots": 183
+    },
+    {
+      "path": "data/end00.end.json",
+      "resource_path": "data/end00.end",
+      "byte_length": 7741,
+      "sha256": "15B31C511AFC058FFE8C3EE05C0D3982ED4618CA71705DFC84310280E713DC18",
+      "original_guard": {
+        "byte_length": 2392,
+        "sha256": "476B618CA3FFCA941B0A3126984D89F824EACCFF832175F8579A2A537ED62C2E"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end00.end.jdiff",
+        "byte_length": 3902,
+        "sha256": "CA12C328C8B772AE4F61C47982275802E2A0F4AED2260EF45273567DD9003014"
+      },
+      "slots": 27
+    },
+    {
+      "path": "data/end00b.end.json",
+      "resource_path": "data/end00b.end",
+      "byte_length": 2735,
+      "sha256": "73CB1188C8F09E4F5C18546A6DAFF89A9453358CD0750B191595BD68A41B040B",
+      "original_guard": {
+        "byte_length": 875,
+        "sha256": "ADE7AF97E9B6A1242869CF09F98F21F5515CF54416A02D7657CF13351CA98430"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end00b.end.jdiff",
+        "byte_length": 1352,
+        "sha256": "E2F6595158D4B77A078CA16B1159E581C845098F3DE5C7952C75BACE1AC30063"
+      },
+      "slots": 7
+    },
+    {
+      "path": "data/end01.end.json",
+      "resource_path": "data/end01.end",
+      "byte_length": 7936,
+      "sha256": "1D8B6BC4CB25A5AFF9AC9FC3443CDBC2916BC465B227CD84463016C9474EE2BC",
+      "original_guard": {
+        "byte_length": 2432,
+        "sha256": "CF6BFF5E321F8FC5BC96A6D5F8597EDFB2567AB09BBD1750C57974EAFF809108"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end01.end.jdiff",
+        "byte_length": 4030,
+        "sha256": "8B5FBC8262461A3CE388BA7568135584CBD355C6F3F165359B0B407CFBD49E7B"
+      },
+      "slots": 28
+    },
+    {
+      "path": "data/end10.end.json",
+      "resource_path": "data/end10.end",
+      "byte_length": 8397,
+      "sha256": "AA464875AD2ADEE1EE5F6E270F1D3DB11503F6512A3D5B1C4431DFBCF35BE8AD",
+      "original_guard": {
+        "byte_length": 2526,
+        "sha256": "E6B983053893DB561D8EF1BC11FA8130F1FABC22B7A67825E812BFBA465AAA54"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end10.end.jdiff",
+        "byte_length": 4265,
+        "sha256": "952D18EAB71E39DB2681A0D7CC08313946538BD203E5EF95F86D8C8015726C9E"
+      },
+      "slots": 32
+    },
+    {
+      "path": "data/end10b.end.json",
+      "resource_path": "data/end10b.end",
+      "byte_length": 2329,
+      "sha256": "CC7A06854EDABED9CD949A2CC5E6AA274E5DC0DD0442FAE59424773F6C4C2AD8",
+      "original_guard": {
+        "byte_length": 774,
+        "sha256": "39D3244461D50C4682D490C37D07B0C8B3831F828BBD428AFED7D2730FCFB6A0"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end10b.end.jdiff",
+        "byte_length": 1109,
+        "sha256": "5BB0AF006672453B39A4B5650FF3BD99E837AD548D733FC18AC2AFC285B7BFC3"
+      },
+      "slots": 6
+    },
+    {
+      "path": "data/end11.end.json",
+      "resource_path": "data/end11.end",
+      "byte_length": 7812,
+      "sha256": "DB1E344A512051322CCC674DDC8006FAEFD1C616651C2B9BFC0961A4C7E057DB",
+      "original_guard": {
+        "byte_length": 2334,
+        "sha256": "78F8419E060DACE8FC5BF2BC455C181FCAD9862AE79DA957B9B6A03BEC35A9D2"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end11.end.jdiff",
+        "byte_length": 3952,
+        "sha256": "383B4CF4A1AC1E5763C14B107E08170D092CDECC58E7F19390303409197D02A3"
+      },
+      "slots": 31
+    },
+    {
+      "path": "data/end20.end.json",
+      "resource_path": "data/end20.end",
+      "byte_length": 7508,
+      "sha256": "98C9D3AE077ED62B398EFD189B538FCD03315126665843B15C261E2CA59BCF1C",
+      "original_guard": {
+        "byte_length": 2272,
+        "sha256": "961F395F035A61E19DAA328CC26156EC66B5207B27BBA03E1221FCA90A67CDF9"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end20.end.jdiff",
+        "byte_length": 3774,
+        "sha256": "16F3083E18A4A4C3B305F3FF469B2C03994456B8C393F857EE30726EBDA8A766"
+      },
+      "slots": 29
+    },
+    {
+      "path": "data/end20b.end.json",
+      "resource_path": "data/end20b.end",
+      "byte_length": 2231,
+      "sha256": "E87D343433E464641A86496A26B6C1454065E15CB85710C5979313D09066FA1F",
+      "original_guard": {
+        "byte_length": 747,
+        "sha256": "DA4124AA7EE304B27FACC268C8F2546EE2F1CCAC9B68827FF7BB2FBE538034D5"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end20b.end.jdiff",
+        "byte_length": 1055,
+        "sha256": "72383AF303219E1FAB9E3256166BB6D0DAE33997F6EA00A6C420F87EC831D039"
+      },
+      "slots": 7
+    },
+    {
+      "path": "data/end21.end.json",
+      "resource_path": "data/end21.end",
+      "byte_length": 9119,
+      "sha256": "5E8A6F64197D4F5AB2556DD4BAD52D4044B394719EF557116BB1BF6D8CFB61FA",
+      "original_guard": {
+        "byte_length": 2680,
+        "sha256": "D4660519D9324C4D760A81F0231138087E67977ED2CEFF77118CC40E8A98EB41"
+      },
+      "source": {
+        "url": "https://srv.thpatch.net/lang_zh-hans/th07/end21.end.jdiff",
+        "byte_length": 4674,
+        "sha256": "27907DDCC7A83C85A9243D7CF3B955FB4478BF5E5D25380E273F2B4DFB89F74F"
+      },
+      "slots": 37
+    },
+    {
+      "path": "data/musiccmt.txt.json",
+      "resource_path": "data/musiccmt.txt",
+      "byte_length": 21017,
+      "sha256": "FE086210B19BC5B69D8165F994517631963244D2E2E70DC0D6ADA3C3720232C9",
+      "original_guard": {
+        "byte_length": 6515,
+        "sha256": "FD7097630E38BA7269ADAD6A2883B0AB3DAC5320239E47D87C14A3CDFAD81385"
+      },
+      "sources": [
+        {
+          "url": "https://srv.thpatch.net/lang_zh-hans/th07/musiccmt.js",
+          "byte_length": 7869,
+          "sha256": "5918416444CDC8C257D9B465776FFD753F7995156402EF5B657CB903A6B1DD0F"
+        },
+        {
+          "url": "https://srv.thpatch.net/lang_zh-hans/themes.js",
+          "byte_length": 36440,
+          "sha256": "3077808DDA4763A905B23399A5D7BC1E72A794DE0D47C889A3AE1523324492A6"
+        }
+      ],
+      "slots": 20
+    }
+  ],
+  "ending_derivation": "Nine original-position guarded END JSON documents; adjacent original text lines form one group. Translation lines unchanged; reduced groups replace only their original text span. All original control/empty records remain byte-identical. Runtime escapes percent, pads odd byte lengths with one space and bounds paired-byte input to 66 bytes. 2026-11-14 user-approved punctuation correction: U+2500 replaced by Chinese em dash U+2014 in the translated line.",
+  "music_derivation": "Titles from exact th07 themes; comment @ placeholder becomes original No.N prefix plus translated title. All other translated lines retained verbatim. Original playlist/parser remain; validated parsed records receive bounded formatter prefixes, while full text is retained for guarded Unicode rendering. 2026-11-14 user-approved punctuation correction: U+2500 replaced by Chinese em dash U+2014 in the translated line."
+}

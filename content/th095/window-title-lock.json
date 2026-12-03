@@ -1,0 +1,21 @@
+{
+  "schema": "lilypatch.th095.window-title.v1",
+  "target_id": "th095_0102a",
+  "source": {
+    "url": "https://srv.thpatch.net/lang_zh-hans/stringdefs.js",
+    "license": "CC-BY-SA-4.0",
+    "key": "th095",
+    "byte_length": 36533,
+    "sha256": "C4D43A5270306F7BC2B0AC1AFC4C02D7F2FD894D62F1443131E106262E7CD68F",
+    "crc32": 950263591
+  },
+  "file": {
+    "byte_length": 332,
+    "sha256": "8156AFC780C3A78C41A732D4F8535B834C325CEC58158058F0DEBC46569CBC52"
+  },
+  "original": {
+    "rva": 612880,
+    "byte_length": 42,
+    "sha256": "6CF84F34383AD060947DD5CD4CBBB1C3E32F0C67B7BD98D9174744CDFDB28D7B"
+  }
+}
